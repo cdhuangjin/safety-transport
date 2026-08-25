@@ -12,7 +12,7 @@ import yaml
 from run_021_validation_extension import build_run_spec
 from shift_cp.cifarc_manifest import validate_cifarc_root
 
-METHOD_NAMES = {"global_aps": "global_aps", "mondrian_aps": "mondrian", "safety_transport": "safety"}
+METHOD_NAMES = {"global_aps": "global_aps", "mondrian_aps": "mondrian", "ot_reweighted": "ot_reweighted", "safety_transport": "safety"}
 
 
 def filter_target_label_shift(probabilities, labels, modulo, remainder):
@@ -133,6 +133,7 @@ def main():
     from shift_cp.datasets import cifar_loaders
     from shift_cp.methods import calibrate_split_aps
     from shift_cp.model import build_resnet18
+    from shift_cp.ot_reweighted_conformal import fit_ot_reweighted_conformal, probability_threshold_prediction_set
     from shift_cp.runtime import seed_everything, select_device
     from shift_cp.shift_stratified_transport import _bucket, _proxy, evaluate_shift_stratified_transport_policy, fit_shift_stratified_transport_policy
     from shift_cp.transport_runtime import _bounded_set
@@ -147,7 +148,13 @@ def main():
     alpha = 1.0 - config["nominal_coverage"]
     global_threshold = calibrate_split_aps(source_probabilities, source_labels, alpha)
     mondrian_thresholds = fit_mondrian_thresholds(source_probabilities, source_labels, alpha, 100)
-    rows, diagnostics = [], []
+    ot_config = config.get("ot_baseline", {})
+    ot_source_n = int(ot_config.get("max_source_calibration", 300))
+    ot_target_n = int(ot_config.get("max_target_adaptation", 300))
+    ot_steps = int(ot_config.get("optimization_steps", 1000))
+    ot_learning_rate = float(ot_config.get("learning_rate", 0.01))
+    ot_grid_size = int(ot_config.get("grid_size", 256))
+    rows, diagnostics, ot_diagnostics = [], [], []
     for corruption in corruptions:
         for severity in severities:
             loader = DataLoader(CIFARCDataset(args.cifarc_root, corruption, severity), batch_size=args.batch_size, shuffle=False, num_workers=args.num_workers, pin_memory=True)
@@ -159,6 +166,10 @@ def main():
                 modulo, remainder = int(label_shift["modulo"]), int(label_shift["remainder"])
                 adaptation, adaptation_labels = filter_target_label_shift(adaptation, adaptation_labels, modulo, remainder)
                 evaluation, evaluation_labels = filter_target_label_shift(evaluation, evaluation_labels, modulo, remainder)
+            ot = fit_ot_reweighted_conformal(
+                source_probabilities[:ot_source_n], source_labels[:ot_source_n], adaptation[:ot_target_n], alpha,
+                steps=ot_steps, learning_rate=ot_learning_rate, grid_size=ot_grid_size,
+            )
             safety_policy = fit_shift_stratified_transport_policy(
                 source_probabilities, source_labels, adaptation, alpha, bins=bins,
                 distance_guard=effective_distance_guard(distance_guard),
@@ -186,8 +197,13 @@ def main():
             metrics = {
                 "global_aps": fixed_metrics([_bounded_set(row, global_threshold, 100) for row in evaluation]),
                 "mondrian_aps": fixed_metrics([bounded_mondrian_set(row, mondrian_thresholds, 100) for row in evaluation]),
+                "ot_reweighted": fixed_metrics([probability_threshold_prediction_set(row, ot["probability_threshold"]) for row in evaluation]),
                 "safety_transport": safety,
             }
+            ot_diagnostics.append({
+                "corruption": corruption, "severity": severity, "source_calibration_n": min(len(source_probabilities), ot_source_n),
+                "target_adaptation_n": min(len(adaptation), ot_target_n), **{key: value for key, value in ot.items() if key != "weights"},
+            })
             normalized = normalize_method_rows("CIFAR-100-C", corruption, severity, args.seed, metrics)
             for row in normalized:
                 if row["coverage"] <= 0 or not row["risk_bin_metrics"]:
@@ -198,7 +214,7 @@ def main():
             print(json.dumps(normalized, ensure_ascii=False))
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
-    result = {"status": "evaluated", "schema": "021_crossdomain_v1", "seed": args.seed, "manifest": manifest, "policy_diagnostics": diagnostics, "rows": rows}
+    result = {"status": "evaluated", "schema": "021_crossdomain_ot_v2", "seed": args.seed, "manifest": manifest, "policy_diagnostics": diagnostics, "ot_diagnostics": ot_diagnostics, "rows": rows}
     if extension is not None:
         result.update(extension)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

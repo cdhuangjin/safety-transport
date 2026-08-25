@@ -10,7 +10,8 @@ from pathlib import Path
 import yaml
 
 
-CONFIG_PATH = Path(__file__).resolve().parents[1] / "03_配置" / "021_validation_extension.yaml"
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_PATH = ROOT / "configs" / "021_validation_extension.yaml"
 
 
 def build_run_spec(run_id):

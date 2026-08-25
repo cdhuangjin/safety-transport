@@ -42,7 +42,7 @@ def test_mixed_model_rejects_nonfinite_boundary_solution():
 
 def test_frozen_cifar10c_model_has_finite_inference():
     root = Path(__file__).resolve().parents[2]
-    rows = json.loads((root / "05_运行记录" / "crossdomain_canonical_main_table_submission_5seed.json").read_text(encoding="utf-8"))["rows"]
+    rows = json.loads((root / "results" / "crossdomain_canonical_main_table_submission_5seed.json").read_text(encoding="utf-8"))["rows"]
     summary = fit_random_intercept(extract_safety_mondrian_deltas(rows))
     assert summary["intercept"] == pytest.approx(0.1332, abs=0.005)
     assert math.isfinite(summary["standard_error"])

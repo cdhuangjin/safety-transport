@@ -11,7 +11,7 @@ from shift_cp.shift_stratified_transport import fit_shift_stratified_transport_p
 
 def test_validation_extension_config_has_required_values():
     project_root = Path(__file__).resolve().parents[2]
-    config_path = project_root / "03_配置" / "021_validation_extension.yaml"
+    config_path = project_root / "configs" / "021_validation_extension.yaml"
 
     with config_path.open(encoding="utf-8") as config_file:
         config = yaml.safe_load(config_file)

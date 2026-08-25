@@ -21,3 +21,15 @@ def test_load_seed_rows_rejects_a_mismatched_result_schema(tmp_path):
         assert "unexpected result schema" in str(exc)
     else:
         raise AssertionError("expected schema validation failure")
+
+
+def test_summary_adds_the_direct_exploratory_safety_vs_ot_comparison():
+    rows = [
+        {"dataset": "CIFAR-100-C", "corruption": "fog", "severity": 1, "seed": 5, "method": method,
+         "coverage": coverage, "worst_risk_bin_coverage": worst, "mean_set_size": 2.0}
+        for method, coverage, worst in (("safety", 0.95, 0.90), ("ot_reweighted", 0.70, 0.50), ("mondrian", 0.90, 0.80))
+    ]
+    comparison = summarize_dataset(rows)["CIFAR-100-C"]["safety_vs_ot_reweighted"]
+    assert comparison["n"] == 1
+    assert comparison["delta_mean"] == 0.40
+    assert comparison["analysis"] == "exploratory_direct_baseline"

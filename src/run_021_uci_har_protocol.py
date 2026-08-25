@@ -11,6 +11,7 @@ import yaml
 
 from shift_cp.baselines import bounded_mondrian_set, fit_mondrian_thresholds
 from shift_cp.methods import calibrate_split_aps
+from shift_cp.ot_reweighted_conformal import fit_ot_reweighted_conformal, probability_threshold_prediction_set
 from shift_cp.shift_stratified_transport import _bucket, _proxy, evaluate_shift_stratified_transport_policy, fit_shift_stratified_transport_policy
 from shift_cp.transport_runtime import _bounded_set
 
@@ -76,21 +77,31 @@ def main():
     alpha, classes = 1.0 - float(config["nominal_coverage"]), 6
     global_threshold = calibrate_split_aps(source_probabilities, calibration_y.tolist(), alpha)
     mondrian_thresholds = fit_mondrian_thresholds(source_probabilities, calibration_y.tolist(), alpha, classes)
+    ot_config = config.get("ot_baseline", {})
+    ot_source_n = int(ot_config.get("max_source_calibration", 300))
+    ot_target_n = int(ot_config.get("max_target_adaptation", 300))
+    ot_steps = int(ot_config.get("optimization_steps", 1000))
+    ot_learning_rate = float(ot_config.get("learning_rate", 0.01))
+    ot_grid_size = int(ot_config.get("grid_size", 256))
     rows, diagnostics = [], []
     for group_index, group in enumerate(config["target_subject_groups"], start=1):
         _, target_mask = subject_group_masks(subjects, config["source_subjects"], group)
         target_x, target_y = features[target_mask], labels[target_mask]
         adaptation_x, evaluation_x, adaptation_y, evaluation_y = train_test_split(target_x, target_y, test_size=1.0-float(config["adaptation_fraction"]), stratify=target_y, random_state=int(config["random_seed"])+group_index)
         adaptation, evaluation = model.predict_proba(adaptation_x).tolist(), model.predict_proba(evaluation_x).tolist()
+        ot = fit_ot_reweighted_conformal(
+            source_probabilities[:ot_source_n], calibration_y.tolist()[:ot_source_n], adaptation[:ot_target_n], alpha,
+            steps=ot_steps, learning_rate=ot_learning_rate, grid_size=ot_grid_size,
+        )
         policy = fit_shift_stratified_transport_policy(source_probabilities, calibration_y.tolist(), adaptation, alpha, bins=int(config["risk_bins"]), distance_guard=float(config["distance_guard"]), transport_bins=10, proxy_mode="fused", minimum_target_bin_count=int(config["minimum_target_bin_count"]), safety_distance_fraction=float(config["safety_distance_fraction"]), safety_target_fraction=float(config["safety_target_fraction"]), bin_edge_source="source_target", fallback_mode=config.get("fallback_mode", "hard"))
         proxies, edges = _proxy(evaluation, "fused"), policy["proxy_edges"]
-        metrics = {"global_aps": fixed_metrics(evaluation, evaluation_y.tolist(), [_bounded_set(row, global_threshold, classes) for row in evaluation], proxies, edges), "mondrian": fixed_metrics(evaluation, evaluation_y.tolist(), [bounded_mondrian_set(row, mondrian_thresholds, classes) for row in evaluation], proxies, edges), "safety": evaluate_shift_stratified_transport_policy(evaluation, evaluation_y.tolist(), policy, classes)}
+        metrics = {"global_aps": fixed_metrics(evaluation, evaluation_y.tolist(), [_bounded_set(row, global_threshold, classes) for row in evaluation], proxies, edges), "mondrian": fixed_metrics(evaluation, evaluation_y.tolist(), [bounded_mondrian_set(row, mondrian_thresholds, classes) for row in evaluation], proxies, edges), "ot_reweighted": fixed_metrics(evaluation, evaluation_y.tolist(), [probability_threshold_prediction_set(row, ot["probability_threshold"]) for row in evaluation], proxies, edges), "safety": evaluate_shift_stratified_transport_policy(evaluation, evaluation_y.tolist(), policy, classes)}
         condition = f"subjects-{'-'.join(map(str, group))}"
         for method, value in metrics.items():
             rows.append({"dataset": "UCI-HAR", "corruption": condition, "severity": 1, "seed": group_index, "method": method, **row_with_primary_endpoint(value)})
-        diagnostics.append({"target_subjects": group, "target_adaptation_n": len(adaptation), "target_evaluation_n": len(evaluation), "policy": policy})
+        diagnostics.append({"target_subjects": group, "target_adaptation_n": len(adaptation), "target_evaluation_n": len(evaluation), "policy": policy, "ot": {key: value for key, value in ot.items() if key != "weights"}, "ot_source_calibration_n": min(len(source_probabilities), ot_source_n), "ot_target_adaptation_n": min(len(adaptation), ot_target_n)})
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps({"status": "evaluated", "schema": "021_uci_har_cross_subject_v1", "config": config, "rows": rows, "policy_diagnostics": diagnostics}, ensure_ascii=False, indent=2), encoding="utf-8")
+    args.output.write_text(json.dumps({"status": "evaluated", "schema": "021_uci_har_cross_subject_ot_v2", "config": config, "rows": rows, "policy_diagnostics": diagnostics}, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 if __name__ == "__main__":

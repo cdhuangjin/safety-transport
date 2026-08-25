@@ -2,7 +2,7 @@
 
 Reference implementation and frozen summary outputs for **Safety Transport: Conservative Conformal Calibration under Distribution Shift**.
 
-The repository implements three locked comparison methods—Global APS, Mondrian APS, and Safety Transport—and the Safety Transport mechanisms: risk-stratified calibration, sparse-bin merging, and a transport-distance guard. The release includes the completed UCI-HAR cross-subject protocol and frozen cross-domain summary tables.
+The repository implements Global APS, Mondrian APS, Safety Transport, and a label-free min/max optimal-transport (OT) reweighting baseline following Correia and Louizos (NeurIPS 2025). Safety Transport uses risk-stratified calibration, sparse-bin merging, and a transport-distance guard. The OT baseline is reported as an exploratory direct comparison on CIFAR-100-C and UCI-HAR; it uses only source labels and unlabeled target adaptation probabilities.
 
 ## Scope
 
@@ -47,11 +47,12 @@ No raw observations, image assets, labels, pretrained checkpoints, or private cr
 - `src/` — implementation, runners, analysis scripts, and tests.
 - `configs/` — frozen configurations used for the released protocols.
 - `results/` — frozen summaries and run outputs needed to audit the reported results.
+- `results/figure_source_data/` — CSV files underlying the manuscript figures.
 - `DATA_AVAILABILITY.md` — data access, restrictions, and an exact statement of what is not redistributed.
 
 ## Citation
 
-Please cite the accompanying manuscript and this software release. Repository citation metadata is in `CITATION.cff`.
+Please cite the accompanying manuscript and the `v1.0.0` software release. Repository citation metadata is in `CITATION.cff`.
 
 ## Licence
 

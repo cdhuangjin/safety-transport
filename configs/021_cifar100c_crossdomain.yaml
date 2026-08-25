@@ -14,3 +14,9 @@ adaptation_fraction: 0.25
 minimum_target_bin_count: 50
 safety_distance_fraction: 0.75
 safety_target_fraction: 0.10
+ot_baseline:
+  max_source_calibration: 300
+  max_target_adaptation: 300
+  optimization_steps: 1000
+  learning_rate: 0.01
+  grid_size: 256

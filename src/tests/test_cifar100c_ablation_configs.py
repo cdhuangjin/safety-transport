@@ -3,7 +3,7 @@ from pathlib import Path
 import yaml
 
 
-CONFIG_DIR = Path(__file__).resolve().parents[2] / "03_配置"
+CONFIG_DIR = Path(__file__).resolve().parents[2] / "configs"
 
 
 def _load(name: str):

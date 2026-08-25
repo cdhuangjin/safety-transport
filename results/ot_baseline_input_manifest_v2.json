@@ -1,0 +1,9 @@
+{
+  "status": "ot_baseline_artifact_manifest_v2",
+  "local_data_only": true,
+  "new_dataset_downloaded": false,
+  "cifar100_input": "021_cifar100c_crossdomain_ot/seed{5,17,29}.json",
+  "uci_har_input": "021_uci_har_cross_subject/results_ot_v2.json",
+  "methods": ["global_aps", "mondrian", "ot_reweighted", "safety"],
+  "ot_baseline": "Correia_Louizos_2025_min_max_weighted_cdf"
+}

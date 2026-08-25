@@ -20,7 +20,7 @@ TARGET_LABELS = [0, 1, 2, 1, 2, 0, 1, 2]
 
 
 def test_twaps_config_declares_its_emitted_output_schema():
-    config_path = Path(__file__).resolve().parents[2] / "03_配置" / "021_validation_extension.yaml"
+    config_path = Path(__file__).resolve().parents[2] / "configs" / "021_validation_extension.yaml"
     config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
 
     assert config["twaps_output_schema"] == "021_twaps_extension_v1"

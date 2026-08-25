@@ -76,17 +76,25 @@ def summarize_dataset(rows):
             by_method[row["method"]].append(row)
             paired[(row.get("corruption"), row.get("severity"), row.get("seed"))][row["method"]] = row
         methods = {method: {"count": len(values), "coverage_mean": mean(row["coverage"] for row in values), "worst_bin_mean": mean(row["worst_risk_bin_coverage"] for row in values), "mean_set_size": mean(row["mean_set_size"] for row in values)} for method, values in sorted(by_method.items())}
-        safety, mondrian = [], []
-        for key in sorted(paired):
-            if {"safety", "mondrian"} <= paired[key].keys():
-                safety.append(paired[key]["safety"]["worst_risk_bin_coverage"])
-                mondrian.append(paired[key]["mondrian"]["worst_risk_bin_coverage"])
-        comparison = None
-        if safety:
-            diffs = [left - right for left, right in zip(safety, mondrian)]
-            t_stat, p_value = ttest_paired(safety, mondrian)
-            comparison = {"n": len(diffs), "delta_mean": mean(diffs), "ci95_delta": list(ci95(diffs)), "t_stat": t_stat, "p_value": p_value, "cohen_d": cohen_d(safety, mondrian)}
-        summary[dataset] = {"methods": methods, "safety_vs_mondrian": comparison}
+        def paired_comparison(baseline, analysis=None):
+            safety, reference = [], []
+            for key in sorted(paired):
+                if {"safety", baseline} <= paired[key].keys():
+                    safety.append(paired[key]["safety"]["worst_risk_bin_coverage"])
+                    reference.append(paired[key][baseline]["worst_risk_bin_coverage"])
+            if not safety:
+                return None
+            diffs = [left - right for left, right in zip(safety, reference)]
+            t_stat, p_value = ttest_paired(safety, reference)
+            result = {"n": len(diffs), "delta_mean": mean(diffs), "ci95_delta": list(ci95(diffs)), "t_stat": t_stat, "p_value": p_value, "cohen_d": cohen_d(safety, reference)}
+            if analysis is not None:
+                result["analysis"] = analysis
+            return result
+        summary[dataset] = {
+            "methods": methods,
+            "safety_vs_mondrian": paired_comparison("mondrian"),
+            "safety_vs_ot_reweighted": paired_comparison("ot_reweighted", "exploratory_direct_baseline"),
+        }
     return summary
 
 
@@ -95,11 +103,12 @@ def main():
     parser.add_argument("--cifar10-canonical", required=True)
     parser.add_argument("--cifar100-dir", required=True)
     parser.add_argument("--imagenet-r-dir")
+    parser.add_argument("--cifar100-schema", default="021_crossdomain_v1")
     parser.add_argument("--output-canonical", required=True)
     parser.add_argument("--output-stats", required=True)
     args = parser.parse_args()
     rows = load_cifar10_rows(args.cifar10_canonical)
-    rows.extend(load_seed_rows(args.cifar100_dir, "021_crossdomain_v1"))
+    rows.extend(load_seed_rows(args.cifar100_dir, args.cifar100_schema))
     if args.imagenet_r_dir:
         rows.extend(load_seed_rows(args.imagenet_r_dir, "021_imagenet_r_v1"))
     summary = summarize_dataset(rows)

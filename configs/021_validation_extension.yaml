@@ -1,0 +1,26 @@
+schema: 021_validation_extension_v1
+twaps_output_schema: 021_twaps_extension_v1
+seeds: [5, 17, 29, 41, 53]
+nominal_coverage: 0.90
+risk_bins: [2, 4, 8]
+distance_guards:
+  "off": null
+  low: 0.05
+  default: 0.10
+  high: 0.20
+adaptation_fractions: [0.01, 0.05, 0.25]
+transport_weighted_aps:
+  histogram_bins: 20
+safety_transport:
+  distance_guard: 0.10
+  safety_distance_fraction: 0.0
+  safety_target_fraction: 0.0
+minimum_target_bin_count: 50
+second_model:
+  torchvision_factory: resnet50
+  weights: ResNet50_Weights.IMAGENET1K_V2
+analysis:
+  bootstrap_resamples: 10000
+  bootstrap_seed: 20260824
+  cluster_key: corruption
+output_schema: 021_validation_extension_record_v1
