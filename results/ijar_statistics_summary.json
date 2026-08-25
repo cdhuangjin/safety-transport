@@ -1,0 +1,111 @@
+{
+  "status": "validated",
+  "bootstrap_seed": 20260824,
+  "bootstrap_resamples": 10000,
+  "inputs": [
+    "05_运行记录/canonical_main_table_expanded.json",
+    "05_运行记录/crossdomain_canonical_main_table_submission_5seed.json",
+    "05_运行记录/021_cifar100c_crossdomain/ablation_no_distance_guard_seed{5,17,29}.json",
+    "05_运行记录/021_cifar100c_crossdomain/ablation_sparse_adaptation{,_no_merge}_seed{5,17,29}.json"
+  ],
+  "dataset_effects": {
+    "CIFAR-10-C": {
+      "n_condition_seed_pairs": 475,
+      "n_corruption_clusters": 19,
+      "delta_mean": 0.1332263325956696,
+      "bootstrap_method": "10,000 corruption-cluster resamples; seed 20260824",
+      "bootstrap_ci95": [
+        0.11223662390845875,
+        0.1534489403525364
+      ],
+      "sign_test": {
+        "n_pairs": 475,
+        "n_nonzero": 475,
+        "positive": 461,
+        "negative": 14,
+        "ties": 0,
+        "p_value_two_sided": 5.948615799589703e-117
+      }
+    },
+    "CIFAR-100-C": {
+      "n_condition_seed_pairs": 18,
+      "n_corruption_clusters": 2,
+      "delta_mean": 0.20241082375282987,
+      "bootstrap_method": "10,000 corruption-cluster resamples; seed 20260824",
+      "bootstrap_ci95": [
+        0.1693786051199263,
+        0.23544304238573352
+      ],
+      "sign_test": {
+        "n_pairs": 18,
+        "n_nonzero": 18,
+        "positive": 18,
+        "negative": 0,
+        "ties": 0,
+        "p_value_two_sided": 7.62939453125e-06
+      }
+    },
+    "ImageNet-R": {
+      "n_condition_seed_pairs": 5,
+      "n_corruption_clusters": 1,
+      "delta_mean": 0.11252032926224469,
+      "bootstrap_method": "10,000 corruption-cluster resamples; seed 20260824",
+      "bootstrap_ci95": [
+        0.11252032926224469,
+        0.11252032926224469
+      ],
+      "sign_test": {
+        "n_pairs": 5,
+        "n_nonzero": 5,
+        "positive": 5,
+        "negative": 0,
+        "ties": 0,
+        "p_value_two_sided": 0.0625
+      }
+    }
+  },
+  "validated_ablations": {
+    "transport_distance_guard": {
+      "n_pairs": 18,
+      "delta_worst_bin_mean": 0.13442280925724642,
+      "sign_test": {
+        "n_pairs": 18,
+        "n_nonzero": 11,
+        "positive": 11,
+        "negative": 0,
+        "ties": 7,
+        "p_value_two_sided": 0.0009765625
+      },
+      "validated_input_files": [
+        "021_cifar100c_crossdomain/seed{5,17,29}.json",
+        "021_cifar100c_crossdomain/ablation_no_distance_guard_seed{5,17,29}.json"
+      ]
+    },
+    "sparse_bin_merging_1pct_adaptation": {
+      "n_pairs": 18,
+      "delta_worst_bin_mean": 0.06347558986178098,
+      "sign_test": {
+        "n_pairs": 18,
+        "n_nonzero": 18,
+        "positive": 17,
+        "negative": 1,
+        "ties": 0,
+        "p_value_two_sided": 0.00014495849609375
+      },
+      "validated_input_files": [
+        "021_cifar100c_crossdomain/ablation_sparse_adaptation_seed{5,17,29}.json",
+        "021_cifar100c_crossdomain/ablation_sparse_adaptation_no_merge_seed{5,17,29}.json"
+      ]
+    }
+  },
+  "figures": [
+    "ijar_forest_condition_effect",
+    "ijar_pareto_coverage_set_size",
+    "ijar_guard_sparse_bin_diagnostic"
+  ],
+  "validation": {
+    "all_input_and_derived_values_finite": true,
+    "matched_safety_mondrian_pairs": 498,
+    "matched_ablation_pairs": 36
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "status": "crossdomain_stats_report",
+  "dataset_summaries": {
+    "CIFAR-10-C": {
+      "methods": {
+        "global_aps": {
+          "count": 475,
+          "coverage_mean": 0.9900853333333333,
+          "worst_bin_mean": 0.9809840947720093,
+          "mean_set_size": 6.928272842105263
+        },
+        "mondrian": {
+          "count": 475,
+          "coverage_mean": 0.955472,
+          "worst_bin_mean": 0.8191649306721017,
+          "mean_set_size": 5.850087017543859
+        },
+        "safety": {
+          "count": 475,
+          "coverage_mean": 0.9791781052631578,
+          "worst_bin_mean": 0.9523912632677712,
+          "mean_set_size": 7.230061754385965
+        }
+      },
+      "safety_vs_mondrian": {
+        "n": 475,
+        "delta_mean": 0.13322633259566957,
+        "ci95_delta": [
+          0.12667448426417818,
+          0.13977818092716096
+        ],
+        "t_stat": 39.85495369793959,
+        "p_value": 1.8727531571321318e-153,
+        "cohen_d": 2.7093070247740427
+      }
+    },
+    "CIFAR-100-C": {
+      "methods": {
+        "global_aps": {
+          "count": 18,
+          "coverage_mean": 0.9456592592592593,
+          "worst_bin_mean": 0.702799327871158,
+          "mean_set_size": 70.71737777777778
+        },
+        "mondrian": {
+          "count": 18,
+          "coverage_mean": 0.9361925925925926,
+          "worst_bin_mean": 0.7168635921829692,
+          "mean_set_size": 68.82925185185185
+        },
+        "safety": {
+          "count": 18,
+          "coverage_mean": 0.974162962962963,
+          "worst_bin_mean": 0.9192744159357991,
+          "mean_set_size": 75.79614814814815
+        }
+      },
+      "safety_vs_mondrian": {
+        "n": 18,
+        "delta_mean": 0.20241082375282987,
+        "ci95_delta": [
+          0.15959245284648527,
+          0.24522919465917448
+        ],
+        "t_stat": 9.265303797365208,
+        "p_value": 4.6813196904839816e-08,
+        "cohen_d": 2.1682653292485146
+      }
+    },
+    "ImageNet-R": {
+      "methods": {
+        "global_aps": {
+          "count": 5,
+          "coverage_mean": 0.9011377777777778,
+          "worst_bin_mean": 0.6660943679077969,
+          "mean_set_size": 529.5964977777778
+        },
+        "mondrian": {
+          "count": 5,
+          "coverage_mean": 0.8831377777777778,
+          "worst_bin_mean": 0.7477477470434867,
+          "mean_set_size": 441.8602044444445
+        },
+        "safety": {
+          "count": 5,
+          "coverage_mean": 0.91496,
+          "worst_bin_mean": 0.8602680763057313,
+          "mean_set_size": 563.1013155555555
+        }
+      },
+      "safety_vs_mondrian": {
+        "n": 5,
+        "delta_mean": 0.11252032926224469,
+        "ci95_delta": [
+          0.10804464265543837,
+          0.116996015869051
+        ],
+        "t_stat": 49.275086646732056,
+        "p_value": 1.0149628805660213e-06,
+        "cohen_d": 34.86147826458513
+      }
+    }
+  }
+}

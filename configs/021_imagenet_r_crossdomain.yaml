@@ -1,0 +1,8 @@
+project: shift_cp_021
+dataset: ImageNet-R
+nominal_coverage: 0.90
+seeds: [5, 17, 29]
+adaptation_fraction: 0.25
+minimum_target_bin_count: 50
+safety_distance_fraction: 0.75
+safety_target_fraction: 0.10

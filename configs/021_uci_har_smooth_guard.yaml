@@ -1,0 +1,18 @@
+project: shift_cp_021
+dataset: UCI-HAR
+source_subjects: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+target_subject_groups: [[21, 22], [23, 24], [25, 26], [27, 28], [29, 30]]
+nominal_coverage: 0.90
+source_calibration_fraction: 0.30
+adaptation_fraction: 0.50
+risk_bins: 4
+minimum_target_bin_count: 30
+distance_guard: 0.10
+safety_distance_fraction: 0.75
+safety_target_fraction: 0.10
+fallback_mode: smooth
+random_seed: 20260825
+classifier:
+  name: random_forest
+  n_estimators: 300
+  max_features: sqrt
