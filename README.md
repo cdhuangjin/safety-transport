@@ -51,7 +51,7 @@ No raw observations, image assets, labels, pretrained checkpoints, or private cr
 
 ## Citation
 
-Please cite the accompanying manuscript and this software release. The repository citation metadata is in `CITATION.cff`; the DOI will be added after the associated Zenodo record is published.
+Please cite the accompanying manuscript and this software release. Repository citation metadata is in `CITATION.cff`.
 
 ## Licence
 
