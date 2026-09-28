@@ -1,0 +1,103 @@
+{
+  "conditions": 27,
+  "coverage_difference_safety_minus_global": {
+    "families": [
+      "elastic_transform",
+      "frost",
+      "gaussian_blur",
+      "glass_blur",
+      "pixelate",
+      "saturate",
+      "spatter",
+      "speckle_noise",
+      "zoom_blur"
+    ],
+    "family_equal_difference": 0.10512884673538699,
+    "95pct_family_cluster_bootstrap_ci": [
+      0.07772039914425842,
+      0.1354142494355048
+    ],
+    "unit": "corruption family; severities averaged within family"
+  },
+  "coverage_difference_weighted_aps_minus_global": {
+    "families": [
+      "elastic_transform",
+      "frost",
+      "gaussian_blur",
+      "glass_blur",
+      "pixelate",
+      "saturate",
+      "spatter",
+      "speckle_noise",
+      "zoom_blur"
+    ],
+    "family_equal_difference": -0.18077143465743434,
+    "95pct_family_cluster_bootstrap_ci": [
+      -0.2524162836098066,
+      -0.11305235028915132
+    ],
+    "unit": "corruption family; severities averaged within family",
+    "comparison": "weighted_aps_minus_global"
+  },
+  "set_size_difference_safety_minus_global": {
+    "families": [
+      "elastic_transform",
+      "frost",
+      "gaussian_blur",
+      "glass_blur",
+      "pixelate",
+      "saturate",
+      "spatter",
+      "speckle_noise",
+      "zoom_blur"
+    ],
+    "family_equal_difference": 2.9815407407407406,
+    "95pct_family_cluster_bootstrap_ci": [
+      1.9480962962962975,
+      4.277873518518522
+    ],
+    "unit": "corruption family; severities averaged within family"
+  },
+  "set_size_difference_weighted_aps_minus_global": {
+    "families": [
+      "elastic_transform",
+      "frost",
+      "gaussian_blur",
+      "glass_blur",
+      "pixelate",
+      "saturate",
+      "spatter",
+      "speckle_noise",
+      "zoom_blur"
+    ],
+    "family_equal_difference": -4.3825777777777795,
+    "95pct_family_cluster_bootstrap_ci": [
+      -7.914627592592594,
+      -0.6346000000000016
+    ],
+    "unit": "corruption family; severities averaged within family",
+    "comparison": "weighted_aps_minus_global"
+  },
+  "mean": {
+    "global_aps": {
+      "coverage": 0.9629259259259259,
+      "worst_bin_coverage": 0.7937880213497003,
+      "mean_set_size": 71.08666666666666,
+      "full_set_rate": 0.0
+    },
+    "safety": {
+      "coverage": 0.9799777777777777,
+      "worst_bin_coverage": 0.8989168680850873,
+      "mean_set_size": 74.0682074074074,
+      "full_set_rate": 0.02308148148148148
+    },
+    "weighted_aps": {
+      "coverage": 0.9381037037037039,
+      "worst_bin_coverage": 0.6130165866922659,
+      "mean_set_size": 66.70408888888889,
+      "full_set_rate": 0.2426444444444444
+    }
+  },
+  "mean_calibration_weight_ess": 300.5423706144841,
+  "mean_infinite_threshold_rate": 0.2426444444444444
+}

@@ -1,0 +1,7 @@
+# Keep private/raw inputs and per-example outputs out of the public R22 bundle.
+*.npz
+*.npy
+**/ordered_paths.json
+**/frozen_fits.json
+**/raw_evaluation.npz
+**/*per_example*traces*

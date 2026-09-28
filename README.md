@@ -50,9 +50,9 @@ No raw observations, image assets, labels, pretrained checkpoints, or private cr
 - `results/figure_source_data/` — CSV files underlying the manuscript figures.
 - `DATA_AVAILABILITY.md` — data access, restrictions, and an exact statement of what is not redistributed.
 
-## R21 reproduction materials
+## R21 and R22 reproduction materials
 
-The selected R21 analysis code, protocols, hash manifests, and frozen aggregate records are in [`reproducibility/r21/`](reproducibility/r21/README.md). This package excludes manuscript files, figures, caches, and per-example arrays. Cache-based reruns require separately restored inputs; see its README and `DATA_AVAILABILITY.md` for the scope and limitations.
+The selected R21 analysis code, protocols, hash manifests, and frozen aggregate records are in [`reproducibility/r21/`](reproducibility/r21/README.md). The R22 code-only reproduction bundle is in [`reproducibility/r22/`](reproducibility/r22/README.md). Both bundles exclude manuscript and supplement files, caches, and per-example arrays. The R22 records retain the ImageNet-D pooled result and material full-set fallback, as well as the historical CIFAR-10-C provenance discrepancy. Cache-based reruns require separately restored inputs; see the bundle READMEs and `DATA_AVAILABILITY.md` for scope and limitations.
 
 ## Citation
 

@@ -1,0 +1,23 @@
+{
+  "records_checked": 840,
+  "summary_rows_checked": 45,
+  "trace_arrays": 4275,
+  "evaluation_rows_across_configurations": 4950000,
+  "records_by_dataset": {
+    "cifar100c_family_screen": 360,
+    "cifar100c_heldout_family": 405,
+    "imagenet_r_convnext_tiny": 75
+  },
+  "fixed_bin_safety_ge_global_checks": 840,
+  "pointwise_hit_and_size_containment_checks": 840,
+  "q1_full_support_bin_uses_checked": 678,
+  "q1_support_sizes": {
+    "CIFAR-100-C": 100,
+    "ImageNet-R ConvNeXt-Tiny output": 1000
+  },
+  "passed": true,
+  "protocol_sha256": "0af9d2071653a3ea3b114692af42f76338231f88948d93ba00f602c9fc298744",
+  "code_sha256": "6cd43c74aae020dd57cd016398f240464f304b99268363ec2d91ec7ae6177591",
+  "records_sha256": "9b37404044100f33ed6eb04e9ce8af0e933a36f0eeaa7f45d293cc106fe3216b",
+  "traces_sha256": "d3afa19d1444e0aba56c8d7b1aedf092fd5df1ae421d103b8c28cc2bba50eba0"
+}

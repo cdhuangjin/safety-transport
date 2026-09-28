@@ -1,0 +1,9 @@
+{
+  "conditions": 57,
+  "q_safety_below_q_global": 0,
+  "per_example_hit_containment_violations": 0,
+  "per_example_set_size_containment_violations": 0,
+  "fixed_bin_coverage_violations": 0,
+  "raw_trace_reconstruction_mismatches": 0,
+  "result": "PASS"
+}

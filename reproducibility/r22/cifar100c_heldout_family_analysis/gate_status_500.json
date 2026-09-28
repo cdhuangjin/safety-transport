@@ -1,0 +1,11 @@
+{
+  "decision": "GO",
+  "conditions": 27,
+  "by_budget": {
+    "500": {
+      "worst_ge_90": 26,
+      "smaller_than_safety": 27,
+      "mean_size": 41.12685925925926
+    }
+  }
+}

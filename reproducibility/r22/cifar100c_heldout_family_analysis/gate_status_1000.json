@@ -1,0 +1,8 @@
+{
+  "decision": "GO",
+  "conditions": 27,
+  "certified_coverage_conditions": 26,
+  "certified_smaller_than_safety_conditions": 27,
+  "mean_certified_size": 35.36689876543209,
+  "mean_safety_size": 73.52793580246913
+}

@@ -1,0 +1,41 @@
+{
+  "protocol_sha256": "0af9d2071653a3ea3b114692af42f76338231f88948d93ba00f602c9fc298744",
+  "code_sha256": "6cd43c74aae020dd57cd016398f240464f304b99268363ec2d91ec7ae6177591",
+  "records_sha256": "9b37404044100f33ed6eb04e9ce8af0e933a36f0eeaa7f45d293cc106fe3216b",
+  "traces_sha256": "d3afa19d1444e0aba56c8d7b1aedf092fd5df1ae421d103b8c28cc2bba50eba0",
+  "input_cache_sha256": {
+    "cifar100c_family_screen_source": "1008db82198d7b176cc2c60f8006ec684078e23259c0d89b1ae8c96d665ad5b7",
+    "cifar100c_heldout_family_source": "1008db82198d7b176cc2c60f8006ec684078e23259c0d89b1ae8c96d665ad5b7",
+    "imagenet_r_source": "f2a75834ecb4f2ea79ee7be3ea44997c88bc9081b7ce3a9621cba38bb7d9fd7c",
+    "imagenet_r_target": "e602b2872da0e398e263262f6b8e16e8f162f569cc0db0ec99485d11375968ae"
+  },
+  "families_screen": [
+    "brightness",
+    "contrast",
+    "defocus_blur",
+    "impulse_noise",
+    "jpeg_compression",
+    "motion_blur",
+    "shot_noise",
+    "snow"
+  ],
+  "families_holdout": [
+    "elastic_transform",
+    "frost",
+    "gaussian_blur",
+    "glass_blur",
+    "pixelate",
+    "saturate",
+    "spatter",
+    "speckle_noise",
+    "zoom_blur"
+  ],
+  "imagenet_r_split_seeds": [
+    5,
+    17,
+    29,
+    41,
+    53
+  ],
+  "unique_configs": 15
+}

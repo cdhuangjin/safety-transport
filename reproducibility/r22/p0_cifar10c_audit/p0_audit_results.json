@@ -1,0 +1,72 @@
+{
+  "aps_constructor_counterexample": {
+    "corrected_global_score_threshold_set": [
+      0
+    ],
+    "corrected_global_subset_safety": true,
+    "corrected_safety_score_threshold_set": [
+      0
+    ],
+    "global_q": 0.7,
+    "old_global_prefix_set": [
+      0,
+      1
+    ],
+    "old_global_subset_safety": false,
+    "old_safety_score_threshold_set": [
+      0
+    ],
+    "probabilities": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "safety_q": 0.8
+  },
+  "canonical_475_cell_table": {
+    "checks": {
+      "expected_475_rows_per_method": true,
+      "method_condition_sets_match": true,
+      "row_counts": {
+        "global_aps": 475,
+        "mondrian": 475,
+        "safety": 475
+      },
+      "unique_conditions": 475
+    },
+    "means": {
+      "global_aps": {
+        "coverage": 0.9900853333333333,
+        "mean_set_size": 6.928272842105263,
+        "worst_risk_bin_coverage": 0.9809840947720093
+      },
+      "mondrian": {
+        "coverage": 0.955472,
+        "mean_set_size": 5.850087017543859,
+        "worst_risk_bin_coverage": 0.8191649306721017
+      },
+      "safety": {
+        "coverage": 0.9791781052631578,
+        "mean_set_size": 7.230061754385965,
+        "worst_risk_bin_coverage": 0.9523912632677712
+      }
+    },
+    "paired_counts": {
+      "safety_lower_marginal_coverage_than_global": 352,
+      "safety_lower_worst_bin_than_global": 368,
+      "safety_smaller_set_than_global": 208
+    }
+  },
+  "interpretation": "The canonical table's row counts and means can be recomputed, but its records do not carry per-example candidate scores, thresholds, or frozen evaluation-bin assignments. The helper-level constructor mismatch is verified; attribution of the historical 475-cell result to that mismatch requires the original run traces or a frozen rerun.",
+  "separate_seed5_57_cell_reanalysis": {
+    "conditions": 57,
+    "families": 19,
+    "records_contain_thresholds_or_per_example_traces": false,
+    "separate_from_475_condition_seed_table": true,
+    "severities": [
+      1,
+      3,
+      5
+    ]
+  }
+}

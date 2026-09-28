@@ -1,0 +1,590 @@
+{
+  "analysis": "CIFAR-100-C held-out corruption-family reaggregation",
+  "input_sha256": {
+    "all_results_1000.json": "17f8e5a0ecce66fa01c017b8e0bb85013d070d438b2acc042bfcaae529ac8be9",
+    "all_results_500.json": "18f64017e5b2a26445411947fb4c60dcf2e2dc6bc82ccab36c4de18e0ecfa0f1",
+    "protocol.md": "e4dc6d4a51ff80fe94dbc56080e05c3d53c8096ab218a7f9165f86fd5d12b592",
+    "cache_manifest.json": "a29d6560c6b1050680abbba05ac3c6ab42fb6fab82478150c85af782263807a0",
+    "independent_reanalysis_1000.json": "0c2299dad34fbc4b7b4e7ca58bab50ffcfc0592b4b1dfed653aebbd8575f055c",
+    "independent_reanalysis_500.json": "c4340af8cd7c8f08bfa93eeb2375fbd85806bb6ad8f7be19a26de340346cfe68"
+  },
+  "provenance": {
+    "independent_reanalysis_status_1000": "exact_match",
+    "verified_conditions": 27,
+    "verified_method_rows": 135,
+    "evaluation_records_per_condition": 7500,
+    "independent_reanalysis_status_500": "exact_match"
+  },
+  "design": {
+    "family_clusters": 9,
+    "conditions": 27,
+    "severity_levels_per_family": 3,
+    "target_label_audit_budget_per_condition": [
+      500,
+      1000
+    ],
+    "bootstrap": {
+      "unit": "corruption family; severities averaged within family",
+      "replicates": 50000,
+      "seed": 20260926,
+      "interval": "percentile 95% cluster-bootstrap interval"
+    }
+  },
+  "metrics": {
+    "source_global": {
+      "coverage": {
+        "condition_mean": 0.9615012345679013,
+        "family_equal_mean": 0.9615012345679013,
+        "cluster_bootstrap_95pct_ci": [
+          0.955758024691358,
+          0.9662222222222222
+        ],
+        "condition_median": 0.9681333333333333,
+        "condition_q05_q95": [
+          0.9203866666666667,
+          0.9856133333333333
+        ],
+        "conditions_worst_bin_ge_0_90": 1
+      },
+      "worst_bin_coverage": {
+        "condition_mean": 0.7455213771949575,
+        "family_equal_mean": 0.7455213771949576,
+        "cluster_bootstrap_95pct_ci": [
+          0.717726301282274,
+          0.7700359763190148
+        ],
+        "condition_median": 0.753731343283582,
+        "condition_q05_q95": [
+          0.6226586712428256,
+          0.8491570137146391
+        ],
+        "conditions_worst_bin_ge_0_90": 1
+      },
+      "mean_set_size": {
+        "condition_mean": 70.4637925925926,
+        "family_equal_mean": 70.4637925925926,
+        "cluster_bootstrap_95pct_ci": [
+          67.23161975308642,
+          73.6153925925926
+        ],
+        "condition_median": 71.66813333333333,
+        "condition_q05_q95": [
+          53.395293333333335,
+          86.95034666666668
+        ],
+        "conditions_worst_bin_ge_0_90": 1
+      }
+    },
+    "source_mondrian": {
+      "coverage": {
+        "condition_mean": 0.9615901234567902,
+        "family_equal_mean": 0.9615901234567902,
+        "cluster_bootstrap_95pct_ci": [
+          0.9562864197530865,
+          0.9669333333333334
+        ],
+        "condition_median": 0.9642666666666667,
+        "condition_q05_q95": [
+          0.9274666666666667,
+          0.9860266666666666
+        ],
+        "conditions_worst_bin_ge_0_90": 2
+      },
+      "worst_bin_coverage": {
+        "condition_mean": 0.7823986796439494,
+        "family_equal_mean": 0.7823986796439493,
+        "cluster_bootstrap_95pct_ci": [
+          0.7456274614513891,
+          0.8117842724786868
+        ],
+        "condition_median": 0.7931769722814499,
+        "condition_q05_q95": [
+          0.6746221796800219,
+          0.8929275591129388
+        ],
+        "conditions_worst_bin_ge_0_90": 2
+      },
+      "mean_set_size": {
+        "condition_mean": 69.47289876543209,
+        "family_equal_mean": 69.47289876543209,
+        "cluster_bootstrap_95pct_ci": [
+          66.40150135802469,
+          72.44460333333335
+        ],
+        "condition_median": 70.53013333333334,
+        "condition_q05_q95": [
+          53.34952,
+          85.37276
+        ],
+        "conditions_worst_bin_ge_0_90": 2
+      }
+    },
+    "safety": {
+      "coverage": {
+        "condition_mean": 0.9800592592592592,
+        "family_equal_mean": 0.9800592592592593,
+        "cluster_bootstrap_95pct_ci": [
+          0.9763851851851852,
+          0.9835259259259258
+        ],
+        "condition_median": 0.9784,
+        "condition_q05_q95": [
+          0.96708,
+          0.9959199999999999
+        ],
+        "conditions_worst_bin_ge_0_90": 16
+      },
+      "worst_bin_coverage": {
+        "condition_mean": 0.8885523783715783,
+        "family_equal_mean": 0.8885523783715783,
+        "cluster_bootstrap_95pct_ci": [
+          0.8637352772143667,
+          0.9136661520639064
+        ],
+        "condition_median": 0.9026622296173045,
+        "condition_q05_q95": [
+          0.7569279012105595,
+          0.9875721028118465
+        ],
+        "conditions_worst_bin_ge_0_90": 16
+      },
+      "mean_set_size": {
+        "condition_mean": 73.52793580246913,
+        "family_equal_mean": 73.52793580246913,
+        "cluster_bootstrap_95pct_ci": [
+          69.97855123456789,
+          77.06497283950618
+        ],
+        "condition_median": 71.66813333333333,
+        "condition_q05_q95": [
+          58.25382666666667,
+          89.77258666666667
+        ],
+        "conditions_worst_bin_ge_0_90": 16
+      }
+    },
+    "ordinary_target_bin": {
+      "coverage": {
+        "condition_mean": 0.8996493827160493,
+        "family_equal_mean": 0.8996493827160494,
+        "cluster_bootstrap_95pct_ci": [
+          0.8954913580246914,
+          0.9035506172839507
+        ],
+        "condition_median": 0.8989333333333334,
+        "condition_q05_q95": [
+          0.8902933333333334,
+          0.9126933333333334
+        ],
+        "conditions_worst_bin_ge_0_90": 1
+      },
+      "worst_bin_coverage": {
+        "condition_mean": 0.8773354458020732,
+        "family_equal_mean": 0.8773354458020735,
+        "cluster_bootstrap_95pct_ci": [
+          0.8711423814698792,
+          0.8834585848649119
+        ],
+        "condition_median": 0.8806404657933042,
+        "condition_q05_q95": [
+          0.8471136297634367,
+          0.895749065365256
+        ],
+        "conditions_worst_bin_ge_0_90": 1
+      },
+      "mean_set_size": {
+        "condition_mean": 27.013861728395064,
+        "family_equal_mean": 27.013861728395064,
+        "cluster_bootstrap_95pct_ci": [
+          19.87040987654321,
+          35.59645925925926
+        ],
+        "condition_median": 17.776533333333333,
+        "condition_q05_q95": [
+          14.318306666666667,
+          58.25357333333333
+        ],
+        "conditions_worst_bin_ge_0_90": 1
+      }
+    },
+    "certified_target_bin": {
+      "coverage": {
+        "condition_mean": 0.9380543209876543,
+        "family_equal_mean": 0.9380543209876543,
+        "cluster_bootstrap_95pct_ci": [
+          0.9349825925925925,
+          0.941362962962963
+        ],
+        "condition_median": 0.9369333333333333,
+        "condition_q05_q95": [
+          0.9293733333333334,
+          0.94884
+        ],
+        "conditions_worst_bin_ge_0_90": 26
+      },
+      "worst_bin_coverage": {
+        "condition_mean": 0.9198883417018645,
+        "family_equal_mean": 0.9198883417018645,
+        "cluster_bootstrap_95pct_ci": [
+          0.9157668707669416,
+          0.9243455531809447
+        ],
+        "condition_median": 0.9213846651569072,
+        "condition_q05_q95": [
+          0.9049213349802928,
+          0.931477593636661
+        ],
+        "conditions_worst_bin_ge_0_90": 26
+      },
+      "mean_set_size": {
+        "condition_mean": 35.36689876543209,
+        "family_equal_mean": 35.366898765432104,
+        "cluster_bootstrap_95pct_ci": [
+          27.17921938271605,
+          45.286446049382725
+        ],
+        "condition_median": 26.111733333333333,
+        "condition_q05_q95": [
+          20.788573333333332,
+          70.38385333333332
+        ],
+        "conditions_worst_bin_ge_0_90": 26
+      }
+    }
+  },
+  "paired_safety_effects": {
+    "safety_minus_source_global": {
+      "coverage": {
+        "family_equal_mean_difference": 0.01855802469135802,
+        "cluster_bootstrap_95pct_ci": [
+          0.014103703703703946,
+          0.022814814814815065
+        ],
+        "families_safety_higher": 9,
+        "families_equal": 0
+      },
+      "worst_bin_coverage": {
+        "family_equal_mean_difference": 0.14303100117662082,
+        "cluster_bootstrap_95pct_ci": [
+          0.11055971482317062,
+          0.18542570873808512
+        ],
+        "families_safety_higher": 9,
+        "families_equal": 0
+      },
+      "mean_set_size": {
+        "family_equal_mean_difference": 3.064143209876543,
+        "cluster_bootstrap_95pct_ci": [
+          2.367199999999997,
+          3.8469609876543
+        ],
+        "families_safety_higher": 9,
+        "families_equal": 0
+      }
+    },
+    "safety_over_source_global_set_size_ratio": {
+      "family_equal_mean_ratio": 1.0432680894250594,
+      "cluster_bootstrap_95pct_ci": [
+        1.0338482943965932,
+        1.0535872297854554
+      ],
+      "families_safety_smaller": 0
+    },
+    "safety_minus_source_mondrian": {
+      "coverage": {
+        "family_equal_mean_difference": 0.01846913580246913,
+        "cluster_bootstrap_95pct_ci": [
+          0.014330864197530824,
+          0.02321975308641966
+        ],
+        "families_safety_higher": 9,
+        "families_equal": 0
+      },
+      "worst_bin_coverage": {
+        "family_equal_mean_difference": 0.1061536987276291,
+        "cluster_bootstrap_95pct_ci": [
+          0.06764821509416252,
+          0.1594581964866757
+        ],
+        "families_safety_higher": 9,
+        "families_equal": 0
+      },
+      "mean_set_size": {
+        "family_equal_mean_difference": 4.055037037037038,
+        "cluster_bootstrap_95pct_ci": [
+          3.3070196296296337,
+          4.9371644444444485
+        ],
+        "families_safety_higher": 9,
+        "families_equal": 0
+      }
+    },
+    "safety_over_source_mondrian_set_size_ratio": {
+      "family_equal_mean_ratio": 1.057953258730768,
+      "cluster_bootstrap_95pct_ci": [
+        1.0484722131261595,
+        1.0694648518015606
+      ],
+      "families_safety_smaller": 0
+    }
+  },
+  "per_family": {
+    "source_global": {
+      "elastic_transform": {
+        "coverage": 0.9662666666666667,
+        "worst_bin_coverage": 0.7616842740141024,
+        "mean_set_size": 68.63084444444445
+      },
+      "frost": {
+        "coverage": 0.9653777777777778,
+        "worst_bin_coverage": 0.7670984953186825,
+        "mean_set_size": 69.3032888888889
+      },
+      "gaussian_blur": {
+        "coverage": 0.9578222222222221,
+        "worst_bin_coverage": 0.7760320751915976,
+        "mean_set_size": 69.73213333333332
+      },
+      "glass_blur": {
+        "coverage": 0.9627111111111111,
+        "worst_bin_coverage": 0.6660879880579222,
+        "mean_set_size": 77.67933333333333
+      },
+      "pixelate": {
+        "coverage": 0.9602222222222222,
+        "worst_bin_coverage": 0.738314862214871,
+        "mean_set_size": 72.54702222222222
+      },
+      "saturate": {
+        "coverage": 0.9423555555555555,
+        "worst_bin_coverage": 0.6878266451918492,
+        "mean_set_size": 61.58760000000001
+      },
+      "spatter": {
+        "coverage": 0.9594222222222223,
+        "worst_bin_coverage": 0.7487074453771393,
+        "mean_set_size": 65.52777777777777
+      },
+      "speckle_noise": {
+        "coverage": 0.9661333333333334,
+        "worst_bin_coverage": 0.7609492282207424,
+        "mean_set_size": 77.42431111111111
+      },
+      "zoom_blur": {
+        "coverage": 0.9732,
+        "worst_bin_coverage": 0.8029913811677108,
+        "mean_set_size": 71.74182222222223
+      }
+    },
+    "source_mondrian": {
+      "elastic_transform": {
+        "coverage": 0.968311111111111,
+        "worst_bin_coverage": 0.7933234933635892,
+        "mean_set_size": 67.8583111111111
+      },
+      "frost": {
+        "coverage": 0.965911111111111,
+        "worst_bin_coverage": 0.8046943150099475,
+        "mean_set_size": 68.31573333333333
+      },
+      "gaussian_blur": {
+        "coverage": 0.9622666666666667,
+        "worst_bin_coverage": 0.8179110919358928,
+        "mean_set_size": 68.89546666666666
+      },
+      "glass_blur": {
+        "coverage": 0.9507555555555557,
+        "worst_bin_coverage": 0.6576268600383853,
+        "mean_set_size": 76.2668
+      },
+      "pixelate": {
+        "coverage": 0.9606666666666666,
+        "worst_bin_coverage": 0.7899375140634798,
+        "mean_set_size": 71.43742222222222
+      },
+      "saturate": {
+        "coverage": 0.9484444444444445,
+        "worst_bin_coverage": 0.7484987388261142,
+        "mean_set_size": 61.05195555555556
+      },
+      "spatter": {
+        "coverage": 0.9630222222222221,
+        "worst_bin_coverage": 0.7911670992737347,
+        "mean_set_size": 64.72386666666667
+      },
+      "speckle_noise": {
+        "coverage": 0.9580888888888889,
+        "worst_bin_coverage": 0.7846884225466991,
+        "mean_set_size": 76.0216
+      },
+      "zoom_blur": {
+        "coverage": 0.9768444444444445,
+        "worst_bin_coverage": 0.8537405817377001,
+        "mean_set_size": 70.68493333333333
+      }
+    },
+    "safety": {
+      "elastic_transform": {
+        "coverage": 0.9878666666666666,
+        "worst_bin_coverage": 0.9356339341248584,
+        "mean_set_size": 72.27933333333333
+      },
+      "frost": {
+        "coverage": 0.983688888888889,
+        "worst_bin_coverage": 0.894335359635522,
+        "mean_set_size": 73.12093333333334
+      },
+      "gaussian_blur": {
+        "coverage": 0.9812888888888889,
+        "worst_bin_coverage": 0.8965298309881403,
+        "mean_set_size": 72.60497777777778
+      },
+      "glass_blur": {
+        "coverage": 0.9842222222222222,
+        "worst_bin_coverage": 0.9542560534898539,
+        "mean_set_size": 83.21817777777777
+      },
+      "pixelate": {
+        "coverage": 0.9787555555555555,
+        "worst_bin_coverage": 0.8812200218507199,
+        "mean_set_size": 74.92262222222222
+      },
+      "saturate": {
+        "coverage": 0.9725333333333334,
+        "worst_bin_coverage": 0.840179234016735,
+        "mean_set_size": 64.27893333333334
+      },
+      "spatter": {
+        "coverage": 0.9754666666666667,
+        "worst_bin_coverage": 0.8280829950693117,
+        "mean_set_size": 66.91768888888889
+      },
+      "speckle_noise": {
+        "coverage": 0.9715111111111111,
+        "worst_bin_coverage": 0.8676363645995383,
+        "mean_set_size": 79.4464888888889
+      },
+      "zoom_blur": {
+        "coverage": 0.9852,
+        "worst_bin_coverage": 0.8990976115695252,
+        "mean_set_size": 74.96226666666668
+      }
+    },
+    "ordinary_target_bin": {
+      "elastic_transform": {
+        "coverage": 0.9026222222222221,
+        "worst_bin_coverage": 0.8729238548200374,
+        "mean_set_size": 21.01951111111111
+      },
+      "frost": {
+        "coverage": 0.9045777777777778,
+        "worst_bin_coverage": 0.8807877674213861,
+        "mean_set_size": 21.998488888888886
+      },
+      "gaussian_blur": {
+        "coverage": 0.8993777777777777,
+        "worst_bin_coverage": 0.8859560412022635,
+        "mean_set_size": 22.888666666666666
+      },
+      "glass_blur": {
+        "coverage": 0.9104000000000001,
+        "worst_bin_coverage": 0.8898668572995425,
+        "mean_set_size": 51.650444444444446
+      },
+      "pixelate": {
+        "coverage": 0.8864444444444445,
+        "worst_bin_coverage": 0.8676637139789428,
+        "mean_set_size": 29.92262222222222
+      },
+      "saturate": {
+        "coverage": 0.8992444444444446,
+        "worst_bin_coverage": 0.8892899219322971,
+        "mean_set_size": 16.61688888888889
+      },
+      "spatter": {
+        "coverage": 0.8966666666666666,
+        "worst_bin_coverage": 0.8782858948335462,
+        "mean_set_size": 15.305111111111112
+      },
+      "speckle_noise": {
+        "coverage": 0.8962222222222223,
+        "worst_bin_coverage": 0.8614691649145195,
+        "mean_set_size": 44.73404444444444
+      },
+      "zoom_blur": {
+        "coverage": 0.9012888888888888,
+        "worst_bin_coverage": 0.8697757958161251,
+        "mean_set_size": 18.988977777777777
+      }
+    },
+    "certified_target_bin": {
+      "elastic_transform": {
+        "coverage": 0.9394666666666666,
+        "worst_bin_coverage": 0.9230311304612085,
+        "mean_set_size": 28.157244444444444
+      },
+      "frost": {
+        "coverage": 0.9416888888888889,
+        "worst_bin_coverage": 0.9241376010871506,
+        "mean_set_size": 30.965377777777775
+      },
+      "gaussian_blur": {
+        "coverage": 0.9346666666666668,
+        "worst_bin_coverage": 0.9221151368028652,
+        "mean_set_size": 29.537244444444443
+      },
+      "glass_blur": {
+        "coverage": 0.9476444444444444,
+        "worst_bin_coverage": 0.9332429608951939,
+        "mean_set_size": 63.48466666666667
+      },
+      "pixelate": {
+        "coverage": 0.9304444444444445,
+        "worst_bin_coverage": 0.9117532351022968,
+        "mean_set_size": 37.675644444444444
+      },
+      "saturate": {
+        "coverage": 0.9354666666666667,
+        "worst_bin_coverage": 0.9180205284096518,
+        "mean_set_size": 23.308400000000002
+      },
+      "spatter": {
+        "coverage": 0.9345777777777778,
+        "worst_bin_coverage": 0.9160786350566769,
+        "mean_set_size": 21.74817777777778
+      },
+      "speckle_noise": {
+        "coverage": 0.9361777777777777,
+        "worst_bin_coverage": 0.9101331985881701,
+        "mean_set_size": 56.47173333333334
+      },
+      "zoom_blur": {
+        "coverage": 0.9423555555555555,
+        "worst_bin_coverage": 0.9204826489135676,
+        "mean_set_size": 26.953599999999998
+      }
+    }
+  },
+  "target_label_audit_gates": {
+    "500": {
+      "decision": "GO",
+      "conditions": 27,
+      "by_budget": {
+        "500": {
+          "worst_ge_90": 26,
+          "smaller_than_safety": 27,
+          "mean_size": 41.12685925925926
+        }
+      }
+    },
+    "1000": {
+      "decision": "GO",
+      "conditions": 27,
+      "certified_coverage_conditions": 26,
+      "certified_smaller_than_safety_conditions": 27,
+      "mean_certified_size": 35.36689876543209,
+      "mean_safety_size": 73.52793580246913
+    },
+    "interpretation": "These are separate target-labelled comparators, not evidence for the zero-label Safety Transport policy."
+  }
+}

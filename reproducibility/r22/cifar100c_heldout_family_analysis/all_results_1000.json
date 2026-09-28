@@ -1,0 +1,4484 @@
+[
+  {
+    "condition": "elastic_transform_s1",
+    "family": "elastic_transform",
+    "severity": 1,
+    "target_top1": 0.6781,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9513333333333334,
+        "mean_set_size": 61.12226666666667,
+        "worst_risk_bin_coverage": 0.7331288343558282,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1304,
+            "coverage": 0.7331288343558282,
+            "mean_set_size": 8.867331288343559
+          },
+          {
+            "bin": 1,
+            "count": 1838,
+            "coverage": 0.9951033732317737,
+            "mean_set_size": 49.4379760609358
+          },
+          {
+            "bin": 2,
+            "count": 1909,
+            "coverage": 0.9963331587218439,
+            "mean_set_size": 71.6794133053955
+          },
+          {
+            "bin": 3,
+            "count": 2449,
+            "coverage": 0.9995916700694161,
+            "mean_set_size": 89.48591261739486
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9841333333333333,
+        "mean_set_size": 64.4116,
+        "worst_risk_bin_coverage": 0.9217791411042945,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1304,
+            "coverage": 0.9217791411042945,
+            "mean_set_size": 27.786042944785276
+          },
+          {
+            "bin": 1,
+            "count": 1838,
+            "coverage": 0.9951033732317737,
+            "mean_set_size": 49.4379760609358
+          },
+          {
+            "bin": 2,
+            "count": 1909,
+            "coverage": 0.9963331587218439,
+            "mean_set_size": 71.6794133053955
+          },
+          {
+            "bin": 3,
+            "count": 2449,
+            "coverage": 0.9995916700694161,
+            "mean_set_size": 89.48591261739486
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9057333333333333,
+        "worst_bin_coverage": 0.8895538628944505,
+        "mean_set_size": 15.5428,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1304,
+            "coverage": 0.9125766871165644,
+            "mean_set_size": 25.721625766871167
+          },
+          {
+            "bin": 1,
+            "count": 1838,
+            "coverage": 0.8895538628944505,
+            "mean_set_size": 7.0364526659412405
+          },
+          {
+            "bin": 2,
+            "count": 1909,
+            "coverage": 0.9177579884756417,
+            "mean_set_size": 14.426925091671032
+          },
+          {
+            "bin": 3,
+            "count": 2449,
+            "coverage": 0.9048591261739486,
+            "mean_set_size": 17.37688852592895
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9470666666666666,
+        "worst_bin_coverage": 0.9285422621478154,
+        "mean_set_size": 22.679066666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1304,
+            "coverage": 0.9486196319018405,
+            "mean_set_size": 36.671779141104295
+          },
+          {
+            "bin": 1,
+            "count": 1838,
+            "coverage": 0.9608269858541894,
+            "mean_set_size": 9.473884657236127
+          },
+          {
+            "bin": 2,
+            "count": 1909,
+            "coverage": 0.9565217391304348,
+            "mean_set_size": 26.653745416448402
+          },
+          {
+            "bin": 3,
+            "count": 2449,
+            "coverage": 0.9285422621478154,
+            "mean_set_size": 22.04083299305839
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.958,
+        "mean_set_size": 60.61306666666667,
+        "worst_risk_bin_coverage": 0.7906441717791411,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1304,
+            "coverage": 0.7906441717791411,
+            "mean_set_size": 12.885736196319018
+          },
+          {
+            "bin": 1,
+            "count": 1838,
+            "coverage": 0.9896626768226333,
+            "mean_set_size": 48.557127312295975
+          },
+          {
+            "bin": 2,
+            "count": 1909,
+            "coverage": 0.9905709795704557,
+            "mean_set_size": 69.74698795180723
+          },
+          {
+            "bin": 3,
+            "count": 2449,
+            "coverage": 0.9979583503470805,
+            "mean_set_size": 87.95426704777461
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "elastic_transform_s3",
+    "family": "elastic_transform",
+    "severity": 3,
+    "target_top1": 0.6241,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9681333333333333,
+        "mean_set_size": 67.12706666666666,
+        "worst_risk_bin_coverage": 0.7713414634146342,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 984,
+            "coverage": 0.7713414634146342,
+            "mean_set_size": 11.014227642276422
+          },
+          {
+            "bin": 1,
+            "count": 1804,
+            "coverage": 0.9972283813747228,
+            "mean_set_size": 53.58980044345898
+          },
+          {
+            "bin": 2,
+            "count": 2005,
+            "coverage": 0.9965087281795512,
+            "mean_set_size": 74.70673316708229
+          },
+          {
+            "bin": 3,
+            "count": 2707,
+            "coverage": 0.9992611747321758,
+            "mean_set_size": 90.93165866272626
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9850666666666666,
+        "mean_set_size": 68.91706666666667,
+        "worst_risk_bin_coverage": 0.9004065040650406,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 984,
+            "coverage": 0.9004065040650406,
+            "mean_set_size": 24.65752032520325
+          },
+          {
+            "bin": 1,
+            "count": 1804,
+            "coverage": 0.9972283813747228,
+            "mean_set_size": 53.58980044345898
+          },
+          {
+            "bin": 2,
+            "count": 2005,
+            "coverage": 0.9965087281795512,
+            "mean_set_size": 74.70673316708229
+          },
+          {
+            "bin": 3,
+            "count": 2707,
+            "coverage": 0.9992611747321758,
+            "mean_set_size": 90.93165866272626
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8937333333333334,
+        "worst_bin_coverage": 0.8485772357723578,
+        "mean_set_size": 15.456133333333334,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 984,
+            "coverage": 0.8485772357723578,
+            "mean_set_size": 17.40752032520325
+          },
+          {
+            "bin": 1,
+            "count": 1804,
+            "coverage": 0.8957871396895787,
+            "mean_set_size": 8.232261640798226
+          },
+          {
+            "bin": 2,
+            "count": 2005,
+            "coverage": 0.9052369077306733,
+            "mean_set_size": 14.77356608478803
+          },
+          {
+            "bin": 3,
+            "count": 2707,
+            "coverage": 0.9002585888437384,
+            "mean_set_size": 20.066494274104173
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9338666666666666,
+        "worst_bin_coverage": 0.9227927595123753,
+        "mean_set_size": 21.147066666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 984,
+            "coverage": 0.9461382113821138,
+            "mean_set_size": 33.09044715447155
+          },
+          {
+            "bin": 1,
+            "count": 1804,
+            "coverage": 0.9423503325942351,
+            "mean_set_size": 10.257760532150776
+          },
+          {
+            "bin": 2,
+            "count": 2005,
+            "coverage": 0.9351620947630923,
+            "mean_set_size": 21.583042394014964
+          },
+          {
+            "bin": 3,
+            "count": 2707,
+            "coverage": 0.9227927595123753,
+            "mean_set_size": 23.739564093091985
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9713333333333334,
+        "mean_set_size": 66.29053333333333,
+        "worst_risk_bin_coverage": 0.8262195121951219,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 984,
+            "coverage": 0.8262195121951219,
+            "mean_set_size": 14.86890243902439
+          },
+          {
+            "bin": 1,
+            "count": 1804,
+            "coverage": 0.9900221729490022,
+            "mean_set_size": 52.2910199556541
+          },
+          {
+            "bin": 2,
+            "count": 2005,
+            "coverage": 0.9885286783042394,
+            "mean_set_size": 72.785536159601
+          },
+          {
+            "bin": 3,
+            "count": 2707,
+            "coverage": 0.9988917620982638,
+            "mean_set_size": 89.50129294421869
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "elastic_transform_s5",
+    "family": "elastic_transform",
+    "severity": 5,
+    "target_top1": 0.3537,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9793333333333333,
+        "mean_set_size": 77.6432,
+        "worst_risk_bin_coverage": 0.7805825242718447,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.7805825242718447,
+            "mean_set_size": 13.248543689320389
+          },
+          {
+            "bin": 1,
+            "count": 1374,
+            "coverage": 0.9847161572052402,
+            "mean_set_size": 59.390829694323145
+          },
+          {
+            "bin": 2,
+            "count": 2073,
+            "coverage": 0.994693680656054,
+            "mean_set_size": 80.80318379160637
+          },
+          {
+            "bin": 3,
+            "count": 3538,
+            "coverage": 0.9971735443753533,
+            "mean_set_size": 92.2535330695308
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9944,
+        "mean_set_size": 83.50933333333333,
+        "worst_risk_bin_coverage": 0.9847161572052402,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 1.0,
+            "mean_set_size": 98.67766990291263
+          },
+          {
+            "bin": 1,
+            "count": 1374,
+            "coverage": 0.9847161572052402,
+            "mean_set_size": 59.390829694323145
+          },
+          {
+            "bin": 2,
+            "count": 2073,
+            "coverage": 0.994693680656054,
+            "mean_set_size": 80.80318379160637
+          },
+          {
+            "bin": 3,
+            "count": 3538,
+            "coverage": 0.9971735443753533,
+            "mean_set_size": 92.2535330695308
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9084,
+        "worst_bin_coverage": 0.8806404657933042,
+        "mean_set_size": 32.0596,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.9281553398058252,
+            "mean_set_size": 34.786407766990294
+          },
+          {
+            "bin": 1,
+            "count": 1374,
+            "coverage": 0.8806404657933042,
+            "mean_set_size": 16.807132459970887
+          },
+          {
+            "bin": 2,
+            "count": 2073,
+            "coverage": 0.9083453931500242,
+            "mean_set_size": 24.80077182826821
+          },
+          {
+            "bin": 3,
+            "count": 3538,
+            "coverage": 0.9163369135104579,
+            "mean_set_size": 41.839174674957604
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9374666666666667,
+        "worst_bin_coverage": 0.9177583697234353,
+        "mean_set_size": 40.6456,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.9766990291262136,
+            "mean_set_size": 55.44466019417476
+          },
+          {
+            "bin": 1,
+            "count": 1374,
+            "coverage": 0.9177583697234353,
+            "mean_set_size": 23.598981077147016
+          },
+          {
+            "bin": 2,
+            "count": 2073,
+            "coverage": 0.9493487698986975,
+            "mean_set_size": 38.020742884708156
+          },
+          {
+            "bin": 3,
+            "count": 3538,
+            "coverage": 0.932447710570944,
+            "mean_set_size": 46.64951950254381
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9756,
+        "mean_set_size": 76.67133333333334,
+        "worst_risk_bin_coverage": 0.7631067961165049,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.7631067961165049,
+            "mean_set_size": 16.01747572815534
+          },
+          {
+            "bin": 1,
+            "count": 1374,
+            "coverage": 0.9759825327510917,
+            "mean_set_size": 58.11135371179039
+          },
+          {
+            "bin": 2,
+            "count": 2073,
+            "coverage": 0.9917993246502653,
+            "mean_set_size": 79.05161601543657
+          },
+          {
+            "bin": 3,
+            "count": 3538,
+            "coverage": 0.9968908988128886,
+            "mean_set_size": 91.31345392877331
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "frost_s1",
+    "family": "frost",
+    "severity": 1,
+    "target_top1": 0.6891,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9418666666666666,
+        "mean_set_size": 58.63666666666666,
+        "worst_risk_bin_coverage": 0.7027406886858749,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1423,
+            "coverage": 0.7027406886858749,
+            "mean_set_size": 7.77512297962052
+          },
+          {
+            "bin": 1,
+            "count": 1764,
+            "coverage": 0.9971655328798186,
+            "mean_set_size": 46.788548752834465
+          },
+          {
+            "bin": 2,
+            "count": 1914,
+            "coverage": 0.9979101358411703,
+            "mean_set_size": 70.05224660397074
+          },
+          {
+            "bin": 3,
+            "count": 2399,
+            "coverage": 0.9983326385994165,
+            "mean_set_size": 88.41017090454356
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9808,
+        "mean_set_size": 63.02826666666667,
+        "worst_risk_bin_coverage": 0.9079409697821503,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1423,
+            "coverage": 0.9079409697821503,
+            "mean_set_size": 30.92129304286718
+          },
+          {
+            "bin": 1,
+            "count": 1764,
+            "coverage": 0.9971655328798186,
+            "mean_set_size": 46.788548752834465
+          },
+          {
+            "bin": 2,
+            "count": 1914,
+            "coverage": 0.9979101358411703,
+            "mean_set_size": 70.05224660397074
+          },
+          {
+            "bin": 3,
+            "count": 2399,
+            "coverage": 0.9983326385994165,
+            "mean_set_size": 88.41017090454356
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9098666666666667,
+        "worst_bin_coverage": 0.8699059561128527,
+        "mean_set_size": 16.352,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1423,
+            "coverage": 0.9198875614898102,
+            "mean_set_size": 33.925509486999296
+          },
+          {
+            "bin": 1,
+            "count": 1764,
+            "coverage": 0.9382086167800453,
+            "mean_set_size": 7.753401360544218
+          },
+          {
+            "bin": 2,
+            "count": 1914,
+            "coverage": 0.8699059561128527,
+            "mean_set_size": 8.248693834900731
+          },
+          {
+            "bin": 3,
+            "count": 2399,
+            "coverage": 0.9149645685702376,
+            "mean_set_size": 18.7157148812005
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9402666666666667,
+        "worst_bin_coverage": 0.9231974921630094,
+        "mean_set_size": 22.205066666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1423,
+            "coverage": 0.9339423752635277,
+            "mean_set_size": 39.44483485593816
+          },
+          {
+            "bin": 1,
+            "count": 1764,
+            "coverage": 0.969954648526077,
+            "mean_set_size": 12.938208616780045
+          },
+          {
+            "bin": 2,
+            "count": 1914,
+            "coverage": 0.9231974921630094,
+            "mean_set_size": 15.139498432601881
+          },
+          {
+            "bin": 3,
+            "count": 2399,
+            "coverage": 0.9358065860775323,
+            "mean_set_size": 24.43017924135056
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9485333333333333,
+        "mean_set_size": 58.238933333333335,
+        "worst_risk_bin_coverage": 0.7519325368938862,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1423,
+            "coverage": 0.7519325368938862,
+            "mean_set_size": 11.442726633872102
+          },
+          {
+            "bin": 1,
+            "count": 1764,
+            "coverage": 0.9914965986394558,
+            "mean_set_size": 46.340702947845806
+          },
+          {
+            "bin": 2,
+            "count": 1914,
+            "coverage": 0.9937304075235109,
+            "mean_set_size": 68.25705329153605
+          },
+          {
+            "bin": 3,
+            "count": 2399,
+            "coverage": 0.9974989578991247,
+            "mean_set_size": 86.75281367236349
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "frost_s3",
+    "family": "frost",
+    "severity": 3,
+    "target_top1": 0.513,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9754666666666667,
+        "mean_set_size": 72.98253333333334,
+        "worst_risk_bin_coverage": 0.7872340425531915,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 752,
+            "coverage": 0.7872340425531915,
+            "mean_set_size": 12.982712765957446
+          },
+          {
+            "bin": 1,
+            "count": 1586,
+            "coverage": 0.9918032786885246,
+            "mean_set_size": 57.86191677175284
+          },
+          {
+            "bin": 2,
+            "count": 1972,
+            "coverage": 0.9949290060851927,
+            "mean_set_size": 77.86460446247465
+          },
+          {
+            "bin": 3,
+            "count": 3190,
+            "coverage": 0.9996865203761756,
+            "mean_set_size": 91.62633228840126
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9754666666666667,
+        "mean_set_size": 72.98253333333334,
+        "worst_risk_bin_coverage": 0.7872340425531915,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 752,
+            "coverage": 0.7872340425531915,
+            "mean_set_size": 12.982712765957446
+          },
+          {
+            "bin": 1,
+            "count": 1586,
+            "coverage": 0.9918032786885246,
+            "mean_set_size": 57.86191677175284
+          },
+          {
+            "bin": 2,
+            "count": 1972,
+            "coverage": 0.9949290060851927,
+            "mean_set_size": 77.86460446247465
+          },
+          {
+            "bin": 3,
+            "count": 3190,
+            "coverage": 0.9996865203761756,
+            "mean_set_size": 91.62633228840126
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9137333333333333,
+        "worst_bin_coverage": 0.890973630831643,
+        "mean_set_size": 23.189733333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 752,
+            "coverage": 0.9295212765957447,
+            "mean_set_size": 31.585106382978722
+          },
+          {
+            "bin": 1,
+            "count": 1586,
+            "coverage": 0.9192938209331651,
+            "mean_set_size": 12.57061790668348
+          },
+          {
+            "bin": 2,
+            "count": 1972,
+            "coverage": 0.890973630831643,
+            "mean_set_size": 16.288032454361055
+          },
+          {
+            "bin": 3,
+            "count": 3190,
+            "coverage": 0.9213166144200627,
+            "mean_set_size": 30.756739811912226
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9496,
+        "worst_bin_coverage": 0.9203853955375254,
+        "mean_set_size": 33.263866666666665,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 752,
+            "coverage": 0.9840425531914894,
+            "mean_set_size": 58.131648936170215
+          },
+          {
+            "bin": 1,
+            "count": 1586,
+            "coverage": 0.9621689785624212,
+            "mean_set_size": 24.226986128625473
+          },
+          {
+            "bin": 2,
+            "count": 1972,
+            "coverage": 0.9203853955375254,
+            "mean_set_size": 21.349391480730223
+          },
+          {
+            "bin": 3,
+            "count": 3190,
+            "coverage": 0.9532915360501567,
+            "mean_set_size": 39.25987460815047
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9750666666666666,
+        "mean_set_size": 71.76573333333333,
+        "worst_risk_bin_coverage": 0.8351063829787234,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 752,
+            "coverage": 0.8351063829787234,
+            "mean_set_size": 16.56781914893617
+          },
+          {
+            "bin": 1,
+            "count": 1586,
+            "coverage": 0.9773013871374527,
+            "mean_set_size": 56.0453972257251
+          },
+          {
+            "bin": 2,
+            "count": 1972,
+            "coverage": 0.9913793103448276,
+            "mean_set_size": 75.62525354969574
+          },
+          {
+            "bin": 3,
+            "count": 3190,
+            "coverage": 0.9968652037617555,
+            "mean_set_size": 90.20783699059561
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "frost_s5",
+    "family": "frost",
+    "severity": 5,
+    "target_top1": 0.419,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9788,
+        "mean_set_size": 76.29066666666667,
+        "worst_risk_bin_coverage": 0.8113207547169812,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 636,
+            "coverage": 0.8113207547169812,
+            "mean_set_size": 15.79559748427673
+          },
+          {
+            "bin": 1,
+            "count": 1397,
+            "coverage": 0.9878310665712241,
+            "mean_set_size": 60.3528990694345
+          },
+          {
+            "bin": 2,
+            "count": 2151,
+            "coverage": 0.9944211994421199,
+            "mean_set_size": 80.32682473268247
+          },
+          {
+            "bin": 3,
+            "count": 3316,
+            "coverage": 0.996984318455971,
+            "mean_set_size": 91.98974668275031
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9948,
+        "mean_set_size": 83.352,
+        "worst_risk_bin_coverage": 0.9878310665712241,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 636,
+            "coverage": 1.0,
+            "mean_set_size": 99.06603773584905
+          },
+          {
+            "bin": 1,
+            "count": 1397,
+            "coverage": 0.9878310665712241,
+            "mean_set_size": 60.3528990694345
+          },
+          {
+            "bin": 2,
+            "count": 2151,
+            "coverage": 0.9944211994421199,
+            "mean_set_size": 80.32682473268247
+          },
+          {
+            "bin": 3,
+            "count": 3316,
+            "coverage": 0.996984318455971,
+            "mean_set_size": 91.98974668275031
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8901333333333333,
+        "worst_bin_coverage": 0.8814837153196623,
+        "mean_set_size": 26.453733333333332,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 636,
+            "coverage": 0.8962264150943396,
+            "mean_set_size": 28.507861635220127
+          },
+          {
+            "bin": 1,
+            "count": 1397,
+            "coverage": 0.9148174659985684,
+            "mean_set_size": 21.769506084466716
+          },
+          {
+            "bin": 2,
+            "count": 2151,
+            "coverage": 0.8856345885634589,
+            "mean_set_size": 21.934449093444908
+          },
+          {
+            "bin": 3,
+            "count": 3316,
+            "coverage": 0.8814837153196623,
+            "mean_set_size": 30.96471652593486
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9352,
+        "worst_bin_coverage": 0.9288299155609168,
+        "mean_set_size": 37.4272,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 636,
+            "coverage": 0.970125786163522,
+            "mean_set_size": 45.74842767295598
+          },
+          {
+            "bin": 1,
+            "count": 1397,
+            "coverage": 0.9327129563350036,
+            "mean_set_size": 27.83178239083751
+          },
+          {
+            "bin": 2,
+            "count": 2151,
+            "coverage": 0.9363086936308693,
+            "mean_set_size": 33.06276150627615
+          },
+          {
+            "bin": 3,
+            "count": 3316,
+            "coverage": 0.9288299155609168,
+            "mean_set_size": 42.70476477683957
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9741333333333333,
+        "mean_set_size": 74.94253333333333,
+        "worst_risk_bin_coverage": 0.8270440251572327,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 636,
+            "coverage": 0.8270440251572327,
+            "mean_set_size": 18.88364779874214
+          },
+          {
+            "bin": 1,
+            "count": 1397,
+            "coverage": 0.9735146743020758,
+            "mean_set_size": 58.317108088761636
+          },
+          {
+            "bin": 2,
+            "count": 2151,
+            "coverage": 0.9893072989307299,
+            "mean_set_size": 78.12784751278475
+          },
+          {
+            "bin": 3,
+            "count": 3316,
+            "coverage": 0.9927623642943305,
+            "mean_set_size": 90.63238841978287
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "gaussian_blur_s1",
+    "family": "gaussian_blur",
+    "severity": 1,
+    "target_top1": 0.7578,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9057333333333333,
+        "mean_set_size": 49.9112,
+        "worst_risk_bin_coverage": 0.6135211267605634,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1775,
+            "coverage": 0.6135211267605634,
+            "mean_set_size": 5.021971830985915
+          },
+          {
+            "bin": 1,
+            "count": 1956,
+            "coverage": 0.9943762781186094,
+            "mean_set_size": 40.421779141104295
+          },
+          {
+            "bin": 2,
+            "count": 1802,
+            "coverage": 0.9955604883462819,
+            "mean_set_size": 65.89345172031076
+          },
+          {
+            "bin": 3,
+            "count": 1967,
+            "coverage": 0.9989832231825114,
+            "mean_set_size": 85.2135231316726
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9717333333333333,
+        "mean_set_size": 55.327333333333335,
+        "worst_risk_bin_coverage": 0.8923943661971832,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1775,
+            "coverage": 0.8923943661971832,
+            "mean_set_size": 27.907042253521126
+          },
+          {
+            "bin": 1,
+            "count": 1956,
+            "coverage": 0.9943762781186094,
+            "mean_set_size": 40.421779141104295
+          },
+          {
+            "bin": 2,
+            "count": 1802,
+            "coverage": 0.9955604883462819,
+            "mean_set_size": 65.89345172031076
+          },
+          {
+            "bin": 3,
+            "count": 1967,
+            "coverage": 0.9989832231825114,
+            "mean_set_size": 85.2135231316726
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8976,
+        "worst_bin_coverage": 0.8940066592674806,
+        "mean_set_size": 15.006933333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1775,
+            "coverage": 0.895774647887324,
+            "mean_set_size": 29.12901408450704
+          },
+          {
+            "bin": 1,
+            "count": 1956,
+            "coverage": 0.9013292433537833,
+            "mean_set_size": 6.679959100204499
+          },
+          {
+            "bin": 2,
+            "count": 1802,
+            "coverage": 0.8940066592674806,
+            "mean_set_size": 8.902885682574917
+          },
+          {
+            "bin": 3,
+            "count": 1967,
+            "coverage": 0.8988307066598882,
+            "mean_set_size": 16.13573970513472
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9409333333333333,
+        "worst_bin_coverage": 0.9273004575495679,
+        "mean_set_size": 20.634933333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1775,
+            "coverage": 0.9352112676056338,
+            "mean_set_size": 36.65577464788733
+          },
+          {
+            "bin": 1,
+            "count": 1956,
+            "coverage": 0.9565439672801636,
+            "mean_set_size": 8.147750511247445
+          },
+          {
+            "bin": 2,
+            "count": 1802,
+            "coverage": 0.9445061043285239,
+            "mean_set_size": 18.56881243063263
+          },
+          {
+            "bin": 3,
+            "count": 1967,
+            "coverage": 0.9273004575495679,
+            "mean_set_size": 20.48805287239451
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9176,
+        "mean_set_size": 50.050266666666666,
+        "worst_risk_bin_coverage": 0.6856338028169014,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1775,
+            "coverage": 0.6856338028169014,
+            "mean_set_size": 8.689577464788732
+          },
+          {
+            "bin": 1,
+            "count": 1956,
+            "coverage": 0.9846625766871165,
+            "mean_set_size": 40.789366053169736
+          },
+          {
+            "bin": 2,
+            "count": 1802,
+            "coverage": 0.9872364039955605,
+            "mean_set_size": 64.3118756936737
+          },
+          {
+            "bin": 3,
+            "count": 1967,
+            "coverage": 0.99644128113879,
+            "mean_set_size": 83.51753940010168
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "gaussian_blur_s3",
+    "family": "gaussian_blur",
+    "severity": 3,
+    "target_top1": 0.5785,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9757333333333333,
+        "mean_set_size": 71.66813333333333,
+        "worst_risk_bin_coverage": 0.8102272727272727,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 880,
+            "coverage": 0.8102272727272727,
+            "mean_set_size": 13.060227272727273
+          },
+          {
+            "bin": 1,
+            "count": 1631,
+            "coverage": 0.9950950337216432,
+            "mean_set_size": 57.48129981606377
+          },
+          {
+            "bin": 2,
+            "count": 2025,
+            "coverage": 0.997037037037037,
+            "mean_set_size": 78.6637037037037
+          },
+          {
+            "bin": 3,
+            "count": 2964,
+            "coverage": 0.9996626180836707,
+            "mean_set_size": 92.09581646423752
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9757333333333333,
+        "mean_set_size": 71.66813333333333,
+        "worst_risk_bin_coverage": 0.8102272727272727,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 880,
+            "coverage": 0.8102272727272727,
+            "mean_set_size": 13.060227272727273
+          },
+          {
+            "bin": 1,
+            "count": 1631,
+            "coverage": 0.9950950337216432,
+            "mean_set_size": 57.48129981606377
+          },
+          {
+            "bin": 2,
+            "count": 2025,
+            "coverage": 0.997037037037037,
+            "mean_set_size": 78.6637037037037
+          },
+          {
+            "bin": 3,
+            "count": 2964,
+            "coverage": 0.9996626180836707,
+            "mean_set_size": 92.09581646423752
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8988,
+        "worst_bin_coverage": 0.8863636363636364,
+        "mean_set_size": 16.6876,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 880,
+            "coverage": 0.8863636363636364,
+            "mean_set_size": 20.397727272727273
+          },
+          {
+            "bin": 1,
+            "count": 1631,
+            "coverage": 0.9141630901287554,
+            "mean_set_size": 9.375843041079092
+          },
+          {
+            "bin": 2,
+            "count": 2025,
+            "coverage": 0.8987654320987655,
+            "mean_set_size": 14.455308641975309
+          },
+          {
+            "bin": 3,
+            "count": 2964,
+            "coverage": 0.8940620782726046,
+            "mean_set_size": 21.134615384615383
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9336,
+        "worst_bin_coverage": 0.9259259259259259,
+        "mean_set_size": 23.530533333333334,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 880,
+            "coverage": 0.9590909090909091,
+            "mean_set_size": 42.08522727272727
+          },
+          {
+            "bin": 1,
+            "count": 1631,
+            "coverage": 0.9319435928877989,
+            "mean_set_size": 10.077866339668915
+          },
+          {
+            "bin": 2,
+            "count": 2025,
+            "coverage": 0.9259259259259259,
+            "mean_set_size": 19.09135802469136
+          },
+          {
+            "bin": 3,
+            "count": 2964,
+            "coverage": 0.9321862348178138,
+            "mean_set_size": 28.45715249662618
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9789333333333333,
+        "mean_set_size": 70.53013333333334,
+        "worst_risk_bin_coverage": 0.8579545454545454,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 880,
+            "coverage": 0.8579545454545454,
+            "mean_set_size": 17.293181818181818
+          },
+          {
+            "bin": 1,
+            "count": 1631,
+            "coverage": 0.9914163090128756,
+            "mean_set_size": 55.60024524831392
+          },
+          {
+            "bin": 2,
+            "count": 2025,
+            "coverage": 0.9930864197530864,
+            "mean_set_size": 76.37481481481481
+          },
+          {
+            "bin": 3,
+            "count": 2964,
+            "coverage": 0.9983130904183536,
+            "mean_set_size": 90.55836707152497
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "gaussian_blur_s5",
+    "family": "gaussian_blur",
+    "severity": 5,
+    "target_top1": 0.3126,
+    "rows": {
+      "source_global": {
+        "coverage": 0.992,
+        "mean_set_size": 87.61706666666667,
+        "worst_risk_bin_coverage": 0.9043478260869565,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 345,
+            "coverage": 0.9043478260869565,
+            "mean_set_size": 29.866666666666667
+          },
+          {
+            "bin": 1,
+            "count": 1151,
+            "coverage": 0.9869678540399652,
+            "mean_set_size": 74.98523023457862
+          },
+          {
+            "bin": 2,
+            "count": 2034,
+            "coverage": 0.9975417895771878,
+            "mean_set_size": 89.34709931170109
+          },
+          {
+            "bin": 3,
+            "count": 3970,
+            "coverage": 0.9982367758186398,
+            "mean_set_size": 95.41158690176323
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9964,
+        "mean_set_size": 90.81946666666667,
+        "worst_risk_bin_coverage": 0.9869678540399652,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 345,
+            "coverage": 1.0,
+            "mean_set_size": 99.4840579710145
+          },
+          {
+            "bin": 1,
+            "count": 1151,
+            "coverage": 0.9869678540399652,
+            "mean_set_size": 74.98523023457862
+          },
+          {
+            "bin": 2,
+            "count": 2034,
+            "coverage": 0.9975417895771878,
+            "mean_set_size": 89.34709931170109
+          },
+          {
+            "bin": 3,
+            "count": 3970,
+            "coverage": 0.9982367758186398,
+            "mean_set_size": 95.41158690176323
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9017333333333334,
+        "worst_bin_coverage": 0.8774978279756733,
+        "mean_set_size": 36.971466666666664,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 345,
+            "coverage": 0.8898550724637682,
+            "mean_set_size": 27.36521739130435
+          },
+          {
+            "bin": 1,
+            "count": 1151,
+            "coverage": 0.8774978279756733,
+            "mean_set_size": 20.56385751520417
+          },
+          {
+            "bin": 2,
+            "count": 2034,
+            "coverage": 0.9124877089478859,
+            "mean_set_size": 35.925762045231075
+          },
+          {
+            "bin": 3,
+            "count": 3970,
+            "coverage": 0.9042821158690176,
+            "mean_set_size": 43.09899244332494
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9294666666666667,
+        "worst_bin_coverage": 0.9131190269331017,
+        "mean_set_size": 44.446266666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 345,
+            "coverage": 0.9188405797101449,
+            "mean_set_size": 33.64057971014493
+          },
+          {
+            "bin": 1,
+            "count": 1151,
+            "coverage": 0.9131190269331017,
+            "mean_set_size": 27.276281494352737
+          },
+          {
+            "bin": 2,
+            "count": 2034,
+            "coverage": 0.9449360865290068,
+            "mean_set_size": 45.38397246804326
+          },
+          {
+            "bin": 3,
+            "count": 3970,
+            "coverage": 0.9272040302267003,
+            "mean_set_size": 49.88287153652393
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9902666666666666,
+        "mean_set_size": 86.106,
+        "worst_risk_bin_coverage": 0.9101449275362319,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 345,
+            "coverage": 0.9101449275362319,
+            "mean_set_size": 31.594202898550726
+          },
+          {
+            "bin": 1,
+            "count": 1151,
+            "coverage": 0.9800173761946134,
+            "mean_set_size": 71.77932232841007
+          },
+          {
+            "bin": 2,
+            "count": 2034,
+            "coverage": 0.995575221238938,
+            "mean_set_size": 87.30186823992133
+          },
+          {
+            "bin": 3,
+            "count": 3970,
+            "coverage": 0.9974811083123426,
+            "mean_set_size": 94.38413098236776
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "glass_blur_s1",
+    "family": "glass_blur",
+    "severity": 1,
+    "target_top1": 0.2394,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9718666666666667,
+        "mean_set_size": 79.61066666666666,
+        "worst_risk_bin_coverage": 0.7286324786324786,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 468,
+            "coverage": 0.7286324786324786,
+            "mean_set_size": 13.632478632478632
+          },
+          {
+            "bin": 1,
+            "count": 1293,
+            "coverage": 0.9706109822119103,
+            "mean_set_size": 61.048723897911835
+          },
+          {
+            "bin": 2,
+            "count": 2068,
+            "coverage": 0.9888781431334622,
+            "mean_set_size": 82.20551257253385
+          },
+          {
+            "bin": 3,
+            "count": 3671,
+            "coverage": 0.9937346771996731,
+            "mean_set_size": 93.09806592209208
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9888,
+        "mean_set_size": 84.92746666666666,
+        "worst_risk_bin_coverage": 0.9706109822119103,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 468,
+            "coverage": 1.0,
+            "mean_set_size": 98.83760683760684
+          },
+          {
+            "bin": 1,
+            "count": 1293,
+            "coverage": 0.9706109822119103,
+            "mean_set_size": 61.048723897911835
+          },
+          {
+            "bin": 2,
+            "count": 2068,
+            "coverage": 0.9888781431334622,
+            "mean_set_size": 82.20551257253385
+          },
+          {
+            "bin": 3,
+            "count": 3671,
+            "coverage": 0.9937346771996731,
+            "mean_set_size": 93.09806592209208
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9121333333333334,
+        "worst_bin_coverage": 0.888631090487239,
+        "mean_set_size": 48.9876,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 468,
+            "coverage": 0.8995726495726496,
+            "mean_set_size": 36.151709401709404
+          },
+          {
+            "bin": 1,
+            "count": 1293,
+            "coverage": 0.888631090487239,
+            "mean_set_size": 31.758700696055683
+          },
+          {
+            "bin": 2,
+            "count": 2068,
+            "coverage": 0.9119922630560928,
+            "mean_set_size": 45.67553191489362
+          },
+          {
+            "bin": 3,
+            "count": 3671,
+            "coverage": 0.9220920730046309,
+            "mean_set_size": 58.55815853990738
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9445333333333333,
+        "worst_bin_coverage": 0.9280742459396751,
+        "mean_set_size": 60.20453333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 468,
+            "coverage": 0.9935897435897436,
+            "mean_set_size": 89.72435897435898
+          },
+          {
+            "bin": 1,
+            "count": 1293,
+            "coverage": 0.9280742459396751,
+            "mean_set_size": 40.80819798917247
+          },
+          {
+            "bin": 2,
+            "count": 2068,
+            "coverage": 0.9400386847195358,
+            "mean_set_size": 54.44390715667311
+          },
+          {
+            "bin": 3,
+            "count": 3671,
+            "coverage": 0.9466085535276492,
+            "mean_set_size": 66.51811495505312
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9624,
+        "mean_set_size": 78.17666666666666,
+        "worst_risk_bin_coverage": 0.7051282051282052,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 468,
+            "coverage": 0.7051282051282052,
+            "mean_set_size": 16.84188034188034
+          },
+          {
+            "bin": 1,
+            "count": 1293,
+            "coverage": 0.9474091260634184,
+            "mean_set_size": 58.927300850734724
+          },
+          {
+            "bin": 2,
+            "count": 2068,
+            "coverage": 0.9816247582205029,
+            "mean_set_size": 79.98984526112186
+          },
+          {
+            "bin": 3,
+            "count": 3671,
+            "coverage": 0.9896485971125034,
+            "mean_set_size": 91.75456278943068
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "glass_blur_s3",
+    "family": "glass_blur",
+    "severity": 3,
+    "target_top1": 0.2469,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9629333333333333,
+        "mean_set_size": 75.6324,
+        "worst_risk_bin_coverage": 0.6524271844660194,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.6524271844660194,
+            "mean_set_size": 10.429126213592234
+          },
+          {
+            "bin": 1,
+            "count": 1351,
+            "coverage": 0.9666913397483345,
+            "mean_set_size": 55.496669133974834
+          },
+          {
+            "bin": 2,
+            "count": 2247,
+            "coverage": 0.9848687138406764,
+            "mean_set_size": 78.60658655985759
+          },
+          {
+            "bin": 3,
+            "count": 3387,
+            "coverage": 0.9940950693829348,
+            "mean_set_size": 91.60525538824919
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9868,
+        "mean_set_size": 81.63853333333333,
+        "worst_risk_bin_coverage": 0.9666913397483345,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 1.0,
+            "mean_set_size": 97.89708737864078
+          },
+          {
+            "bin": 1,
+            "count": 1351,
+            "coverage": 0.9666913397483345,
+            "mean_set_size": 55.496669133974834
+          },
+          {
+            "bin": 2,
+            "count": 2247,
+            "coverage": 0.9848687138406764,
+            "mean_set_size": 78.60658655985759
+          },
+          {
+            "bin": 3,
+            "count": 3387,
+            "coverage": 0.9940950693829348,
+            "mean_set_size": 91.60525538824919
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9129333333333334,
+        "worst_bin_coverage": 0.9028638913492767,
+        "mean_set_size": 47.7516,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.920388349514563,
+            "mean_set_size": 44.59417475728155
+          },
+          {
+            "bin": 1,
+            "count": 1351,
+            "coverage": 0.9074759437453738,
+            "mean_set_size": 38.60473723168024
+          },
+          {
+            "bin": 2,
+            "count": 2247,
+            "coverage": 0.9296840231419671,
+            "mean_set_size": 50.37294170004451
+          },
+          {
+            "bin": 3,
+            "count": 3387,
+            "coverage": 0.9028638913492767,
+            "mean_set_size": 50.14112784174786
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9465333333333333,
+        "worst_bin_coverage": 0.9267788603483909,
+        "mean_set_size": 58.805733333333336,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.9631067961165048,
+            "mean_set_size": 63.9378640776699
+          },
+          {
+            "bin": 1,
+            "count": 1351,
+            "coverage": 0.9696521095484826,
+            "mean_set_size": 58.153219837157664
+          },
+          {
+            "bin": 2,
+            "count": 2247,
+            "coverage": 0.9586114819759679,
+            "mean_set_size": 60.718736092567866
+          },
+          {
+            "bin": 3,
+            "count": 3387,
+            "coverage": 0.9267788603483909,
+            "mean_set_size": 57.01653380572778
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9521333333333334,
+        "mean_set_size": 74.2928,
+        "worst_risk_bin_coverage": 0.6699029126213593,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 515,
+            "coverage": 0.6699029126213593,
+            "mean_set_size": 13.25631067961165
+          },
+          {
+            "bin": 1,
+            "count": 1351,
+            "coverage": 0.9333826794966691,
+            "mean_set_size": 54.03256846780163
+          },
+          {
+            "bin": 2,
+            "count": 2247,
+            "coverage": 0.9724076546506453,
+            "mean_set_size": 76.5117935024477
+          },
+          {
+            "bin": 3,
+            "count": 3387,
+            "coverage": 0.9890758783584293,
+            "mean_set_size": 90.18275760259817
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "glass_blur_s5",
+    "family": "glass_blur",
+    "severity": 5,
+    "target_top1": 0.1625,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9533333333333334,
+        "mean_set_size": 77.79493333333333,
+        "worst_risk_bin_coverage": 0.6172043010752688,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 465,
+            "coverage": 0.6172043010752688,
+            "mean_set_size": 13.221505376344085
+          },
+          {
+            "bin": 1,
+            "count": 1288,
+            "coverage": 0.9254658385093167,
+            "mean_set_size": 58.66537267080745
+          },
+          {
+            "bin": 2,
+            "count": 2212,
+            "coverage": 0.9792043399638336,
+            "mean_set_size": 80.09538878842676
+          },
+          {
+            "bin": 3,
+            "count": 3535,
+            "coverage": 0.9915134370579916,
+            "mean_set_size": 91.81951909476662
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9770666666666666,
+        "mean_set_size": 83.08853333333333,
+        "worst_risk_bin_coverage": 0.9254658385093167,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 465,
+            "coverage": 1.0,
+            "mean_set_size": 98.60215053763442
+          },
+          {
+            "bin": 1,
+            "count": 1288,
+            "coverage": 0.9254658385093167,
+            "mean_set_size": 58.66537267080745
+          },
+          {
+            "bin": 2,
+            "count": 2212,
+            "coverage": 0.9792043399638336,
+            "mean_set_size": 80.09538878842676
+          },
+          {
+            "bin": 3,
+            "count": 3535,
+            "coverage": 0.9915134370579916,
+            "mean_set_size": 91.81951909476662
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9061333333333333,
+        "worst_bin_coverage": 0.8781055900621118,
+        "mean_set_size": 58.212133333333334,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 465,
+            "coverage": 0.9075268817204301,
+            "mean_set_size": 55.78064516129032
+          },
+          {
+            "bin": 1,
+            "count": 1288,
+            "coverage": 0.8781055900621118,
+            "mean_set_size": 47.6972049689441
+          },
+          {
+            "bin": 2,
+            "count": 2212,
+            "coverage": 0.9041591320072333,
+            "mean_set_size": 53.644213381555154
+          },
+          {
+            "bin": 3,
+            "count": 3535,
+            "coverage": 0.9173974540311174,
+            "mean_set_size": 65.22149929278642
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9518666666666666,
+        "worst_bin_coverage": 0.9448757763975155,
+        "mean_set_size": 71.44373333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 465,
+            "coverage": 0.9655913978494624,
+            "mean_set_size": 81.49247311827958
+          },
+          {
+            "bin": 1,
+            "count": 1288,
+            "coverage": 0.9448757763975155,
+            "mean_set_size": 66.58152173913044
+          },
+          {
+            "bin": 2,
+            "count": 2212,
+            "coverage": 0.951627486437613,
+            "mean_set_size": 68.82775768535262
+          },
+          {
+            "bin": 3,
+            "count": 3535,
+            "coverage": 0.9527581329561527,
+            "mean_set_size": 73.53041018387553
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9377333333333333,
+        "mean_set_size": 76.33093333333333,
+        "worst_risk_bin_coverage": 0.5978494623655914,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 465,
+            "coverage": 0.5978494623655914,
+            "mean_set_size": 16.017204301075267
+          },
+          {
+            "bin": 1,
+            "count": 1288,
+            "coverage": 0.8843167701863354,
+            "mean_set_size": 56.82453416149068
+          },
+          {
+            "bin": 2,
+            "count": 2212,
+            "coverage": 0.9651898734177216,
+            "mean_set_size": 77.85623869801086
+          },
+          {
+            "bin": 3,
+            "count": 3535,
+            "coverage": 0.9847241867043848,
+            "mean_set_size": 90.41753889674682
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "pixelate_s1",
+    "family": "pixelate",
+    "severity": 1,
+    "target_top1": 0.7203,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9309333333333333,
+        "mean_set_size": 57.363733333333336,
+        "worst_risk_bin_coverage": 0.6631016042780749,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1496,
+            "coverage": 0.6631016042780749,
+            "mean_set_size": 6.677807486631016
+          },
+          {
+            "bin": 1,
+            "count": 1848,
+            "coverage": 0.9967532467532467,
+            "mean_set_size": 46.32521645021645
+          },
+          {
+            "bin": 2,
+            "count": 1878,
+            "coverage": 0.9968051118210862,
+            "mean_set_size": 70.45793397231097
+          },
+          {
+            "bin": 3,
+            "count": 2278,
+            "coverage": 0.9991220368744512,
+            "mean_set_size": 88.8099209833187
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9784,
+        "mean_set_size": 61.551066666666664,
+        "worst_risk_bin_coverage": 0.9010695187165776,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1496,
+            "coverage": 0.9010695187165776,
+            "mean_set_size": 27.670454545454547
+          },
+          {
+            "bin": 1,
+            "count": 1848,
+            "coverage": 0.9967532467532467,
+            "mean_set_size": 46.32521645021645
+          },
+          {
+            "bin": 2,
+            "count": 1878,
+            "coverage": 0.9968051118210862,
+            "mean_set_size": 70.45793397231097
+          },
+          {
+            "bin": 3,
+            "count": 2278,
+            "coverage": 0.9991220368744512,
+            "mean_set_size": 88.8099209833187
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8733333333333333,
+        "worst_bin_coverage": 0.8446969696969697,
+        "mean_set_size": 13.72,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1496,
+            "coverage": 0.9050802139037433,
+            "mean_set_size": 28.74933155080214
+          },
+          {
+            "bin": 1,
+            "count": 1848,
+            "coverage": 0.8446969696969697,
+            "mean_set_size": 5.8603896103896105
+          },
+          {
+            "bin": 2,
+            "count": 1878,
+            "coverage": 0.9078807241746539,
+            "mean_set_size": 10.809904153354633
+          },
+          {
+            "bin": 3,
+            "count": 2278,
+            "coverage": 0.8472344161545216,
+            "mean_set_size": 12.625109745390693
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.936,
+        "worst_bin_coverage": 0.9247835497835498,
+        "mean_set_size": 21.208266666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1496,
+            "coverage": 0.9358288770053476,
+            "mean_set_size": 36.1798128342246
+          },
+          {
+            "bin": 1,
+            "count": 1848,
+            "coverage": 0.9247835497835498,
+            "mean_set_size": 7.71482683982684
+          },
+          {
+            "bin": 2,
+            "count": 1878,
+            "coverage": 0.950479233226837,
+            "mean_set_size": 20.143237486687966
+          },
+          {
+            "bin": 3,
+            "count": 2278,
+            "coverage": 0.9332748024582967,
+            "mean_set_size": 23.200614574187885
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.94,
+        "mean_set_size": 56.94586666666667,
+        "worst_risk_bin_coverage": 0.7259358288770054,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1496,
+            "coverage": 0.7259358288770054,
+            "mean_set_size": 10.40975935828877
+          },
+          {
+            "bin": 1,
+            "count": 1848,
+            "coverage": 0.9897186147186147,
+            "mean_set_size": 45.9767316017316
+          },
+          {
+            "bin": 2,
+            "count": 1878,
+            "coverage": 0.9914802981895634,
+            "mean_set_size": 68.28434504792332
+          },
+          {
+            "bin": 3,
+            "count": 2278,
+            "coverage": 0.9978050921861282,
+            "mean_set_size": 87.05794556628622
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "pixelate_s3",
+    "family": "pixelate",
+    "severity": 3,
+    "target_top1": 0.5566,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9690666666666666,
+        "mean_set_size": 72.06746666666666,
+        "worst_risk_bin_coverage": 0.7643865363735071,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 921,
+            "coverage": 0.7643865363735071,
+            "mean_set_size": 12.413680781758957
+          },
+          {
+            "bin": 1,
+            "count": 1559,
+            "coverage": 0.9955099422706863,
+            "mean_set_size": 56.615779345734445
+          },
+          {
+            "bin": 2,
+            "count": 1902,
+            "coverage": 0.9973711882229233,
+            "mean_set_size": 79.78496319663512
+          },
+          {
+            "bin": 3,
+            "count": 3118,
+            "coverage": 0.99903784477229,
+            "mean_set_size": 92.70622193713919
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9690666666666666,
+        "mean_set_size": 72.06746666666666,
+        "worst_risk_bin_coverage": 0.7643865363735071,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 921,
+            "coverage": 0.7643865363735071,
+            "mean_set_size": 12.413680781758957
+          },
+          {
+            "bin": 1,
+            "count": 1559,
+            "coverage": 0.9955099422706863,
+            "mean_set_size": 56.615779345734445
+          },
+          {
+            "bin": 2,
+            "count": 1902,
+            "coverage": 0.9973711882229233,
+            "mean_set_size": 79.78496319663512
+          },
+          {
+            "bin": 3,
+            "count": 3118,
+            "coverage": 0.99903784477229,
+            "mean_set_size": 92.70622193713919
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8906666666666667,
+        "worst_bin_coverage": 0.8696109358569927,
+        "mean_set_size": 17.776533333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 921,
+            "coverage": 0.8816503800217155,
+            "mean_set_size": 26.678610206297503
+          },
+          {
+            "bin": 1,
+            "count": 1559,
+            "coverage": 0.9134060295060936,
+            "mean_set_size": 9.183450930083387
+          },
+          {
+            "bin": 2,
+            "count": 1902,
+            "coverage": 0.8696109358569927,
+            "mean_set_size": 11.638801261829652
+          },
+          {
+            "bin": 3,
+            "count": 3118,
+            "coverage": 0.8948043617703656,
+            "mean_set_size": 23.187620269403464
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9252,
+        "worst_bin_coverage": 0.8990536277602523,
+        "mean_set_size": 23.907866666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 921,
+            "coverage": 0.9337676438653637,
+            "mean_set_size": 40.36264929424539
+          },
+          {
+            "bin": 1,
+            "count": 1559,
+            "coverage": 0.9371391917896087,
+            "mean_set_size": 11.161000641436818
+          },
+          {
+            "bin": 2,
+            "count": 1902,
+            "coverage": 0.8990536277602523,
+            "mean_set_size": 15.260778128286015
+          },
+          {
+            "bin": 3,
+            "count": 3118,
+            "coverage": 0.932649134060295,
+            "mean_set_size": 30.69563822963438
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9701333333333333,
+        "mean_set_size": 70.82613333333333,
+        "worst_risk_bin_coverage": 0.7937024972855592,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 921,
+            "coverage": 0.7937024972855592,
+            "mean_set_size": 16.3257328990228
+          },
+          {
+            "bin": 1,
+            "count": 1559,
+            "coverage": 0.9878127004490058,
+            "mean_set_size": 54.737010904425915
+          },
+          {
+            "bin": 2,
+            "count": 1902,
+            "coverage": 0.9947423764458465,
+            "mean_set_size": 77.1167192429022
+          },
+          {
+            "bin": 3,
+            "count": 3118,
+            "coverage": 0.9983964079538166,
+            "mean_set_size": 91.13181526619628
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "pixelate_s5",
+    "family": "pixelate",
+    "severity": 5,
+    "target_top1": 0.164,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9806666666666667,
+        "mean_set_size": 88.20986666666667,
+        "worst_risk_bin_coverage": 0.7874564459930313,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 287,
+            "coverage": 0.7874564459930313,
+            "mean_set_size": 22.428571428571427
+          },
+          {
+            "bin": 1,
+            "count": 1147,
+            "coverage": 0.978204010462075,
+            "mean_set_size": 75.58326068003487
+          },
+          {
+            "bin": 2,
+            "count": 2284,
+            "coverage": 0.9868651488616462,
+            "mean_set_size": 90.13441330998249
+          },
+          {
+            "bin": 3,
+            "count": 3782,
+            "coverage": 0.9923320994182971,
+            "mean_set_size": 95.8688524590164
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9888,
+        "mean_set_size": 91.14933333333333,
+        "worst_risk_bin_coverage": 0.978204010462075,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 287,
+            "coverage": 1.0,
+            "mean_set_size": 99.2439024390244
+          },
+          {
+            "bin": 1,
+            "count": 1147,
+            "coverage": 0.978204010462075,
+            "mean_set_size": 75.58326068003487
+          },
+          {
+            "bin": 2,
+            "count": 2284,
+            "coverage": 0.9868651488616462,
+            "mean_set_size": 90.13441330998249
+          },
+          {
+            "bin": 3,
+            "count": 3782,
+            "coverage": 0.9923320994182971,
+            "mean_set_size": 95.8688524590164
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8953333333333333,
+        "worst_bin_coverage": 0.8886832363828662,
+        "mean_set_size": 58.27133333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 287,
+            "coverage": 0.9094076655052264,
+            "mean_set_size": 47.8397212543554
+          },
+          {
+            "bin": 1,
+            "count": 1147,
+            "coverage": 0.923278116826504,
+            "mean_set_size": 53.30863121185702
+          },
+          {
+            "bin": 2,
+            "count": 2284,
+            "coverage": 0.8905429071803853,
+            "mean_set_size": 55.66199649737303
+          },
+          {
+            "bin": 3,
+            "count": 3782,
+            "coverage": 0.8886832363828662,
+            "mean_set_size": 62.14383923849815
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9301333333333334,
+        "worst_bin_coverage": 0.9114225277630883,
+        "mean_set_size": 67.9108,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 287,
+            "coverage": 0.9825783972125436,
+            "mean_set_size": 71.81533101045297
+          },
+          {
+            "bin": 1,
+            "count": 1147,
+            "coverage": 0.972101133391456,
+            "mean_set_size": 70.89189189189189
+          },
+          {
+            "bin": 2,
+            "count": 2284,
+            "coverage": 0.9334500875656743,
+            "mean_set_size": 67.1339754816112
+          },
+          {
+            "bin": 3,
+            "count": 3782,
+            "coverage": 0.9114225277630883,
+            "mean_set_size": 67.1795346377578
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9718666666666667,
+        "mean_set_size": 86.54026666666667,
+        "worst_risk_bin_coverage": 0.8501742160278746,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 287,
+            "coverage": 0.8501742160278746,
+            "mean_set_size": 25.23693379790941
+          },
+          {
+            "bin": 1,
+            "count": 1147,
+            "coverage": 0.942458587619878,
+            "mean_set_size": 71.5074106364429
+          },
+          {
+            "bin": 2,
+            "count": 2284,
+            "coverage": 0.9772329246935202,
+            "mean_set_size": 87.82355516637477
+          },
+          {
+            "bin": 3,
+            "count": 3782,
+            "coverage": 0.9867794817556849,
+            "mean_set_size": 94.97646747752512
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "saturate_s1",
+    "family": "saturate",
+    "severity": 1,
+    "target_top1": 0.6337,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9434666666666667,
+        "mean_set_size": 61.7524,
+        "worst_risk_bin_coverage": 0.6743630573248408,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1256,
+            "coverage": 0.6743630573248408,
+            "mean_set_size": 7.909235668789809
+          },
+          {
+            "bin": 1,
+            "count": 1646,
+            "coverage": 0.9957472660996355,
+            "mean_set_size": 47.58809234507898
+          },
+          {
+            "bin": 2,
+            "count": 2021,
+            "coverage": 0.9970311726867888,
+            "mean_set_size": 71.89905987135081
+          },
+          {
+            "bin": 3,
+            "count": 2577,
+            "coverage": 0.9992239037640668,
+            "mean_set_size": 89.08459448971672
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9778666666666667,
+        "mean_set_size": 64.67266666666667,
+        "worst_risk_bin_coverage": 0.8797770700636943,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1256,
+            "coverage": 0.8797770700636943,
+            "mean_set_size": 25.34713375796178
+          },
+          {
+            "bin": 1,
+            "count": 1646,
+            "coverage": 0.9957472660996355,
+            "mean_set_size": 47.58809234507898
+          },
+          {
+            "bin": 2,
+            "count": 2021,
+            "coverage": 0.9970311726867888,
+            "mean_set_size": 71.89905987135081
+          },
+          {
+            "bin": 3,
+            "count": 2577,
+            "coverage": 0.9992239037640668,
+            "mean_set_size": 89.08459448971672
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8990666666666667,
+        "worst_bin_coverage": 0.8901273885350318,
+        "mean_set_size": 15.8896,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1256,
+            "coverage": 0.8901273885350318,
+            "mean_set_size": 26.487261146496817
+          },
+          {
+            "bin": 1,
+            "count": 1646,
+            "coverage": 0.9155528554070473,
+            "mean_set_size": 7.4234507897934385
+          },
+          {
+            "bin": 2,
+            "count": 2021,
+            "coverage": 0.896585848589807,
+            "mean_set_size": 11.03661553686294
+          },
+          {
+            "bin": 3,
+            "count": 2577,
+            "coverage": 0.8948389600310438,
+            "mean_set_size": 19.93791230112534
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9337333333333333,
+        "worst_bin_coverage": 0.9195859872611465,
+        "mean_set_size": 21.964533333333332,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1256,
+            "coverage": 0.9195859872611465,
+            "mean_set_size": 33.0859872611465
+          },
+          {
+            "bin": 1,
+            "count": 1646,
+            "coverage": 0.9349939246658566,
+            "mean_set_size": 8.186512758201701
+          },
+          {
+            "bin": 2,
+            "count": 2021,
+            "coverage": 0.9346857991093518,
+            "mean_set_size": 18.053933696190004
+          },
+          {
+            "bin": 3,
+            "count": 2577,
+            "coverage": 0.9390764454792394,
+            "mean_set_size": 28.411331005044627
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9537333333333333,
+        "mean_set_size": 61.13746666666667,
+        "worst_risk_bin_coverage": 0.7619426751592356,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1256,
+            "coverage": 0.7619426751592356,
+            "mean_set_size": 11.497611464968152
+          },
+          {
+            "bin": 1,
+            "count": 1646,
+            "coverage": 0.9835965978128797,
+            "mean_set_size": 47.015795868772784
+          },
+          {
+            "bin": 2,
+            "count": 2021,
+            "coverage": 0.9910935180603662,
+            "mean_set_size": 69.88273132112815
+          },
+          {
+            "bin": 3,
+            "count": 2577,
+            "coverage": 0.9988358556461001,
+            "mean_set_size": 87.49282110981761
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "saturate_s3",
+    "family": "saturate",
+    "severity": 3,
+    "target_top1": 0.74,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9158666666666667,
+        "mean_set_size": 52.776133333333334,
+        "worst_risk_bin_coverage": 0.6353855349671249,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1673,
+            "coverage": 0.6353855349671249,
+            "mean_set_size": 5.717274357441721
+          },
+          {
+            "bin": 1,
+            "count": 1930,
+            "coverage": 0.9948186528497409,
+            "mean_set_size": 42.12849740932643
+          },
+          {
+            "bin": 2,
+            "count": 1875,
+            "coverage": 0.9952,
+            "mean_set_size": 68.44746666666667
+          },
+          {
+            "bin": 3,
+            "count": 2022,
+            "coverage": 0.9990108803165183,
+            "mean_set_size": 87.34371909000988
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.972,
+        "mean_set_size": 57.92986666666667,
+        "worst_risk_bin_coverage": 0.8870292887029289,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1673,
+            "coverage": 0.8870292887029289,
+            "mean_set_size": 28.82127913927077
+          },
+          {
+            "bin": 1,
+            "count": 1930,
+            "coverage": 0.9948186528497409,
+            "mean_set_size": 42.12849740932643
+          },
+          {
+            "bin": 2,
+            "count": 1875,
+            "coverage": 0.9952,
+            "mean_set_size": 68.44746666666667
+          },
+          {
+            "bin": 3,
+            "count": 2022,
+            "coverage": 0.9990108803165183,
+            "mean_set_size": 87.34371909000988
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9058666666666667,
+        "worst_bin_coverage": 0.8959952181709504,
+        "mean_set_size": 15.606,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1673,
+            "coverage": 0.8959952181709504,
+            "mean_set_size": 30.53795576808129
+          },
+          {
+            "bin": 1,
+            "count": 1930,
+            "coverage": 0.9150259067357513,
+            "mean_set_size": 6.963730569948186
+          },
+          {
+            "bin": 2,
+            "count": 1875,
+            "coverage": 0.9141333333333334,
+            "mean_set_size": 11.157866666666667
+          },
+          {
+            "bin": 3,
+            "count": 2022,
+            "coverage": 0.8976261127596439,
+            "mean_set_size": 15.625123639960435
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9397333333333333,
+        "worst_bin_coverage": 0.9268051434223541,
+        "mean_set_size": 21.800533333333334,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1673,
+            "coverage": 0.9438135086670651,
+            "mean_set_size": 43.335923490735205
+          },
+          {
+            "bin": 1,
+            "count": 1930,
+            "coverage": 0.9471502590673575,
+            "mean_set_size": 7.844559585492228
+          },
+          {
+            "bin": 2,
+            "count": 1875,
+            "coverage": 0.9424,
+            "mean_set_size": 17.3248
+          },
+          {
+            "bin": 3,
+            "count": 2022,
+            "coverage": 0.9268051434223541,
+            "mean_set_size": 21.45351137487636
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9230666666666667,
+        "mean_set_size": 52.7812,
+        "worst_risk_bin_coverage": 0.6903765690376569,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1673,
+            "coverage": 0.6903765690376569,
+            "mean_set_size": 9.607292289300657
+          },
+          {
+            "bin": 1,
+            "count": 1930,
+            "coverage": 0.9854922279792746,
+            "mean_set_size": 42.2419689119171
+          },
+          {
+            "bin": 2,
+            "count": 1875,
+            "coverage": 0.9893333333333333,
+            "mean_set_size": 66.66986666666666
+          },
+          {
+            "bin": 3,
+            "count": 2022,
+            "coverage": 0.9945598417408507,
+            "mean_set_size": 85.6839762611276
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "saturate_s5",
+    "family": "saturate",
+    "severity": 5,
+    "target_top1": 0.5744,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9677333333333333,
+        "mean_set_size": 70.23426666666667,
+        "worst_risk_bin_coverage": 0.753731343283582,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 938,
+            "coverage": 0.753731343283582,
+            "mean_set_size": 11.705756929637527
+          },
+          {
+            "bin": 1,
+            "count": 1691,
+            "coverage": 0.997043169722058,
+            "mean_set_size": 56.07273802483738
+          },
+          {
+            "bin": 2,
+            "count": 2055,
+            "coverage": 0.9985401459854014,
+            "mean_set_size": 78.23017031630171
+          },
+          {
+            "bin": 3,
+            "count": 2816,
+            "coverage": 0.9989346590909091,
+            "mean_set_size": 92.39879261363636
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9677333333333333,
+        "mean_set_size": 70.23426666666667,
+        "worst_risk_bin_coverage": 0.753731343283582,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 938,
+            "coverage": 0.753731343283582,
+            "mean_set_size": 11.705756929637527
+          },
+          {
+            "bin": 1,
+            "count": 1691,
+            "coverage": 0.997043169722058,
+            "mean_set_size": 56.07273802483738
+          },
+          {
+            "bin": 2,
+            "count": 2055,
+            "coverage": 0.9985401459854014,
+            "mean_set_size": 78.23017031630171
+          },
+          {
+            "bin": 3,
+            "count": 2816,
+            "coverage": 0.9989346590909091,
+            "mean_set_size": 92.39879261363636
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8928,
+        "worst_bin_coverage": 0.8817471590909091,
+        "mean_set_size": 18.355066666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 938,
+            "coverage": 0.894456289978678,
+            "mean_set_size": 30.426439232409383
+          },
+          {
+            "bin": 1,
+            "count": 1691,
+            "coverage": 0.8971023063276168,
+            "mean_set_size": 9.16735659373152
+          },
+          {
+            "bin": 2,
+            "count": 2055,
+            "coverage": 0.9036496350364963,
+            "mean_set_size": 17.4661800486618
+          },
+          {
+            "bin": 3,
+            "count": 2816,
+            "coverage": 0.8817471590909091,
+            "mean_set_size": 20.5
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9329333333333333,
+        "worst_bin_coverage": 0.9076704545454546,
+        "mean_set_size": 26.160133333333334,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 938,
+            "coverage": 0.9712153518123667,
+            "mean_set_size": 56.06396588486141
+          },
+          {
+            "bin": 1,
+            "count": 1691,
+            "coverage": 0.9455943228858663,
+            "mean_set_size": 14.233589591957422
+          },
+          {
+            "bin": 2,
+            "count": 2055,
+            "coverage": 0.9396593673965937,
+            "mean_set_size": 24.640389294403892
+          },
+          {
+            "bin": 3,
+            "count": 2816,
+            "coverage": 0.9076704545454546,
+            "mean_set_size": 24.470170454545453
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9685333333333334,
+        "mean_set_size": 69.2372,
+        "worst_risk_bin_coverage": 0.7931769722814499,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 938,
+            "coverage": 0.7931769722814499,
+            "mean_set_size": 15.624733475479744
+          },
+          {
+            "bin": 1,
+            "count": 1691,
+            "coverage": 0.9852158486102898,
+            "mean_set_size": 54.44529863985807
+          },
+          {
+            "bin": 2,
+            "count": 2055,
+            "coverage": 0.9956204379562044,
+            "mean_set_size": 75.99221411192214
+          },
+          {
+            "bin": 3,
+            "count": 2816,
+            "coverage": 0.9971590909090909,
+            "mean_set_size": 91.04829545454545
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "spatter_s1",
+    "family": "spatter",
+    "severity": 1,
+    "target_top1": 0.7249,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9310666666666667,
+        "mean_set_size": 54.84,
+        "worst_risk_bin_coverage": 0.6695250659630607,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1516,
+            "coverage": 0.6695250659630607,
+            "mean_set_size": 6.3819261213720315
+          },
+          {
+            "bin": 1,
+            "count": 1937,
+            "coverage": 0.9969024264326277,
+            "mean_set_size": 44.09292720702117
+          },
+          {
+            "bin": 2,
+            "count": 1798,
+            "coverage": 0.9961067853170189,
+            "mean_set_size": 67.56173526140155
+          },
+          {
+            "bin": 3,
+            "count": 2249,
+            "coverage": 0.9986660738105825,
+            "mean_set_size": 86.59004001778568
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9792,
+        "mean_set_size": 59.00973333333334,
+        "worst_risk_bin_coverage": 0.9076517150395779,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1516,
+            "coverage": 0.9076517150395779,
+            "mean_set_size": 27.010554089709764
+          },
+          {
+            "bin": 1,
+            "count": 1937,
+            "coverage": 0.9969024264326277,
+            "mean_set_size": 44.09292720702117
+          },
+          {
+            "bin": 2,
+            "count": 1798,
+            "coverage": 0.9961067853170189,
+            "mean_set_size": 67.56173526140155
+          },
+          {
+            "bin": 3,
+            "count": 2249,
+            "coverage": 0.9986660738105825,
+            "mean_set_size": 86.59004001778568
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9026666666666666,
+        "worst_bin_coverage": 0.883245382585752,
+        "mean_set_size": 14.043866666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1516,
+            "coverage": 0.883245382585752,
+            "mean_set_size": 21.779023746701846
+          },
+          {
+            "bin": 1,
+            "count": 1937,
+            "coverage": 0.9070727929788333,
+            "mean_set_size": 7.245740836344863
+          },
+          {
+            "bin": 2,
+            "count": 1798,
+            "coverage": 0.9037819799777531,
+            "mean_set_size": 10.007230255839822
+          },
+          {
+            "bin": 3,
+            "count": 2249,
+            "coverage": 0.9110715873721654,
+            "mean_set_size": 17.911960871498444
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9402666666666667,
+        "worst_bin_coverage": 0.9228232189973615,
+        "mean_set_size": 20.052,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1516,
+            "coverage": 0.9228232189973615,
+            "mean_set_size": 31.302770448548813
+          },
+          {
+            "bin": 1,
+            "count": 1937,
+            "coverage": 0.9509550851832731,
+            "mean_set_size": 8.557046979865772
+          },
+          {
+            "bin": 2,
+            "count": 1798,
+            "coverage": 0.9566184649610678,
+            "mean_set_size": 21.67352614015573
+          },
+          {
+            "bin": 3,
+            "count": 2249,
+            "coverage": 0.9297465540240106,
+            "mean_set_size": 21.072032014228547
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9394666666666667,
+        "mean_set_size": 54.6756,
+        "worst_risk_bin_coverage": 0.7354881266490765,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1516,
+            "coverage": 0.7354881266490765,
+            "mean_set_size": 10.232849604221636
+          },
+          {
+            "bin": 1,
+            "count": 1937,
+            "coverage": 0.986060918946825,
+            "mean_set_size": 43.7805885389778
+          },
+          {
+            "bin": 2,
+            "count": 1798,
+            "coverage": 0.9894327030033371,
+            "mean_set_size": 65.8865406006674
+          },
+          {
+            "bin": 3,
+            "count": 2249,
+            "coverage": 0.9968875055580257,
+            "mean_set_size": 85.05424633170298
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "spatter_s3",
+    "family": "spatter",
+    "severity": 3,
+    "target_top1": 0.6129,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9689333333333333,
+        "mean_set_size": 68.6664,
+        "worst_risk_bin_coverage": 0.7739656912209889,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 991,
+            "coverage": 0.7739656912209889,
+            "mean_set_size": 11.677093844601412
+          },
+          {
+            "bin": 1,
+            "count": 1669,
+            "coverage": 0.9982025164769323,
+            "mean_set_size": 55.19173157579389
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9979848866498741,
+            "mean_set_size": 75.38438287153653
+          },
+          {
+            "bin": 3,
+            "count": 2855,
+            "coverage": 0.9992994746059545,
+            "mean_set_size": 91.65429071803852
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9689333333333333,
+        "mean_set_size": 68.6664,
+        "worst_risk_bin_coverage": 0.7739656912209889,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 991,
+            "coverage": 0.7739656912209889,
+            "mean_set_size": 11.677093844601412
+          },
+          {
+            "bin": 1,
+            "count": 1669,
+            "coverage": 0.9982025164769323,
+            "mean_set_size": 55.19173157579389
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9979848866498741,
+            "mean_set_size": 75.38438287153653
+          },
+          {
+            "bin": 3,
+            "count": 2855,
+            "coverage": 0.9992994746059545,
+            "mean_set_size": 91.65429071803852
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8964,
+        "worst_bin_coverage": 0.8781085814360771,
+        "mean_set_size": 14.958666666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 991,
+            "coverage": 0.8920282542885973,
+            "mean_set_size": 26.634712411705348
+          },
+          {
+            "bin": 1,
+            "count": 1669,
+            "coverage": 0.9245056920311564,
+            "mean_set_size": 8.85380467345716
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9012594458438287,
+            "mean_set_size": 12.612090680100756
+          },
+          {
+            "bin": 3,
+            "count": 2855,
+            "coverage": 0.8781085814360771,
+            "mean_set_size": 16.1061295971979
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9293333333333333,
+        "worst_bin_coverage": 0.9040280210157619,
+        "mean_set_size": 21.3808,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 991,
+            "coverage": 0.9858728557013118,
+            "mean_set_size": 60.297679112008076
+          },
+          {
+            "bin": 1,
+            "count": 1669,
+            "coverage": 0.9502696225284601,
+            "mean_set_size": 10.183343319352906
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9198992443324937,
+            "mean_set_size": 14.994458438287154
+          },
+          {
+            "bin": 3,
+            "count": 2855,
+            "coverage": 0.9040280210157619,
+            "mean_set_size": 18.858493870402803
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9716,
+        "mean_set_size": 67.79586666666667,
+        "worst_risk_bin_coverage": 0.8143289606458123,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 991,
+            "coverage": 0.8143289606458123,
+            "mean_set_size": 15.495459132189707
+          },
+          {
+            "bin": 1,
+            "count": 1669,
+            "coverage": 0.9910125823846615,
+            "mean_set_size": 53.614739364889154
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9944584382871536,
+            "mean_set_size": 73.41712846347608
+          },
+          {
+            "bin": 3,
+            "count": 2855,
+            "coverage": 0.9989492119089317,
+            "mean_set_size": 90.33169877408056
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "spatter_s5",
+    "family": "spatter",
+    "severity": 5,
+    "target_top1": 0.5705,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9782666666666666,
+        "mean_set_size": 73.07693333333333,
+        "worst_risk_bin_coverage": 0.8026315789473685,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 760,
+            "coverage": 0.8026315789473685,
+            "mean_set_size": 12.95921052631579
+          },
+          {
+            "bin": 1,
+            "count": 1643,
+            "coverage": 0.9963481436396835,
+            "mean_set_size": 58.82349360925137
+          },
+          {
+            "bin": 2,
+            "count": 2006,
+            "coverage": 0.9975074775672981,
+            "mean_set_size": 78.78215353938185
+          },
+          {
+            "bin": 3,
+            "count": 3091,
+            "coverage": 0.9993529602070528,
+            "mean_set_size": 91.73212552571984
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9782666666666666,
+        "mean_set_size": 73.07693333333333,
+        "worst_risk_bin_coverage": 0.8026315789473685,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 760,
+            "coverage": 0.8026315789473685,
+            "mean_set_size": 12.95921052631579
+          },
+          {
+            "bin": 1,
+            "count": 1643,
+            "coverage": 0.9963481436396835,
+            "mean_set_size": 58.82349360925137
+          },
+          {
+            "bin": 2,
+            "count": 2006,
+            "coverage": 0.9975074775672981,
+            "mean_set_size": 78.78215353938185
+          },
+          {
+            "bin": 3,
+            "count": 3091,
+            "coverage": 0.9993529602070528,
+            "mean_set_size": 91.73212552571984
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8909333333333334,
+        "worst_bin_coverage": 0.8735037204788094,
+        "mean_set_size": 16.9128,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 760,
+            "coverage": 0.9289473684210526,
+            "mean_set_size": 34.85526315789474
+          },
+          {
+            "bin": 1,
+            "count": 1643,
+            "coverage": 0.9105295191722459,
+            "mean_set_size": 9.902617163724894
+          },
+          {
+            "bin": 2,
+            "count": 2006,
+            "coverage": 0.8873379860418744,
+            "mean_set_size": 13.783649052841476
+          },
+          {
+            "bin": 3,
+            "count": 3091,
+            "coverage": 0.8735037204788094,
+            "mean_set_size": 18.25816887738596
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9341333333333334,
+        "worst_bin_coverage": 0.9213846651569072,
+        "mean_set_size": 23.811733333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 760,
+            "coverage": 0.9644736842105263,
+            "mean_set_size": 47.41842105263158
+          },
+          {
+            "bin": 1,
+            "count": 1643,
+            "coverage": 0.9580036518563603,
+            "mean_set_size": 13.881314668289713
+          },
+          {
+            "bin": 2,
+            "count": 2006,
+            "coverage": 0.9227318045862413,
+            "mean_set_size": 19.676969092721833
+          },
+          {
+            "bin": 3,
+            "count": 3091,
+            "coverage": 0.9213846651569072,
+            "mean_set_size": 25.969265609835006
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.978,
+        "mean_set_size": 71.70013333333333,
+        "worst_risk_bin_coverage": 0.8236842105263158,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 760,
+            "coverage": 0.8236842105263158,
+            "mean_set_size": 16.855263157894736
+          },
+          {
+            "bin": 1,
+            "count": 1643,
+            "coverage": 0.9902617163724894,
+            "mean_set_size": 57.05721241631163
+          },
+          {
+            "bin": 2,
+            "count": 2006,
+            "coverage": 0.9945164506480558,
+            "mean_set_size": 76.27617148554337
+          },
+          {
+            "bin": 3,
+            "count": 3091,
+            "coverage": 0.9987059204141054,
+            "mean_set_size": 89.99870592041411
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "speckle_noise_s1",
+    "family": "speckle_noise",
+    "severity": 1,
+    "target_top1": 0.5351,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9668,
+        "mean_set_size": 67.59546666666667,
+        "worst_risk_bin_coverage": 0.7477064220183486,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 872,
+            "coverage": 0.7477064220183486,
+            "mean_set_size": 9.876146788990825
+          },
+          {
+            "bin": 1,
+            "count": 1688,
+            "coverage": 0.990521327014218,
+            "mean_set_size": 51.78258293838863
+          },
+          {
+            "bin": 2,
+            "count": 2107,
+            "coverage": 0.9957285239677266,
+            "mean_set_size": 74.01233981964879
+          },
+          {
+            "bin": 3,
+            "count": 2833,
+            "coverage": 0.99858806918461,
+            "mean_set_size": 90.01094246381928
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9668,
+        "mean_set_size": 67.59546666666667,
+        "worst_risk_bin_coverage": 0.7477064220183486,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 872,
+            "coverage": 0.7477064220183486,
+            "mean_set_size": 9.876146788990825
+          },
+          {
+            "bin": 1,
+            "count": 1688,
+            "coverage": 0.990521327014218,
+            "mean_set_size": 51.78258293838863
+          },
+          {
+            "bin": 2,
+            "count": 2107,
+            "coverage": 0.9957285239677266,
+            "mean_set_size": 74.01233981964879
+          },
+          {
+            "bin": 3,
+            "count": 2833,
+            "coverage": 0.99858806918461,
+            "mean_set_size": 90.01094246381928
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8906666666666667,
+        "worst_bin_coverage": 0.8690758293838863,
+        "mean_set_size": 21.252666666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 872,
+            "coverage": 0.908256880733945,
+            "mean_set_size": 29.315366972477065
+          },
+          {
+            "bin": 1,
+            "count": 1688,
+            "coverage": 0.8690758293838863,
+            "mean_set_size": 7.713862559241706
+          },
+          {
+            "bin": 2,
+            "count": 2107,
+            "coverage": 0.8856193640246797,
+            "mean_set_size": 16.496915045087803
+          },
+          {
+            "bin": 3,
+            "count": 2833,
+            "coverage": 0.9018708083303918,
+            "mean_set_size": 30.374867631486058
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9405333333333333,
+        "worst_bin_coverage": 0.9158767772511849,
+        "mean_set_size": 33.40586666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 872,
+            "coverage": 0.9873853211009175,
+            "mean_set_size": 63.033256880733944
+          },
+          {
+            "bin": 1,
+            "count": 1688,
+            "coverage": 0.9158767772511849,
+            "mean_set_size": 10.313981042654028
+          },
+          {
+            "bin": 2,
+            "count": 2107,
+            "coverage": 0.9406739439962032,
+            "mean_set_size": 28.34314190792596
+          },
+          {
+            "bin": 3,
+            "count": 2833,
+            "coverage": 0.940698905753618,
+            "mean_set_size": 41.810801270737734
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9642666666666667,
+        "mean_set_size": 66.6808,
+        "worst_risk_bin_coverage": 0.7809633027522935,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 872,
+            "coverage": 0.7809633027522935,
+            "mean_set_size": 13.533256880733944
+          },
+          {
+            "bin": 1,
+            "count": 1688,
+            "coverage": 0.9774881516587678,
+            "mean_set_size": 50.77014218009479
+          },
+          {
+            "bin": 2,
+            "count": 2107,
+            "coverage": 0.9871855719031799,
+            "mean_set_size": 72.0688182249644
+          },
+          {
+            "bin": 3,
+            "count": 2833,
+            "coverage": 0.9957642075538299,
+            "mean_set_size": 88.51253088598659
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "speckle_noise_s3",
+    "family": "speckle_noise",
+    "severity": 3,
+    "target_top1": 0.305,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9718666666666667,
+        "mean_set_size": 79.2828,
+        "worst_risk_bin_coverage": 0.8138297872340425,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 376,
+            "coverage": 0.8138297872340425,
+            "mean_set_size": 16.513297872340427
+          },
+          {
+            "bin": 1,
+            "count": 1305,
+            "coverage": 0.9509578544061302,
+            "mean_set_size": 60.41226053639847
+          },
+          {
+            "bin": 2,
+            "count": 2195,
+            "coverage": 0.9804100227790433,
+            "mean_set_size": 80.101138952164
+          },
+          {
+            "bin": 3,
+            "count": 3624,
+            "coverage": 0.9906181015452539,
+            "mean_set_size": 92.09492273730685
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9812,
+        "mean_set_size": 83.41413333333334,
+        "worst_risk_bin_coverage": 0.9509578544061302,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 376,
+            "coverage": 1.0,
+            "mean_set_size": 98.92021276595744
+          },
+          {
+            "bin": 1,
+            "count": 1305,
+            "coverage": 0.9509578544061302,
+            "mean_set_size": 60.41226053639847
+          },
+          {
+            "bin": 2,
+            "count": 2195,
+            "coverage": 0.9804100227790433,
+            "mean_set_size": 80.101138952164
+          },
+          {
+            "bin": 3,
+            "count": 3624,
+            "coverage": 0.9906181015452539,
+            "mean_set_size": 92.09492273730685
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.9017333333333334,
+        "worst_bin_coverage": 0.8683371298405467,
+        "mean_set_size": 46.7628,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 376,
+            "coverage": 0.9547872340425532,
+            "mean_set_size": 45.819148936170215
+          },
+          {
+            "bin": 1,
+            "count": 1305,
+            "coverage": 0.9210727969348659,
+            "mean_set_size": 46.54406130268199
+          },
+          {
+            "bin": 2,
+            "count": 2195,
+            "coverage": 0.8683371298405467,
+            "mean_set_size": 37.66651480637813
+          },
+          {
+            "bin": 3,
+            "count": 3624,
+            "coverage": 0.9094922737306843,
+            "mean_set_size": 52.44895143487859
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9369333333333333,
+        "worst_bin_coverage": 0.9075170842824601,
+        "mean_set_size": 59.79986666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 376,
+            "coverage": 0.9893617021276596,
+            "mean_set_size": 70.62765957446808
+          },
+          {
+            "bin": 1,
+            "count": 1305,
+            "coverage": 0.9632183908045977,
+            "mean_set_size": 69.89272030651341
+          },
+          {
+            "bin": 2,
+            "count": 2195,
+            "coverage": 0.9075170842824601,
+            "mean_set_size": 47.97084282460137
+          },
+          {
+            "bin": 3,
+            "count": 3624,
+            "coverage": 0.9398454746136865,
+            "mean_set_size": 62.20667770419426
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9621333333333333,
+        "mean_set_size": 77.72213333333333,
+        "worst_risk_bin_coverage": 0.824468085106383,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 376,
+            "coverage": 0.824468085106383,
+            "mean_set_size": 19.444148936170212
+          },
+          {
+            "bin": 1,
+            "count": 1305,
+            "coverage": 0.9302681992337165,
+            "mean_set_size": 58.6367816091954
+          },
+          {
+            "bin": 2,
+            "count": 2195,
+            "coverage": 0.9621867881548974,
+            "mean_set_size": 77.77175398633257
+          },
+          {
+            "bin": 3,
+            "count": 3624,
+            "coverage": 0.9878587196467992,
+            "mean_set_size": 90.61120309050773
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "speckle_noise_s5",
+    "family": "speckle_noise",
+    "severity": 5,
+    "target_top1": 0.1454,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9597333333333333,
+        "mean_set_size": 85.39466666666667,
+        "worst_risk_bin_coverage": 0.7213114754098361,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 183,
+            "coverage": 0.7213114754098361,
+            "mean_set_size": 20.010928961748633
+          },
+          {
+            "bin": 1,
+            "count": 1013,
+            "coverage": 0.9042448173741362,
+            "mean_set_size": 66.60414610069101
+          },
+          {
+            "bin": 2,
+            "count": 2293,
+            "coverage": 0.9598778892280855,
+            "mean_set_size": 84.82511993022241
+          },
+          {
+            "bin": 3,
+            "count": 4011,
+            "coverage": 0.9845425081027175,
+            "mean_set_size": 93.44901520817751
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9665333333333334,
+        "mean_set_size": 87.32986666666666,
+        "worst_risk_bin_coverage": 0.9042448173741362,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 183,
+            "coverage": 1.0,
+            "mean_set_size": 99.3224043715847
+          },
+          {
+            "bin": 1,
+            "count": 1013,
+            "coverage": 0.9042448173741362,
+            "mean_set_size": 66.60414610069101
+          },
+          {
+            "bin": 2,
+            "count": 2293,
+            "coverage": 0.9598778892280855,
+            "mean_set_size": 84.82511993022241
+          },
+          {
+            "bin": 3,
+            "count": 4011,
+            "coverage": 0.9845425081027175,
+            "mean_set_size": 93.44901520817751
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8962666666666667,
+        "worst_bin_coverage": 0.8469945355191257,
+        "mean_set_size": 66.18666666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 183,
+            "coverage": 0.8469945355191257,
+            "mean_set_size": 43.24590163934426
+          },
+          {
+            "bin": 1,
+            "count": 1013,
+            "coverage": 0.9259624876604146,
+            "mean_set_size": 71.11747285291214
+          },
+          {
+            "bin": 2,
+            "count": 2293,
+            "coverage": 0.914958569559529,
+            "mean_set_size": 70.77802006105539
+          },
+          {
+            "bin": 3,
+            "count": 4011,
+            "coverage": 0.8803290949887809,
+            "mean_set_size": 63.36325105958614
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9310666666666667,
+        "worst_bin_coverage": 0.9070057342308652,
+        "mean_set_size": 76.20946666666667,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 183,
+            "coverage": 1.0,
+            "mean_set_size": 100.0
+          },
+          {
+            "bin": 1,
+            "count": 1013,
+            "coverage": 0.9703849950641659,
+            "mean_set_size": 88.34748272458046
+          },
+          {
+            "bin": 2,
+            "count": 2293,
+            "coverage": 0.9502834714348015,
+            "mean_set_size": 80.90536415176625
+          },
+          {
+            "bin": 3,
+            "count": 4011,
+            "coverage": 0.9070057342308652,
+            "mean_set_size": 69.37397157816007
+          }
+        ],
+        "full_set_bins": 1
+      },
+      "source_mondrian": {
+        "coverage": 0.9478666666666666,
+        "mean_set_size": 83.66186666666667,
+        "worst_risk_bin_coverage": 0.7486338797814208,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 183,
+            "coverage": 0.7486338797814208,
+            "mean_set_size": 23.191256830601095
+          },
+          {
+            "bin": 1,
+            "count": 1013,
+            "coverage": 0.8726554787759131,
+            "mean_set_size": 64.38894373149063
+          },
+          {
+            "bin": 2,
+            "count": 2293,
+            "coverage": 0.9446140427387701,
+            "mean_set_size": 82.45573484518098
+          },
+          {
+            "bin": 3,
+            "count": 4011,
+            "coverage": 0.9778110196958365,
+            "mean_set_size": 91.97781101969584
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "zoom_blur_s1",
+    "family": "zoom_blur",
+    "severity": 1,
+    "target_top1": 0.6571,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9581333333333333,
+        "mean_set_size": 63.3108,
+        "worst_risk_bin_coverage": 0.7479201331114809,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1202,
+            "coverage": 0.7479201331114809,
+            "mean_set_size": 9.637271214642263
+          },
+          {
+            "bin": 1,
+            "count": 1771,
+            "coverage": 0.9977413890457368,
+            "mean_set_size": 50.758893280632414
+          },
+          {
+            "bin": 2,
+            "count": 1977,
+            "coverage": 0.9974709155285787,
+            "mean_set_size": 73.17804754678806
+          },
+          {
+            "bin": 3,
+            "count": 2550,
+            "coverage": 0.9992156862745099,
+            "mean_set_size": 89.67843137254901
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9829333333333333,
+        "mean_set_size": 66.46373333333334,
+        "worst_risk_bin_coverage": 0.9026622296173045,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1202,
+            "coverage": 0.9026622296173045,
+            "mean_set_size": 29.310316139767053
+          },
+          {
+            "bin": 1,
+            "count": 1771,
+            "coverage": 0.9977413890457368,
+            "mean_set_size": 50.758893280632414
+          },
+          {
+            "bin": 2,
+            "count": 1977,
+            "coverage": 0.9974709155285787,
+            "mean_set_size": 73.17804754678806
+          },
+          {
+            "bin": 3,
+            "count": 2550,
+            "coverage": 0.9992156862745099,
+            "mean_set_size": 89.67843137254901
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.908,
+        "worst_bin_coverage": 0.8951747088186356,
+        "mean_set_size": 16.955733333333335,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1202,
+            "coverage": 0.8951747088186356,
+            "mean_set_size": 27.361064891846922
+          },
+          {
+            "bin": 1,
+            "count": 1771,
+            "coverage": 0.8994918125352908,
+            "mean_set_size": 7.277244494635799
+          },
+          {
+            "bin": 2,
+            "count": 1977,
+            "coverage": 0.902377339403136,
+            "mean_set_size": 12.360647445624684
+          },
+          {
+            "bin": 3,
+            "count": 2550,
+            "coverage": 0.9243137254901961,
+            "mean_set_size": 22.33529411764706
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9462666666666667,
+        "worst_bin_coverage": 0.93261231281198,
+        "mean_set_size": 23.85,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1202,
+            "coverage": 0.93261231281198,
+            "mean_set_size": 35.68302828618968
+          },
+          {
+            "bin": 1,
+            "count": 1771,
+            "coverage": 0.9514398644833427,
+            "mean_set_size": 9.009034443817052
+          },
+          {
+            "bin": 2,
+            "count": 1977,
+            "coverage": 0.9549822964087,
+            "mean_set_size": 26.26656550328781
+          },
+          {
+            "bin": 3,
+            "count": 2550,
+            "coverage": 0.9423529411764706,
+            "mean_set_size": 26.705882352941178
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9630666666666666,
+        "mean_set_size": 62.70933333333333,
+        "worst_risk_bin_coverage": 0.800332778702163,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 1202,
+            "coverage": 0.800332778702163,
+            "mean_set_size": 13.669717138103161
+          },
+          {
+            "bin": 1,
+            "count": 1771,
+            "coverage": 0.9898362507058159,
+            "mean_set_size": 49.84923771880294
+          },
+          {
+            "bin": 2,
+            "count": 1977,
+            "coverage": 0.9919069296914517,
+            "mean_set_size": 71.16641375821952
+          },
+          {
+            "bin": 3,
+            "count": 2550,
+            "coverage": 0.9988235294117647,
+            "mean_set_size": 88.2
+          }
+        ]
+      }
+    },
+    "policy_fallback": false
+  },
+  {
+    "condition": "zoom_blur_s3",
+    "family": "zoom_blur",
+    "severity": 3,
+    "target_top1": 0.5933,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9737333333333333,
+        "mean_set_size": 71.59866666666667,
+        "worst_risk_bin_coverage": 0.7967567567567567,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 925,
+            "coverage": 0.7967567567567567,
+            "mean_set_size": 13.856216216216216
+          },
+          {
+            "bin": 1,
+            "count": 1601,
+            "coverage": 0.9968769519050593,
+            "mean_set_size": 58.31730168644597
+          },
+          {
+            "bin": 2,
+            "count": 2051,
+            "coverage": 0.9985372988785958,
+            "mean_set_size": 78.71867381764993
+          },
+          {
+            "bin": 3,
+            "count": 2923,
+            "coverage": 0.9996578857338351,
+            "mean_set_size": 92.15018816284639
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9737333333333333,
+        "mean_set_size": 71.59866666666667,
+        "worst_risk_bin_coverage": 0.7967567567567567,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 925,
+            "coverage": 0.7967567567567567,
+            "mean_set_size": 13.856216216216216
+          },
+          {
+            "bin": 1,
+            "count": 1601,
+            "coverage": 0.9968769519050593,
+            "mean_set_size": 58.31730168644597
+          },
+          {
+            "bin": 2,
+            "count": 2051,
+            "coverage": 0.9985372988785958,
+            "mean_set_size": 78.71867381764993
+          },
+          {
+            "bin": 3,
+            "count": 2923,
+            "coverage": 0.9996578857338351,
+            "mean_set_size": 92.15018816284639
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8989333333333334,
+        "worst_bin_coverage": 0.8473915163334959,
+        "mean_set_size": 17.144666666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 925,
+            "coverage": 0.8810810810810811,
+            "mean_set_size": 24.087567567567568
+          },
+          {
+            "bin": 1,
+            "count": 1601,
+            "coverage": 0.9350405996252342,
+            "mean_set_size": 10.514053716427233
+          },
+          {
+            "bin": 2,
+            "count": 2051,
+            "coverage": 0.8473915163334959,
+            "mean_set_size": 8.708922476840566
+          },
+          {
+            "bin": 3,
+            "count": 2923,
+            "coverage": 0.9209716045159083,
+            "mean_set_size": 24.49846048580226
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9458666666666666,
+        "worst_bin_coverage": 0.9195514383227694,
+        "mean_set_size": 26.111733333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 925,
+            "coverage": 0.9297297297297298,
+            "mean_set_size": 34.276756756756754
+          },
+          {
+            "bin": 1,
+            "count": 1601,
+            "coverage": 0.9650218613366646,
+            "mean_set_size": 14.396627108057464
+          },
+          {
+            "bin": 2,
+            "count": 2051,
+            "coverage": 0.9195514383227694,
+            "mean_set_size": 17.101413944417356
+          },
+          {
+            "bin": 3,
+            "count": 2923,
+            "coverage": 0.9589462880602121,
+            "mean_set_size": 36.26684912760862
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9784,
+        "mean_set_size": 70.4732,
+        "worst_risk_bin_coverage": 0.8529729729729729,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 925,
+            "coverage": 0.8529729729729729,
+            "mean_set_size": 17.716756756756755
+          },
+          {
+            "bin": 1,
+            "count": 1601,
+            "coverage": 0.9906308557151781,
+            "mean_set_size": 56.46783260462211
+          },
+          {
+            "bin": 2,
+            "count": 2051,
+            "coverage": 0.9960994636762555,
+            "mean_set_size": 76.40224280838615
+          },
+          {
+            "bin": 3,
+            "count": 2923,
+            "coverage": 0.9989736572015053,
+            "mean_set_size": 90.67909681833733
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  },
+  {
+    "condition": "zoom_blur_s5",
+    "family": "zoom_blur",
+    "severity": 5,
+    "target_top1": 0.477,
+    "rows": {
+      "source_global": {
+        "coverage": 0.9877333333333334,
+        "mean_set_size": 80.316,
+        "worst_risk_bin_coverage": 0.864297253634895,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 619,
+            "coverage": 0.864297253634895,
+            "mean_set_size": 20.474959612277868
+          },
+          {
+            "bin": 1,
+            "count": 1411,
+            "coverage": 0.9978738483345145,
+            "mean_set_size": 67.12119064493267
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.998992443324937,
+            "mean_set_size": 84.4448362720403
+          },
+          {
+            "bin": 3,
+            "count": 3485,
+            "coverage": 0.9991391678622669,
+            "mean_set_size": 93.93543758967002
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9989333333333333,
+        "mean_set_size": 86.8244,
+        "worst_risk_bin_coverage": 0.9978738483345145,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 619,
+            "coverage": 1.0,
+            "mean_set_size": 99.33279483037157
+          },
+          {
+            "bin": 1,
+            "count": 1411,
+            "coverage": 0.9978738483345145,
+            "mean_set_size": 67.12119064493267
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.998992443324937,
+            "mean_set_size": 84.4448362720403
+          },
+          {
+            "bin": 3,
+            "count": 3485,
+            "coverage": 0.9991391678622669,
+            "mean_set_size": 93.93543758967002
+          }
+        ]
+      },
+      "ordinary_target_bin": {
+        "coverage": 0.8969333333333334,
+        "worst_bin_coverage": 0.8667611622962438,
+        "mean_set_size": 22.866533333333333,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 619,
+            "coverage": 0.9418416801292407,
+            "mean_set_size": 34.04523424878837
+          },
+          {
+            "bin": 1,
+            "count": 1411,
+            "coverage": 0.8667611622962438,
+            "mean_set_size": 11.035435861091425
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9214105793450882,
+            "mean_set_size": 21.893702770780855
+          },
+          {
+            "bin": 3,
+            "count": 3485,
+            "coverage": 0.8872309899569584,
+            "mean_set_size": 26.225251076040173
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "certified_target_bin": {
+        "coverage": 0.9349333333333333,
+        "worst_bin_coverage": 0.9092841956059532,
+        "mean_set_size": 30.899066666666666,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 619,
+            "coverage": 0.9789983844911146,
+            "mean_set_size": 47.24232633279483
+          },
+          {
+            "bin": 1,
+            "count": 1411,
+            "coverage": 0.9092841956059532,
+            "mean_set_size": 13.17434443656981
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.96272040302267,
+            "mean_set_size": 34.32040302267003
+          },
+          {
+            "bin": 3,
+            "count": 3485,
+            "coverage": 0.921664275466284,
+            "mean_set_size": 33.22381635581062
+          }
+        ],
+        "full_set_bins": 0
+      },
+      "source_mondrian": {
+        "coverage": 0.9890666666666666,
+        "mean_set_size": 78.87226666666666,
+        "worst_risk_bin_coverage": 0.9079159935379645,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "count": 619,
+            "coverage": 0.9079159935379645,
+            "mean_set_size": 23.880452342487885
+          },
+          {
+            "bin": 1,
+            "count": 1411,
+            "coverage": 0.9914953933380581,
+            "mean_set_size": 64.37632884479093
+          },
+          {
+            "bin": 2,
+            "count": 1985,
+            "coverage": 0.9964735516372796,
+            "mean_set_size": 82.11838790931989
+          },
+          {
+            "bin": 3,
+            "count": 3485,
+            "coverage": 0.9982783357245337,
+            "mean_set_size": 92.6599713055954
+          }
+        ]
+      }
+    },
+    "policy_fallback": true
+  }
+]

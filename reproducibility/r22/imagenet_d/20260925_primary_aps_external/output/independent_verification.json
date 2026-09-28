@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "verified_policy_fits": 400,
+  "verified_evaluation_draws": 400,
+  "methods_per_draw": 3,
+  "verified_image_rows": 4835,
+  "verified_source_rows": 50000,
+  "frozen_fits_sha256": "629b1edeb0acabd8518ef72f1ca3e4603a38fb1e679955177517e69d16ddc54d",
+  "output_manifests_match": true
+}
