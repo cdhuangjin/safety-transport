@@ -1,0 +1,4646 @@
+[
+  {
+    "condition": "elastic_transform_s1",
+    "family": "elastic_transform",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.014182773709187035,
+        0.13566928248480895,
+        0.4060123275411631,
+        0.9135782077167507
+      ],
+      "thresholds": [
+        0.9997946379083011,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997946379083011,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.07543502956783099,
+      "bin_distances": [
+        0.0003712377654300181,
+        0.005113672905088475,
+        0.0028647111555834067,
+        0.025978825761838308
+      ],
+      "source_bin_counts": [
+        776,
+        629,
+        607,
+        488
+      ],
+      "adaptation_bin_counts": [
+        474,
+        621,
+        643,
+        762
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9528,
+        "worst_bin_coverage": 0.7600849256900213,
+        "mean_set_size": 61.8342,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 942,
+            "coverage": 0.7600849256900213,
+            "mean_set_size": 10.697452229299364,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1276,
+            "coverage": 0.9960815047021944,
+            "mean_set_size": 53.474921630094045,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1294,
+            "coverage": 0.9969088098918083,
+            "mean_set_size": 74.06336939721793,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1488,
+            "coverage": 0.9993279569892473,
+            "mean_set_size": 90.74059139784946,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.985,
+        "worst_bin_coverage": 0.9309978768577495,
+        "mean_set_size": 65.203,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 942,
+            "coverage": 0.9309978768577495,
+            "mean_set_size": 28.57855626326964,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1276,
+            "coverage": 0.9960815047021944,
+            "mean_set_size": 53.474921630094045,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1294,
+            "coverage": 0.9969088098918083,
+            "mean_set_size": 74.06336939721793,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1488,
+            "coverage": 0.9993279569892473,
+            "mean_set_size": 90.74059139784946,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.929,
+        "worst_bin_coverage": 0.6422505307855626,
+        "mean_set_size": 53.9688,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 942,
+            "coverage": 0.6422505307855626,
+            "mean_set_size": 4.939490445859873
+          },
+          {
+            "bin": 1,
+            "n": 1276,
+            "coverage": 0.9937304075235109,
+            "mean_set_size": 40.9294670846395
+          },
+          {
+            "bin": 2,
+            "n": 1294,
+            "coverage": 0.9938176197836167,
+            "mean_set_size": 65.25888717156106
+          },
+          {
+            "bin": 3,
+            "n": 1488,
+            "coverage": 0.9986559139784946,
+            "mean_set_size": 86.37096774193549
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 915.3314199145209,
+      "evaluation_weight_median": 1.5118095185529143,
+      "evaluation_weight_q95": 8.399867556693076,
+      "evaluation_weight_q99": 17.363786530619382,
+      "evaluation_weight_max": 100.66522575664096,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "e34cb093fcb1b2c251600768b85e5a55f6aa8e2a27968716d1832d472707e441"
+  },
+  {
+    "condition": "elastic_transform_s3",
+    "family": "elastic_transform",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.018973649602166,
+        0.17047421299023066,
+        0.43696964860015297,
+        0.9272625651859161
+      ],
+      "thresholds": [
+        0.9996967499414375,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996967499414375,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.1185592793449371,
+      "bin_distances": [
+        0.0015452314545813368,
+        0.0023394849327151358,
+        0.012708031859916197,
+        0.03137632194871664
+      ],
+      "source_bin_counts": [
+        846,
+        656,
+        570,
+        428
+      ],
+      "adaptation_bin_counts": [
+        404,
+        594,
+        680,
+        822
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9698,
+        "worst_bin_coverage": 0.81640625,
+        "mean_set_size": 67.9218,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 768,
+            "coverage": 0.81640625,
+            "mean_set_size": 15.584635416666666,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1274,
+            "coverage": 0.9976452119309263,
+            "mean_set_size": 58.716640502354785,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1318,
+            "coverage": 0.996206373292868,
+            "mean_set_size": 77.43550834597876,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1640,
+            "coverage": 0.998780487804878,
+            "mean_set_size": 91.9359756097561,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.985,
+        "worst_bin_coverage": 0.9153645833333334,
+        "mean_set_size": 69.9962,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 768,
+            "coverage": 0.9153645833333334,
+            "mean_set_size": 29.08984375,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1274,
+            "coverage": 0.9976452119309263,
+            "mean_set_size": 58.716640502354785,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1318,
+            "coverage": 0.996206373292868,
+            "mean_set_size": 77.43550834597876,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1640,
+            "coverage": 0.998780487804878,
+            "mean_set_size": 91.9359756097561,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9686,
+        "worst_bin_coverage": 0.8072916666666666,
+        "mean_set_size": 68.11,
+        "full_set_rate": 0.0014,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 768,
+            "coverage": 0.8072916666666666,
+            "mean_set_size": 15.446614583333334
+          },
+          {
+            "bin": 1,
+            "n": 1274,
+            "coverage": 0.9984301412872841,
+            "mean_set_size": 58.84615384615385
+          },
+          {
+            "bin": 2,
+            "n": 1318,
+            "coverage": 0.996206373292868,
+            "mean_set_size": 77.74506828528072
+          },
+          {
+            "bin": 3,
+            "n": 1640,
+            "coverage": 0.998780487804878,
+            "mean_set_size": 92.225
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 208.80994004078204,
+      "evaluation_weight_median": 3.032541818053502,
+      "evaluation_weight_q95": 39.456763486709335,
+      "evaluation_weight_q99": 99.67066502567477,
+      "evaluation_weight_max": 480.3084743952701,
+      "infinite_threshold_rate": 0.0014
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "03b0337cdb2acb470e7b2d07de31f4896bcb8e9674b3be3a3b17fa8248d622ec"
+  },
+  {
+    "condition": "elastic_transform_s5",
+    "family": "elastic_transform",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.03669443543535671,
+        0.2610597223528624,
+        0.535988993901597,
+        0.9107921210657968
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996539440273341,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.23147891784203087,
+      "bin_distances": [
+        0.005488127527083654,
+        0.014118745517394097,
+        0.0183469723495122,
+        0.027538998790301708
+      ],
+      "source_bin_counts": [
+        1005,
+        717,
+        508,
+        270
+      ],
+      "adaptation_bin_counts": [
+        245,
+        533,
+        742,
+        980
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9812,
+        "worst_bin_coverage": 0.8562753036437247,
+        "mean_set_size": 78.1952,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 494,
+            "coverage": 0.8562753036437247,
+            "mean_set_size": 22.194331983805668,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1075,
+            "coverage": 0.986046511627907,
+            "mean_set_size": 67.49209302325582,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1457,
+            "coverage": 0.9979409746053535,
+            "mean_set_size": 84.39258750857927,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1974,
+            "coverage": 0.997467071935157,
+            "mean_set_size": 93.46403242147923,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9954,
+        "worst_bin_coverage": 0.986046511627907,
+        "mean_set_size": 85.8824,
+        "full_set_rate": 0.0988,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 494,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 1075,
+            "coverage": 0.986046511627907,
+            "mean_set_size": 67.49209302325582,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1457,
+            "coverage": 0.9979409746053535,
+            "mean_set_size": 84.39258750857927,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1974,
+            "coverage": 0.997467071935157,
+            "mean_set_size": 93.46403242147923,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.8958,
+        "worst_bin_coverage": 0.2834008097165992,
+        "mean_set_size": 53.9346,
+        "full_set_rate": 0.1748,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 494,
+            "coverage": 0.2834008097165992,
+            "mean_set_size": 5.969635627530365
+          },
+          {
+            "bin": 1,
+            "n": 1075,
+            "coverage": 0.906046511627907,
+            "mean_set_size": 30.471627906976746
+          },
+          {
+            "bin": 2,
+            "n": 1457,
+            "coverage": 0.9732326698695951,
+            "mean_set_size": 55.66026080988332
+          },
+          {
+            "bin": 3,
+            "n": 1974,
+            "coverage": 0.986322188449848,
+            "mean_set_size": 77.44174265450862
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 20.75531350098676,
+      "evaluation_weight_median": 40.73590094172836,
+      "evaluation_weight_q95": 1999.7958144725985,
+      "evaluation_weight_q99": 9755.987791188314,
+      "evaluation_weight_max": 634390.770043915,
+      "infinite_threshold_rate": 0.1748
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "680382a7712e8de14f402972347e112e8483b43e64dc1529e968fdd43d0a7e38"
+  },
+  {
+    "condition": "frost_s1",
+    "family": "frost",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.3717116568262758e-06,
+        0.01312533226219155,
+        0.12775080380024975,
+        0.3915100281406857,
+        0.9363244165536199
+      ],
+      "thresholds": [
+        0.9998434666830756,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9998434666830756,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.06181479652633479,
+      "bin_distances": [
+        0.0002687369647029739,
+        0.0032070753637970413,
+        0.008719177017547772,
+        0.02327124015934165
+      ],
+      "source_bin_counts": [
+        756,
+        627,
+        596,
+        521
+      ],
+      "adaptation_bin_counts": [
+        494,
+        623,
+        654,
+        729
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9428,
+        "worst_bin_coverage": 0.7200811359026369,
+        "mean_set_size": 59.288,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 986,
+            "coverage": 0.7200811359026369,
+            "mean_set_size": 8.703853955375253,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1275,
+            "coverage": 0.9968627450980392,
+            "mean_set_size": 50.7278431372549,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1265,
+            "coverage": 0.9968379446640316,
+            "mean_set_size": 71.78814229249012,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1474,
+            "coverage": 0.9986431478968792,
+            "mean_set_size": 89.80189959294437,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9776,
+        "worst_bin_coverage": 0.896551724137931,
+        "mean_set_size": 63.2804,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 986,
+            "coverage": 0.896551724137931,
+            "mean_set_size": 28.949290060851926,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1275,
+            "coverage": 0.9968627450980392,
+            "mean_set_size": 50.7278431372549,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1265,
+            "coverage": 0.9968379446640316,
+            "mean_set_size": 71.78814229249012,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1474,
+            "coverage": 0.9986431478968792,
+            "mean_set_size": 89.80189959294437,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9178,
+        "worst_bin_coverage": 0.5973630831643002,
+        "mean_set_size": 52.527,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 986,
+            "coverage": 0.5973630831643002,
+            "mean_set_size": 4.415821501014198
+          },
+          {
+            "bin": 1,
+            "n": 1275,
+            "coverage": 0.996078431372549,
+            "mean_set_size": 39.986666666666665
+          },
+          {
+            "bin": 2,
+            "n": 1265,
+            "coverage": 0.9952569169960475,
+            "mean_set_size": 63.982608695652175
+          },
+          {
+            "bin": 3,
+            "n": 1474,
+            "coverage": 0.9979647218453188,
+            "mean_set_size": 85.7259158751696
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 377.613755245761,
+      "evaluation_weight_median": 1.7673957263868818,
+      "evaluation_weight_q95": 12.69359650089933,
+      "evaluation_weight_q99": 33.284485698491864,
+      "evaluation_weight_max": 298.3686138558573,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "f15184b0ccfb37f2e2bfcb47bafe2694c68ed5157967c7b953c9974ddd3fd616"
+  },
+  {
+    "condition": "frost_s3",
+    "family": "frost",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.02554289449188519,
+        0.2056796668926224,
+        0.48428334209141577,
+        0.9322796394823901
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996889018844649,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.16659122695186154,
+      "bin_distances": [
+        0.0027672921877425856,
+        0.010546349071461621,
+        0.00898749460253404,
+        0.0388210393838299
+      ],
+      "source_bin_counts": [
+        904,
+        681,
+        563,
+        352
+      ],
+      "adaptation_bin_counts": [
+        346,
+        569,
+        687,
+        898
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9754,
+        "worst_bin_coverage": 0.8310077519379845,
+        "mean_set_size": 73.5524,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 645,
+            "coverage": 0.8310077519379845,
+            "mean_set_size": 19.2031007751938,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1165,
+            "coverage": 0.992274678111588,
+            "mean_set_size": 64.35622317596567,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1342,
+            "coverage": 0.996274217585693,
+            "mean_set_size": 81.32265275707898,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1848,
+            "coverage": 1.0,
+            "mean_set_size": 92.67640692640693,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9754,
+        "worst_bin_coverage": 0.8310077519379845,
+        "mean_set_size": 73.5524,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 645,
+            "coverage": 0.8310077519379845,
+            "mean_set_size": 19.2031007751938,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1165,
+            "coverage": 0.992274678111588,
+            "mean_set_size": 64.35622317596567,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1342,
+            "coverage": 0.996274217585693,
+            "mean_set_size": 81.32265275707898,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1848,
+            "coverage": 1.0,
+            "mean_set_size": 92.67640692640693,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9504,
+        "worst_bin_coverage": 0.6527131782945736,
+        "mean_set_size": 63.515,
+        "full_set_rate": 0.0664,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 645,
+            "coverage": 0.6527131782945736,
+            "mean_set_size": 8.055813953488371
+          },
+          {
+            "bin": 1,
+            "n": 1165,
+            "coverage": 0.9879828326180258,
+            "mean_set_size": 47.2824034334764
+          },
+          {
+            "bin": 2,
+            "n": 1342,
+            "coverage": 0.9940387481371088,
+            "mean_set_size": 70.60879284649776
+          },
+          {
+            "bin": 3,
+            "n": 1848,
+            "coverage": 0.9989177489177489,
+            "mean_set_size": 87.9534632034632
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 36.610219168919755,
+      "evaluation_weight_median": 10.310914469024977,
+      "evaluation_weight_q95": 505.6116451951459,
+      "evaluation_weight_q99": 2197.749201272947,
+      "evaluation_weight_max": 26133.97941502875,
+      "infinite_threshold_rate": 0.0664
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "a7ab4caf41b42537a5ca03d79f01db6f1720f3e3fd6086b369bd058f88cb15a5"
+  },
+  {
+    "condition": "frost_s5",
+    "family": "frost",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.033559763947639015,
+        0.2335223884126989,
+        0.5084606631213907,
+        0.9070032089988624
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9995710787090601,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.19860291823031193,
+      "bin_distances": [
+        0.003540743297637708,
+        0.005168668183498008,
+        0.019450686217666623,
+        0.034270853970897
+      ],
+      "source_bin_counts": [
+        983,
+        673,
+        527,
+        317
+      ],
+      "adaptation_bin_counts": [
+        267,
+        577,
+        723,
+        933
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9796,
+        "worst_bin_coverage": 0.8576271186440678,
+        "mean_set_size": 76.9636,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 590,
+            "coverage": 0.8576271186440678,
+            "mean_set_size": 23.66271186440678,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1034,
+            "coverage": 0.9903288201160542,
+            "mean_set_size": 68.49709864603481,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1468,
+            "coverage": 0.9959128065395095,
+            "mean_set_size": 83.47138964577657,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1908,
+            "coverage": 0.9989517819706499,
+            "mean_set_size": 93.02672955974843,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9796,
+        "worst_bin_coverage": 0.8576271186440678,
+        "mean_set_size": 76.9636,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 590,
+            "coverage": 0.8576271186440678,
+            "mean_set_size": 23.66271186440678,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1034,
+            "coverage": 0.9903288201160542,
+            "mean_set_size": 68.49709864603481,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1468,
+            "coverage": 0.9959128065395095,
+            "mean_set_size": 83.47138964577657,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1908,
+            "coverage": 0.9989517819706499,
+            "mean_set_size": 93.02672955974843,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9256,
+        "worst_bin_coverage": 0.4847457627118644,
+        "mean_set_size": 59.7718,
+        "full_set_rate": 0.1816,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 590,
+            "coverage": 0.4847457627118644,
+            "mean_set_size": 7.9
+          },
+          {
+            "bin": 1,
+            "n": 1034,
+            "coverage": 0.9622823984526112,
+            "mean_set_size": 39.70019342359768
+          },
+          {
+            "bin": 2,
+            "n": 1468,
+            "coverage": 0.9863760217983651,
+            "mean_set_size": 64.26634877384195
+          },
+          {
+            "bin": 3,
+            "n": 1908,
+            "coverage": 0.9952830188679245,
+            "mean_set_size": 83.23113207547169
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 9.485547625462495,
+      "evaluation_weight_median": 36.628393433233796,
+      "evaluation_weight_q95": 3417.9001269016253,
+      "evaluation_weight_q99": 19384.199779588667,
+      "evaluation_weight_max": 572471.5266921778,
+      "infinite_threshold_rate": 0.1816
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "290a338dfe047f98fd9ca91a086322e13648b335cfa681ab6cb3c9dc76a24347"
+  },
+  {
+    "condition": "gaussian_blur_s1",
+    "family": "gaussian_blur",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.435697089341699e-06,
+        0.008858800890210863,
+        0.08728064203534976,
+        0.3402228450999223,
+        0.9062539597237442
+      ],
+      "thresholds": [
+        0.9998883578772844,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9998883578772844,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.008831606796050424,
+      "bin_distances": [
+        0.0001563791555092905,
+        0.0020176254080541823,
+        0.0028946318796620155,
+        0.01265359282961324
+      ],
+      "source_bin_counts": [
+        648,
+        620,
+        616,
+        616
+      ],
+      "adaptation_bin_counts": [
+        602,
+        630,
+        634,
+        634
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9076,
+        "worst_bin_coverage": 0.6252100840336134,
+        "mean_set_size": 50.546,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1190,
+            "coverage": 0.6252100840336134,
+            "mean_set_size": 5.4336134453781515,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1322,
+            "coverage": 0.9931921331316188,
+            "mean_set_size": 42.311649016641454,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1226,
+            "coverage": 0.9951060358890701,
+            "mean_set_size": 66.81810766721044,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1262,
+            "coverage": 0.9992076069730587,
+            "mean_set_size": 85.90253565768622,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9702,
+        "worst_bin_coverage": 0.888235294117647,
+        "mean_set_size": 55.849,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1190,
+            "coverage": 0.888235294117647,
+            "mean_set_size": 27.715126050420167,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1322,
+            "coverage": 0.9931921331316188,
+            "mean_set_size": 42.311649016641454,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1226,
+            "coverage": 0.9951060358890701,
+            "mean_set_size": 66.81810766721044,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1262,
+            "coverage": 0.9992076069730587,
+            "mean_set_size": 85.90253565768622,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9124,
+        "worst_bin_coverage": 0.6436974789915967,
+        "mean_set_size": 51.7282,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1190,
+            "coverage": 0.6436974789915967,
+            "mean_set_size": 6.176470588235294
+          },
+          {
+            "bin": 1,
+            "n": 1322,
+            "coverage": 0.9947049924357034,
+            "mean_set_size": 44.17473524962178
+          },
+          {
+            "bin": 2,
+            "n": 1226,
+            "coverage": 0.9951060358890701,
+            "mean_set_size": 68.13621533442088
+          },
+          {
+            "bin": 3,
+            "n": 1262,
+            "coverage": 0.9992076069730587,
+            "mean_set_size": 86.65372424722662
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 2138.678019796228,
+      "evaluation_weight_median": 1.0239172202769624,
+      "evaluation_weight_q95": 1.9593803141461952,
+      "evaluation_weight_q99": 2.7406225420478103,
+      "evaluation_weight_max": 6.185295602720378,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "730b272c7705804560d6fcc5e670c8356d1f597703947202422beb33605f3dd0"
+  },
+  {
+    "condition": "gaussian_blur_s3",
+    "family": "gaussian_blur",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.021628215588968186,
+        0.17841178869683572,
+        0.46296532922982947,
+        0.91907718225574
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996792054228077,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.14001247345514886,
+      "bin_distances": [
+        0.002062212301918847,
+        0.008241087373776965,
+        0.01295237034004323,
+        0.03544043452350675
+      ],
+      "source_bin_counts": [
+        869,
+        649,
+        598,
+        384
+      ],
+      "adaptation_bin_counts": [
+        381,
+        601,
+        652,
+        866
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.978,
+        "worst_bin_coverage": 0.8558951965065502,
+        "mean_set_size": 72.628,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 687,
+            "coverage": 0.8558951965065502,
+            "mean_set_size": 18.43377001455604,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1168,
+            "coverage": 0.9957191780821918,
+            "mean_set_size": 63.840753424657535,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1402,
+            "coverage": 0.9964336661911555,
+            "mean_set_size": 81.08416547788873,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1743,
+            "coverage": 0.9994262765347103,
+            "mean_set_size": 93.07515777395295,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.978,
+        "worst_bin_coverage": 0.8558951965065502,
+        "mean_set_size": 72.628,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 687,
+            "coverage": 0.8558951965065502,
+            "mean_set_size": 18.43377001455604,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1168,
+            "coverage": 0.9957191780821918,
+            "mean_set_size": 63.840753424657535,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1402,
+            "coverage": 0.9964336661911555,
+            "mean_set_size": 81.08416547788873,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1743,
+            "coverage": 0.9994262765347103,
+            "mean_set_size": 93.07515777395295,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9816,
+        "worst_bin_coverage": 0.8777292576419214,
+        "mean_set_size": 75.7594,
+        "full_set_rate": 0.0598,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 687,
+            "coverage": 0.8777292576419214,
+            "mean_set_size": 21.852983988355167
+          },
+          {
+            "bin": 1,
+            "n": 1168,
+            "coverage": 0.9965753424657534,
+            "mean_set_size": 68.06421232876713
+          },
+          {
+            "bin": 2,
+            "n": 1402,
+            "coverage": 0.9978601997146933,
+            "mean_set_size": 84.56205420827389
+          },
+          {
+            "bin": 3,
+            "n": 1743,
+            "coverage": 0.9994262765347103,
+            "mean_set_size": 95.08261617900172
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 85.67405945848401,
+      "evaluation_weight_median": 9.728916912569726,
+      "evaluation_weight_q95": 318.2300332616138,
+      "evaluation_weight_q99": 1026.155109225786,
+      "evaluation_weight_max": 4900.4139881536585,
+      "infinite_threshold_rate": 0.0598
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "f5379fb9b0ba03bc4ce48ee9bf6367b22e21e39d02d70346cf2fab894a207748"
+  },
+  {
+    "condition": "gaussian_blur_s5",
+    "family": "gaussian_blur",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.046650519163997886,
+        0.32062103143053583,
+        0.5975468474559571,
+        0.9262723944699873
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9993130944277143,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.3040794022183973,
+      "bin_distances": [
+        0.008117411677693287,
+        0.010746111890999884,
+        0.023614163561551438,
+        0.03481292150071916
+      ],
+      "source_bin_counts": [
+        1088,
+        745,
+        484,
+        183
+      ],
+      "adaptation_bin_counts": [
+        162,
+        505,
+        766,
+        1067
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9922,
+        "worst_bin_coverage": 0.9224376731301939,
+        "mean_set_size": 88.2444,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 361,
+            "coverage": 0.9224376731301939,
+            "mean_set_size": 43.64265927977839,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 991,
+            "coverage": 0.992936427850656,
+            "mean_set_size": 82.34510595358223,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1442,
+            "coverage": 0.9993065187239945,
+            "mean_set_size": 91.63245492371706,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2206,
+            "coverage": 0.9986400725294651,
+            "mean_set_size": 95.97869446962828,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9978,
+        "worst_bin_coverage": 0.992936427850656,
+        "mean_set_size": 92.3134,
+        "full_set_rate": 0.0722,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 361,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 991,
+            "coverage": 0.992936427850656,
+            "mean_set_size": 82.34510595358223,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1442,
+            "coverage": 0.9993065187239945,
+            "mean_set_size": 91.63245492371706,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2206,
+            "coverage": 0.9986400725294651,
+            "mean_set_size": 95.97869446962828,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9666,
+        "worst_bin_coverage": 0.5817174515235457,
+        "mean_set_size": 85.7388,
+        "full_set_rate": 0.691,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 361,
+            "coverage": 0.5817174515235457,
+            "mean_set_size": 29.98891966759003
+          },
+          {
+            "bin": 1,
+            "n": 991,
+            "coverage": 0.9868819374369324,
+            "mean_set_size": 72.401614530777
+          },
+          {
+            "bin": 2,
+            "n": 1442,
+            "coverage": 0.9986130374479889,
+            "mean_set_size": 91.17128987517337
+          },
+          {
+            "bin": 3,
+            "n": 2206,
+            "coverage": 0.9995466908431551,
+            "mean_set_size": 97.3023572076156
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 10.339265485412716,
+      "evaluation_weight_median": 447.9621227192359,
+      "evaluation_weight_q95": 22369.379767647843,
+      "evaluation_weight_q99": 102215.50761632225,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.691
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "3f14b259b976aed35ba52b3a0a9ffb06b6e99f298bdab9ebf3e358dc9896de2b"
+  },
+  {
+    "condition": "glass_blur_s1",
+    "family": "glass_blur",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.040489252104051174,
+        0.2772304910893129,
+        0.552079000181456,
+        0.9091900378172735
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9995710787090601,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.25067598179097333,
+      "bin_distances": [
+        0.004449215576603095,
+        0.015134667194537953,
+        0.012338334445685193,
+        0.02652007348105468
+      ],
+      "source_bin_counts": [
+        1039,
+        717,
+        502,
+        242
+      ],
+      "adaptation_bin_counts": [
+        211,
+        533,
+        748,
+        1008
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9738,
+        "worst_bin_coverage": 0.8157894736842105,
+        "mean_set_size": 80.1062,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 456,
+            "coverage": 0.8157894736842105,
+            "mean_set_size": 22.24342105263158,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1079,
+            "coverage": 0.9759036144578314,
+            "mean_set_size": 69.86098239110288,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1398,
+            "coverage": 0.994277539341917,
+            "mean_set_size": 86.19527896995709,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2067,
+            "coverage": 0.9937106918238994,
+            "mean_set_size": 94.10111272375423,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9906,
+        "worst_bin_coverage": 0.9759036144578314,
+        "mean_set_size": 87.1976,
+        "full_set_rate": 0.0912,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 456,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 1079,
+            "coverage": 0.9759036144578314,
+            "mean_set_size": 69.86098239110288,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1398,
+            "coverage": 0.994277539341917,
+            "mean_set_size": 86.19527896995709,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2067,
+            "coverage": 0.9937106918238994,
+            "mean_set_size": 94.10111272375423,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9212,
+        "worst_bin_coverage": 0.41885964912280704,
+        "mean_set_size": 77.7438,
+        "full_set_rate": 0.651,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 456,
+            "coverage": 0.41885964912280704,
+            "mean_set_size": 30.609649122807017
+          },
+          {
+            "bin": 1,
+            "n": 1079,
+            "coverage": 0.9165894346617238,
+            "mean_set_size": 64.06580166821131
+          },
+          {
+            "bin": 2,
+            "n": 1398,
+            "coverage": 0.98068669527897,
+            "mean_set_size": 82.17024320457797
+          },
+          {
+            "bin": 3,
+            "n": 2067,
+            "coverage": 0.9941944847605225,
+            "mean_set_size": 92.28834059022738
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 5.323506588172974,
+      "evaluation_weight_median": 833.6520209922378,
+      "evaluation_weight_q95": 105667.64685486205,
+      "evaluation_weight_q99": 693902.5595679804,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.651
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "5661c5e9b48c8b62af3d22ffe8b8b4931d18eb6c95b0810104532a56cfdc72d5"
+  },
+  {
+    "condition": "glass_blur_s3",
+    "family": "glass_blur",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.03749164557161948,
+        0.25542667057769447,
+        0.5243112820356768,
+        0.9129418811622807
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996076541594283,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.2195525022100128,
+      "bin_distances": [
+        0.004471121764578957,
+        0.009568493415837688,
+        0.012975819079208162,
+        0.023216682582746638
+      ],
+      "source_bin_counts": [
+        1014,
+        701,
+        497,
+        288
+      ],
+      "adaptation_bin_counts": [
+        236,
+        549,
+        753,
+        962
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.967,
+        "worst_bin_coverage": 0.7564655172413793,
+        "mean_set_size": 76.2642,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 464,
+            "coverage": 0.7564655172413793,
+            "mean_set_size": 17.655172413793103,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1119,
+            "coverage": 0.9767649687220733,
+            "mean_set_size": 63.70151921358356,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1509,
+            "coverage": 0.9887342611000662,
+            "mean_set_size": 82.54870775347912,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1908,
+            "coverage": 0.9952830188679245,
+            "mean_set_size": 92.91457023060796,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9896,
+        "worst_bin_coverage": 0.9767649687220733,
+        "mean_set_size": 83.9058,
+        "full_set_rate": 0.0928,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 464,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 1119,
+            "coverage": 0.9767649687220733,
+            "mean_set_size": 63.70151921358356,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1509,
+            "coverage": 0.9887342611000662,
+            "mean_set_size": 82.54870775347912,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1908,
+            "coverage": 0.9952830188679245,
+            "mean_set_size": 92.91457023060796,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.887,
+        "worst_bin_coverage": 0.3232758620689655,
+        "mean_set_size": 70.0928,
+        "full_set_rate": 0.5728,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 464,
+            "coverage": 0.3232758620689655,
+            "mean_set_size": 29.5625
+          },
+          {
+            "bin": 1,
+            "n": 1119,
+            "coverage": 0.8498659517426274,
+            "mean_set_size": 55.245755138516536
+          },
+          {
+            "bin": 2,
+            "n": 1509,
+            "coverage": 0.9582504970178927,
+            "mean_set_size": 73.81378396288933
+          },
+          {
+            "bin": 3,
+            "n": 1908,
+            "coverage": 0.989517819706499,
+            "mean_set_size": 85.71383647798743
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 8.381340262406741,
+      "evaluation_weight_median": 478.39445593388405,
+      "evaluation_weight_q95": 60027.56521321419,
+      "evaluation_weight_q99": 341658.90834627795,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.5728
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "2857553c1408e91eb2b788e2bdacb3bf6c879d20f2826dc7db77c3d07a13d73a"
+  },
+  {
+    "condition": "glass_blur_s5",
+    "family": "glass_blur",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.038432066615517846,
+        0.26205296909350373,
+        0.5293131231689946,
+        0.9157410678152036
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9995094361493597,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.22784334998700806,
+      "bin_distances": [
+        0.005670336612318261,
+        0.01869779659508673,
+        0.013063606904075698,
+        0.0228066045142282
+      ],
+      "source_bin_counts": [
+        1028,
+        695,
+        498,
+        279
+      ],
+      "adaptation_bin_counts": [
+        222,
+        555,
+        752,
+        971
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9596,
+        "worst_bin_coverage": 0.746031746031746,
+        "mean_set_size": 78.529,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 441,
+            "coverage": 0.746031746031746,
+            "mean_set_size": 22.199546485260772,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1044,
+            "coverage": 0.9492337164750958,
+            "mean_set_size": 67.47988505747126,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1529,
+            "coverage": 0.9829954218443427,
+            "mean_set_size": 83.44015696533683,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1986,
+            "coverage": 0.9944612286002014,
+            "mean_set_size": 93.06445115810675,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.982,
+        "worst_bin_coverage": 0.9492337164750958,
+        "mean_set_size": 85.391,
+        "full_set_rate": 0.0882,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 441,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 1044,
+            "coverage": 0.9492337164750958,
+            "mean_set_size": 67.47988505747126,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1529,
+            "coverage": 0.9829954218443427,
+            "mean_set_size": 83.44015696533683,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1986,
+            "coverage": 0.9944612286002014,
+            "mean_set_size": 93.06445115810675,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.896,
+        "worst_bin_coverage": 0.4557823129251701,
+        "mean_set_size": 79.5692,
+        "full_set_rate": 0.747,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 441,
+            "coverage": 0.4557823129251701,
+            "mean_set_size": 44.956916099773245
+          },
+          {
+            "bin": 1,
+            "n": 1044,
+            "coverage": 0.8333333333333334,
+            "mean_set_size": 70.36111111111111
+          },
+          {
+            "bin": 2,
+            "n": 1529,
+            "coverage": 0.9437540876389797,
+            "mean_set_size": 82.12164813603663
+          },
+          {
+            "bin": 3,
+            "n": 1986,
+            "coverage": 0.9899295065458208,
+            "mean_set_size": 90.13041289023163
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 3.4824523162884926,
+      "evaluation_weight_median": 1941.1875150879814,
+      "evaluation_weight_q95": 295059.86282481934,
+      "evaluation_weight_q99": 999998.9999712444,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.747
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "61d435e424af411118c6d8635c27654bfa58e19b24ae8beb780894bf32aac105"
+  },
+  {
+    "condition": "pixelate_s1",
+    "family": "pixelate",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.011884829439543264,
+        0.11362488952028046,
+        0.3794864922645238,
+        0.908755898587692
+      ],
+      "thresholds": [
+        0.9998511543156989,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9998511543156989,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.04680473332338387,
+      "bin_distances": [
+        0.00020792552478907488,
+        0.002659100086330282,
+        0.0030141564763570957,
+        0.022566568299147445
+      ],
+      "source_bin_counts": [
+        723,
+        628,
+        608,
+        541
+      ],
+      "adaptation_bin_counts": [
+        527,
+        622,
+        642,
+        709
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9314,
+        "worst_bin_coverage": 0.6852026390197926,
+        "mean_set_size": 58.0316,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1061,
+            "coverage": 0.6852026390197926,
+            "mean_set_size": 8.410933081998115,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1266,
+            "coverage": 0.9968404423380727,
+            "mean_set_size": 49.73064770932069,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1271,
+            "coverage": 0.996852871754524,
+            "mean_set_size": 72.25413060582218,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1402,
+            "coverage": 0.9992867332382311,
+            "mean_set_size": 90.18544935805991,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9778,
+        "worst_bin_coverage": 0.9038642789820923,
+        "mean_set_size": 62.3996,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1061,
+            "coverage": 0.9038642789820923,
+            "mean_set_size": 28.995287464655984,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1266,
+            "coverage": 0.9968404423380727,
+            "mean_set_size": 49.73064770932069,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1271,
+            "coverage": 0.996852871754524,
+            "mean_set_size": 72.25413060582218,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1402,
+            "coverage": 0.9992867332382311,
+            "mean_set_size": 90.18544935805991,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9088,
+        "worst_bin_coverage": 0.586239396795476,
+        "mean_set_size": 51.9768,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1061,
+            "coverage": 0.586239396795476,
+            "mean_set_size": 4.533459000942507
+          },
+          {
+            "bin": 1,
+            "n": 1266,
+            "coverage": 0.9944707740916272,
+            "mean_set_size": 40.0173775671406
+          },
+          {
+            "bin": 2,
+            "n": 1271,
+            "coverage": 0.992918961447679,
+            "mean_set_size": 65.1675845790716
+          },
+          {
+            "bin": 3,
+            "n": 1402,
+            "coverage": 0.9992867332382311,
+            "mean_set_size": 86.72182596291013
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 1014.2404470579795,
+      "evaluation_weight_median": 1.4490882002922656,
+      "evaluation_weight_q95": 6.763568936015987,
+      "evaluation_weight_q99": 12.782286092607357,
+      "evaluation_weight_max": 35.259448010491234,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "fb504fcffbaf2214b8de5c9d295a132d3d1a2c671a2f8ea1cf1384f528a5de09"
+  },
+  {
+    "condition": "pixelate_s3",
+    "family": "pixelate",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.02210606057627619,
+        0.1863767368070796,
+        0.4691592617203325,
+        0.917207872438878
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997302817150651,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.14600592457914965,
+      "bin_distances": [
+        0.00204681649834252,
+        0.006750075623932123,
+        0.012676531398763005,
+        0.03396446110046384
+      ],
+      "source_bin_counts": [
+        873,
+        668,
+        582,
+        377
+      ],
+      "adaptation_bin_counts": [
+        377,
+        582,
+        668,
+        873
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9692,
+        "worst_bin_coverage": 0.803030303030303,
+        "mean_set_size": 72.6496,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 726,
+            "coverage": 0.803030303030303,
+            "mean_set_size": 16.75619834710744,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1134,
+            "coverage": 0.9947089947089947,
+            "mean_set_size": 62.9373897707231,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1310,
+            "coverage": 0.9984732824427481,
+            "mean_set_size": 82.61374045801527,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1830,
+            "coverage": 0.9983606557377049,
+            "mean_set_size": 93.70928961748633,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9692,
+        "worst_bin_coverage": 0.803030303030303,
+        "mean_set_size": 72.6496,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 726,
+            "coverage": 0.803030303030303,
+            "mean_set_size": 16.75619834710744,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1134,
+            "coverage": 0.9947089947089947,
+            "mean_set_size": 62.9373897707231,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1310,
+            "coverage": 0.9984732824427481,
+            "mean_set_size": 82.61374045801527,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1830,
+            "coverage": 0.9983606557377049,
+            "mean_set_size": 93.70928961748633,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9042,
+        "worst_bin_coverage": 0.4090909090909091,
+        "mean_set_size": 50.7924,
+        "full_set_rate": 0.028,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 726,
+            "coverage": 0.4090909090909091,
+            "mean_set_size": 1.5688705234159779
+          },
+          {
+            "bin": 1,
+            "n": 1134,
+            "coverage": 0.9744268077601411,
+            "mean_set_size": 26.955908289241624
+          },
+          {
+            "bin": 2,
+            "n": 1310,
+            "coverage": 0.9893129770992366,
+            "mean_set_size": 56.652671755725194
+          },
+          {
+            "bin": 3,
+            "n": 1830,
+            "coverage": 0.9961748633879781,
+            "mean_set_size": 80.89617486338798
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 9.805605746687387,
+      "evaluation_weight_median": 9.285788821434576,
+      "evaluation_weight_q95": 246.48865752906337,
+      "evaluation_weight_q99": 907.3252842207754,
+      "evaluation_weight_max": 3753.915462141694,
+      "infinite_threshold_rate": 0.028
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "55ae84ebbe85ee14702cdec8c1ccf853b267db32229156e562686d18e0af2fe9"
+  },
+  {
+    "condition": "pixelate_s5",
+    "family": "pixelate",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.04665262803876996,
+        0.3152457460062698,
+        0.574007482899815,
+        0.9134412539417149
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9992639231380739,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.2844060810574073,
+      "bin_distances": [
+        0.007789662765237014,
+        0.020659732593356416,
+        0.022199782665446442,
+        0.025160825603310236
+      ],
+      "source_bin_counts": [
+        1088,
+        734,
+        461,
+        217
+      ],
+      "adaptation_bin_counts": [
+        162,
+        516,
+        789,
+        1033
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.984,
+        "worst_bin_coverage": 0.8669064748201439,
+        "mean_set_size": 88.6172,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 278,
+            "coverage": 0.8669064748201439,
+            "mean_set_size": 34.87410071942446,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1094,
+            "coverage": 0.9862888482632541,
+            "mean_set_size": 81.8327239488117,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1506,
+            "coverage": 0.9907038512616202,
+            "mean_set_size": 92.46547144754317,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2122,
+            "coverage": 0.9934024505183789,
+            "mean_set_size": 96.42459943449576,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9914,
+        "worst_bin_coverage": 0.9862888482632541,
+        "mean_set_size": 92.2382,
+        "full_set_rate": 0.0556,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 278,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 1094,
+            "coverage": 0.9862888482632541,
+            "mean_set_size": 81.8327239488117,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1506,
+            "coverage": 0.9907038512616202,
+            "mean_set_size": 92.46547144754317,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2122,
+            "coverage": 0.9934024505183789,
+            "mean_set_size": 96.42459943449576,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9564,
+        "worst_bin_coverage": 0.4244604316546763,
+        "mean_set_size": 87.3688,
+        "full_set_rate": 0.763,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 278,
+            "coverage": 0.4244604316546763,
+            "mean_set_size": 33.92805755395683
+          },
+          {
+            "bin": 1,
+            "n": 1094,
+            "coverage": 0.9588665447897623,
+            "mean_set_size": 77.01553930530164
+          },
+          {
+            "bin": 2,
+            "n": 1506,
+            "coverage": 0.9946879150066401,
+            "mean_set_size": 92.05046480743692
+          },
+          {
+            "bin": 3,
+            "n": 2122,
+            "coverage": 0.9976437323279924,
+            "mean_set_size": 96.38501413760603
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 13.222485319777933,
+      "evaluation_weight_median": 610.773513974394,
+      "evaluation_weight_q95": 25751.13818214283,
+      "evaluation_weight_q99": 129230.39409518694,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.763
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "9a6fc4db4d7078daefdcf535e0cd2e278dd6e0ee740ac5f1eda27cf9f7e4029a"
+  },
+  {
+    "condition": "saturate_s1",
+    "family": "saturate",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.0177471491981823e-06,
+        0.01468512375067665,
+        0.14060187449542705,
+        0.4167347781943204,
+        0.8984813719558872
+      ],
+      "thresholds": [
+        0.9997926635135717,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997926635135717,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.08439935111682144,
+      "bin_distances": [
+        0.00038748473133851054,
+        0.002966813313953164,
+        0.004650201627143238,
+        0.02701709371887663
+      ],
+      "source_bin_counts": [
+        783,
+        641,
+        604,
+        472
+      ],
+      "adaptation_bin_counts": [
+        467,
+        609,
+        646,
+        778
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9414,
+        "worst_bin_coverage": 0.6866002214839424,
+        "mean_set_size": 62.558,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 903,
+            "coverage": 0.6866002214839424,
+            "mean_set_size": 9.841638981173865,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1161,
+            "coverage": 0.9965546942291128,
+            "mean_set_size": 52.22394487510766,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1398,
+            "coverage": 0.9971387696709585,
+            "mean_set_size": 74.49856938483548,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1538,
+            "coverage": 0.9986996098829649,
+            "mean_set_size": 90.45643693107932,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9752,
+        "worst_bin_coverage": 0.8737541528239202,
+        "mean_set_size": 65.4066,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 903,
+            "coverage": 0.8737541528239202,
+            "mean_set_size": 25.614617940199334,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1161,
+            "coverage": 0.9965546942291128,
+            "mean_set_size": 52.22394487510766,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1398,
+            "coverage": 0.9971387696709585,
+            "mean_set_size": 74.49856938483548,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1538,
+            "coverage": 0.9986996098829649,
+            "mean_set_size": 90.45643693107932,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9248,
+        "worst_bin_coverage": 0.6002214839424141,
+        "mean_set_size": 56.474,
+        "full_set_rate": 0.0008,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 903,
+            "coverage": 0.6002214839424141,
+            "mean_set_size": 5.409745293466224
+          },
+          {
+            "bin": 1,
+            "n": 1161,
+            "coverage": 0.9939707149009475,
+            "mean_set_size": 42.18518518518518
+          },
+          {
+            "bin": 2,
+            "n": 1398,
+            "coverage": 0.9964234620886981,
+            "mean_set_size": 67.61659513590844
+          },
+          {
+            "bin": 3,
+            "n": 1538,
+            "coverage": 0.9980494148244473,
+            "mean_set_size": 87.11313394018205
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 109.76024223847291,
+      "evaluation_weight_median": 3.0548662030288227,
+      "evaluation_weight_q95": 31.29511105438486,
+      "evaluation_weight_q99": 85.4153293110905,
+      "evaluation_weight_max": 907.7365129987626,
+      "infinite_threshold_rate": 0.0008
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "b0ea93767cd22a04ddd9b8c8920631222fbfbcabad68ad6f9c90ef71dbb8efb0"
+  },
+  {
+    "condition": "saturate_s3",
+    "family": "saturate",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.010246169496032322,
+        0.09418524389776362,
+        0.3587113718972641,
+        0.8946970931037781
+      ],
+      "thresholds": [
+        0.9998807573682401,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9998807573682401,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.02373959096577727,
+      "bin_distances": [
+        0.0002130024590834071,
+        0.001490983292931672,
+        0.004241094443401646,
+        0.017479738939483697
+      ],
+      "source_bin_counts": [
+        679,
+        606,
+        637,
+        578
+      ],
+      "adaptation_bin_counts": [
+        571,
+        644,
+        613,
+        672
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9158,
+        "worst_bin_coverage": 0.6487889273356401,
+        "mean_set_size": 53.3124,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1156,
+            "coverage": 0.6487889273356401,
+            "mean_set_size": 6.6055363321799305,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1284,
+            "coverage": 0.9922118380062306,
+            "mean_set_size": 44.123831775700936,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1287,
+            "coverage": 0.9961149961149961,
+            "mean_set_size": 69.4079254079254,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1273,
+            "coverage": 1.0,
+            "mean_set_size": 88.72191673212883,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.971,
+        "worst_bin_coverage": 0.8875432525951558,
+        "mean_set_size": 58.6802,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1156,
+            "coverage": 0.8875432525951558,
+            "mean_set_size": 29.82266435986159,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1284,
+            "coverage": 0.9922118380062306,
+            "mean_set_size": 44.123831775700936,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1287,
+            "coverage": 0.9961149961149961,
+            "mean_set_size": 69.4079254079254,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1273,
+            "coverage": 1.0,
+            "mean_set_size": 88.72191673212883,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9046,
+        "worst_bin_coverage": 0.6020761245674741,
+        "mean_set_size": 50.8886,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1156,
+            "coverage": 0.6020761245674741,
+            "mean_set_size": 5.072664359861592
+          },
+          {
+            "bin": 1,
+            "n": 1284,
+            "coverage": 0.9914330218068536,
+            "mean_set_size": 40.27959501557633
+          },
+          {
+            "bin": 2,
+            "n": 1287,
+            "coverage": 0.9953379953379954,
+            "mean_set_size": 66.57109557109557
+          },
+          {
+            "bin": 3,
+            "n": 1273,
+            "coverage": 1.0,
+            "mean_set_size": 87.33935585231735
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 1595.8132976689553,
+      "evaluation_weight_median": 1.1827896086952192,
+      "evaluation_weight_q95": 3.946689031253792,
+      "evaluation_weight_q99": 7.235260561127272,
+      "evaluation_weight_max": 15.767280906454545,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "056ef17cf4ff5d29c434d67b0e5ac81015c9baf463ee11540bacfcd5785b0d27"
+  },
+  {
+    "condition": "saturate_s5",
+    "family": "saturate",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.022726618935842817,
+        0.1891218734630966,
+        0.47040659608900476,
+        0.9035208701964415
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997235972087529,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.1486149371408465,
+      "bin_distances": [
+        0.0020676347328785296,
+        0.006694829782732487,
+        0.01497562290543523,
+        0.03194235039891217
+      ],
+      "source_bin_counts": [
+        881,
+        665,
+        581,
+        373
+      ],
+      "adaptation_bin_counts": [
+        369,
+        585,
+        669,
+        877
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9694,
+        "worst_bin_coverage": 0.8155583437892095,
+        "mean_set_size": 70.5762,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 797,
+            "coverage": 0.8155583437892095,
+            "mean_set_size": 17.994981179422837,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1220,
+            "coverage": 0.9983606557377049,
+            "mean_set_size": 62.5311475409836,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1322,
+            "coverage": 0.9977307110438729,
+            "mean_set_size": 80.9947049924357,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1661,
+            "coverage": 0.9993979530403372,
+            "mean_set_size": 93.42323901264298,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9694,
+        "worst_bin_coverage": 0.8155583437892095,
+        "mean_set_size": 70.5762,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 797,
+            "coverage": 0.8155583437892095,
+            "mean_set_size": 17.994981179422837,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1220,
+            "coverage": 0.9983606557377049,
+            "mean_set_size": 62.5311475409836,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1322,
+            "coverage": 0.9977307110438729,
+            "mean_set_size": 80.9947049924357,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1661,
+            "coverage": 0.9993979530403372,
+            "mean_set_size": 93.42323901264298,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9226,
+        "worst_bin_coverage": 0.5520702634880803,
+        "mean_set_size": 56.8996,
+        "full_set_rate": 0.0964,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 797,
+            "coverage": 0.5520702634880803,
+            "mean_set_size": 5.933500627352572
+          },
+          {
+            "bin": 1,
+            "n": 1220,
+            "coverage": 0.9868852459016394,
+            "mean_set_size": 38.84590163934426
+          },
+          {
+            "bin": 2,
+            "n": 1322,
+            "coverage": 0.9916792738275341,
+            "mean_set_size": 65.63842662632375
+          },
+          {
+            "bin": 3,
+            "n": 1661,
+            "coverage": 0.9981938591210114,
+            "mean_set_size": 87.6598434677905
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 20.499572607555553,
+      "evaluation_weight_median": 11.809261817700474,
+      "evaluation_weight_q95": 629.5954606074871,
+      "evaluation_weight_q99": 3145.264570202884,
+      "evaluation_weight_max": 82822.09899600629,
+      "infinite_threshold_rate": 0.0964
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "d083675eb27cd1e10ae69ff70e9705a8474367fc90ea0d511bf8a629d0fdc753"
+  },
+  {
+    "condition": "spatter_s1",
+    "family": "spatter",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.010880994518630496,
+        0.10911422629388327,
+        0.36689580284767376,
+        0.8956639428621097
+      ],
+      "thresholds": [
+        0.999845525477345,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.999845525477345,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.03776371302804671,
+      "bin_distances": [
+        0.00022044358286624257,
+        0.0017984358881857425,
+        0.008377055232792396,
+        0.017692095819185356
+      ],
+      "source_bin_counts": [
+        704,
+        635,
+        594,
+        567
+      ],
+      "adaptation_bin_counts": [
+        546,
+        615,
+        656,
+        683
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9318,
+        "worst_bin_coverage": 0.6851145038167938,
+        "mean_set_size": 55.2986,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1048,
+            "coverage": 0.6851145038167938,
+            "mean_set_size": 7.561068702290076,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1360,
+            "coverage": 0.9970588235294118,
+            "mean_set_size": 46.82205882352941,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1193,
+            "coverage": 0.9941324392288349,
+            "mean_set_size": 68.68147527242246,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1399,
+            "coverage": 1.0,
+            "mean_set_size": 87.88706218727663,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9784,
+        "worst_bin_coverage": 0.9074427480916031,
+        "mean_set_size": 59.3734,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1048,
+            "coverage": 0.9074427480916031,
+            "mean_set_size": 27.001908396946565,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1360,
+            "coverage": 0.9970588235294118,
+            "mean_set_size": 46.82205882352941,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1193,
+            "coverage": 0.9941324392288349,
+            "mean_set_size": 68.68147527242246,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1399,
+            "coverage": 1.0,
+            "mean_set_size": 87.88706218727663,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9182,
+        "worst_bin_coverage": 0.6269083969465649,
+        "mean_set_size": 51.447,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 1048,
+            "coverage": 0.6269083969465649,
+            "mean_set_size": 5.041030534351145
+          },
+          {
+            "bin": 1,
+            "n": 1360,
+            "coverage": 0.9941176470588236,
+            "mean_set_size": 40.7389705882353
+          },
+          {
+            "bin": 2,
+            "n": 1193,
+            "coverage": 0.991617770326907,
+            "mean_set_size": 64.34534786253144
+          },
+          {
+            "bin": 3,
+            "n": 1399,
+            "coverage": 1.0,
+            "mean_set_size": 85.62044317369549
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 918.6287917256418,
+      "evaluation_weight_median": 1.713711037939875,
+      "evaluation_weight_q95": 13.014504156848774,
+      "evaluation_weight_q99": 30.005519356588483,
+      "evaluation_weight_max": 150.94002542418337,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "a275a41a4f7c553e353d5d00d1c62c2f38142aa5f65cb8374b47e66b1ed0b382"
+  },
+  {
+    "condition": "spatter_s3",
+    "family": "spatter",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.022288482789416954,
+        0.18459672618808926,
+        0.459383236784501,
+        0.9097287571970691
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997302817150651,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.14073745629559362,
+      "bin_distances": [
+        0.0017979328044736961,
+        0.007879074686871823,
+        0.008383155825731507,
+        0.035097417458195404
+      ],
+      "source_bin_counts": [
+        875,
+        665,
+        569,
+        391
+      ],
+      "adaptation_bin_counts": [
+        375,
+        585,
+        681,
+        859
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.971,
+        "worst_bin_coverage": 0.8260325406758448,
+        "mean_set_size": 69.1304,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 799,
+            "coverage": 0.8260325406758448,
+            "mean_set_size": 16.57947434292866,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1230,
+            "coverage": 0.9975609756097561,
+            "mean_set_size": 60.766666666666666,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1309,
+            "coverage": 0.998472116119175,
+            "mean_set_size": 78.89075630252101,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1662,
+            "coverage": 0.9993983152827918,
+            "mean_set_size": 92.8965102286402,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.971,
+        "worst_bin_coverage": 0.8260325406758448,
+        "mean_set_size": 69.1304,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 799,
+            "coverage": 0.8260325406758448,
+            "mean_set_size": 16.57947434292866,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1230,
+            "coverage": 0.9975609756097561,
+            "mean_set_size": 60.766666666666666,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1309,
+            "coverage": 0.998472116119175,
+            "mean_set_size": 78.89075630252101,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1662,
+            "coverage": 0.9993983152827918,
+            "mean_set_size": 92.8965102286402,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.943,
+        "worst_bin_coverage": 0.6583229036295369,
+        "mean_set_size": 59.2194,
+        "full_set_rate": 0.043,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 799,
+            "coverage": 0.6583229036295369,
+            "mean_set_size": 6.37171464330413
+          },
+          {
+            "bin": 1,
+            "n": 1230,
+            "coverage": 0.9943089430894309,
+            "mean_set_size": 43.926016260162605
+          },
+          {
+            "bin": 2,
+            "n": 1309,
+            "coverage": 0.9969442322383499,
+            "mean_set_size": 68.08861726508785
+          },
+          {
+            "bin": 3,
+            "n": 1662,
+            "coverage": 0.9993983152827918,
+            "mean_set_size": 88.95848375451264
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 135.70155974488236,
+      "evaluation_weight_median": 6.506018361019828,
+      "evaluation_weight_q95": 238.61644199363198,
+      "evaluation_weight_q99": 1323.180446380177,
+      "evaluation_weight_max": 27923.94260587723,
+      "infinite_threshold_rate": 0.043
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "74fcb425ac1e46db41a20eef57694bdaa576416bc8608598737402519a833a48"
+  },
+  {
+    "condition": "spatter_s5",
+    "family": "spatter",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.027289508403711304,
+        0.2151696880720054,
+        0.49683350444962765,
+        0.9186333475026565
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996879462228505,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.18024035084823536,
+      "bin_distances": [
+        0.0021504648235153713,
+        0.011103460056828903,
+        0.011673398933704811,
+        0.037392480316646416
+      ],
+      "source_bin_counts": [
+        922,
+        686,
+        562,
+        330
+      ],
+      "adaptation_bin_counts": [
+        328,
+        564,
+        688,
+        920
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9786,
+        "worst_bin_coverage": 0.8545994065281899,
+        "mean_set_size": 73.7682,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 674,
+            "coverage": 0.8545994065281899,
+            "mean_set_size": 20.170623145400594,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1210,
+            "coverage": 0.996694214876033,
+            "mean_set_size": 66.4694214876033,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1354,
+            "coverage": 0.9970457902511078,
+            "mean_set_size": 81.9837518463811,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1762,
+            "coverage": 0.9994324631101021,
+            "mean_set_size": 92.96935300794551,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9786,
+        "worst_bin_coverage": 0.8545994065281899,
+        "mean_set_size": 73.7682,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 674,
+            "coverage": 0.8545994065281899,
+            "mean_set_size": 20.170623145400594,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1210,
+            "coverage": 0.996694214876033,
+            "mean_set_size": 66.4694214876033,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1354,
+            "coverage": 0.9970457902511078,
+            "mean_set_size": 81.9837518463811,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1762,
+            "coverage": 0.9994324631101021,
+            "mean_set_size": 92.96935300794551,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9622,
+        "worst_bin_coverage": 0.7403560830860534,
+        "mean_set_size": 71.7268,
+        "full_set_rate": 0.275,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 674,
+            "coverage": 0.7403560830860534,
+            "mean_set_size": 17.130563798219583
+          },
+          {
+            "bin": 1,
+            "n": 1210,
+            "coverage": 0.9917355371900827,
+            "mean_set_size": 60.16528925619835
+          },
+          {
+            "bin": 2,
+            "n": 1354,
+            "coverage": 0.9970457902511078,
+            "mean_set_size": 80.08936484490398
+          },
+          {
+            "bin": 3,
+            "n": 1762,
+            "coverage": 1.0,
+            "mean_set_size": 94.12429057888762
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 33.86599023623789,
+      "evaluation_weight_median": 35.501418122097434,
+      "evaluation_weight_q95": 5596.540274262064,
+      "evaluation_weight_q99": 46780.60417770108,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.275
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "3bc5457f9eb04c5c8bb14feedaa5ad9053155e2e780aa1b566a1302e14c4f232"
+  },
+  {
+    "condition": "speckle_noise_s1",
+    "family": "speckle_noise",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.022937149520249202,
+        0.19301804809183737,
+        0.47425490939885173,
+        0.9019904894393627
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997302817150651,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.14806084402998626,
+      "bin_distances": [
+        0.001786433490484368,
+        0.0066538522336186895,
+        0.009370884717350116,
+        0.021546691255037338
+      ],
+      "source_bin_counts": [
+        882,
+        674,
+        579,
+        365
+      ],
+      "adaptation_bin_counts": [
+        368,
+        576,
+        671,
+        885
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9676,
+        "worst_bin_coverage": 0.7969401947148818,
+        "mean_set_size": 68.0904,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 719,
+            "coverage": 0.7969401947148818,
+            "mean_set_size": 14.934631432545201,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1221,
+            "coverage": 0.9926289926289926,
+            "mean_set_size": 57.7043407043407,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1427,
+            "coverage": 0.9964961457603364,
+            "mean_set_size": 77.34828311142256,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1633,
+            "coverage": 0.9987752602571953,
+            "mean_set_size": 91.17023882424985,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9676,
+        "worst_bin_coverage": 0.7969401947148818,
+        "mean_set_size": 68.0904,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 719,
+            "coverage": 0.7969401947148818,
+            "mean_set_size": 14.934631432545201,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1221,
+            "coverage": 0.9926289926289926,
+            "mean_set_size": 57.7043407043407,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1427,
+            "coverage": 0.9964961457603364,
+            "mean_set_size": 77.34828311142256,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1633,
+            "coverage": 0.9987752602571953,
+            "mean_set_size": 91.17023882424985,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9684,
+        "worst_bin_coverage": 0.7955493741307371,
+        "mean_set_size": 71.8776,
+        "full_set_rate": 0.2072,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 719,
+            "coverage": 0.7955493741307371,
+            "mean_set_size": 18.39221140472879
+          },
+          {
+            "bin": 1,
+            "n": 1221,
+            "coverage": 0.995085995085995,
+            "mean_set_size": 61.3947583947584
+          },
+          {
+            "bin": 2,
+            "n": 1427,
+            "coverage": 0.9971969166082691,
+            "mean_set_size": 82.03363700070076
+          },
+          {
+            "bin": 3,
+            "n": 1633,
+            "coverage": 0.9993876301285977,
+            "mean_set_size": 94.39007960808328
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 44.84726694963412,
+      "evaluation_weight_median": 21.894310514498834,
+      "evaluation_weight_q95": 1892.6524674259085,
+      "evaluation_weight_q99": 11545.474709058177,
+      "evaluation_weight_max": 159931.51177886836,
+      "infinite_threshold_rate": 0.2072
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "9446ce215fbf3b62d873aed6e73f68342c3bd4efca1837b914d87dd45d74ba8c"
+  },
+  {
+    "condition": "speckle_noise_s3",
+    "family": "speckle_noise",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.043159909258418824,
+        0.27978130036150434,
+        0.5455998288526347,
+        0.9184563840199116
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9995239599424116,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.24876548786121952,
+      "bin_distances": [
+        0.006467399035985495,
+        0.014568400584611422,
+        0.011817840922485305,
+        0.02251136943243855
+      ],
+      "source_bin_counts": [
+        1062,
+        698,
+        490,
+        250
+      ],
+      "adaptation_bin_counts": [
+        188,
+        552,
+        760,
+        1000
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9724,
+        "worst_bin_coverage": 0.8541666666666666,
+        "mean_set_size": 79.6774,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 384,
+            "coverage": 0.8541666666666666,
+            "mean_set_size": 25.9453125,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1109,
+            "coverage": 0.9603246167718665,
+            "mean_set_size": 68.27592425608657,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1514,
+            "coverage": 0.9834874504623514,
+            "mean_set_size": 83.76287978863937,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1993,
+            "coverage": 0.9934771700953337,
+            "mean_set_size": 93.27094831911691,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9836,
+        "worst_bin_coverage": 0.9603246167718665,
+        "mean_set_size": 85.3648,
+        "full_set_rate": 0.0768,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 384,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 1109,
+            "coverage": 0.9603246167718665,
+            "mean_set_size": 68.27592425608657,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1514,
+            "coverage": 0.9834874504623514,
+            "mean_set_size": 83.76287978863937,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1993,
+            "coverage": 0.9934771700953337,
+            "mean_set_size": 93.27094831911691,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9544,
+        "worst_bin_coverage": 0.5442708333333334,
+        "mean_set_size": 83.0022,
+        "full_set_rate": 0.7402,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 384,
+            "coverage": 0.5442708333333334,
+            "mean_set_size": 39.3359375
+          },
+          {
+            "bin": 1,
+            "n": 1109,
+            "coverage": 0.9684400360685302,
+            "mean_set_size": 72.68800721370604
+          },
+          {
+            "bin": 2,
+            "n": 1514,
+            "coverage": 0.9920739762219286,
+            "mean_set_size": 85.81505944517833
+          },
+          {
+            "bin": 3,
+            "n": 1993,
+            "coverage": 0.9969894631209232,
+            "mean_set_size": 95.01806322127446
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 1.6812595473435454,
+      "evaluation_weight_median": 1036.266029850311,
+      "evaluation_weight_q95": 176443.8868420635,
+      "evaluation_weight_q99": 999998.9999712444,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.7402
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "42c0486fc7c6a9052dd92e7232318ad1cbc53409f88af832e661e0877315d801"
+  },
+  {
+    "condition": "speckle_noise_s5",
+    "family": "speckle_noise",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.05772382802053091,
+        0.3278790396582408,
+        0.5841132809232641,
+        0.9173577153143747
+      ],
+      "thresholds": [
+        1.0,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.999271852880968,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.3041657852129758,
+      "bin_distances": [
+        0.010713692683674378,
+        0.022790353519048626,
+        0.019066671769805782,
+        0.0278421208278211
+      ],
+      "source_bin_counts": [
+        1147,
+        705,
+        445,
+        203
+      ],
+      "adaptation_bin_counts": [
+        103,
+        545,
+        805,
+        1047
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 1,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.961,
+        "worst_bin_coverage": 0.8067226890756303,
+        "mean_set_size": 85.8186,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 238,
+            "coverage": 0.8067226890756303,
+            "mean_set_size": 33.3109243697479,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 987,
+            "coverage": 0.9240121580547113,
+            "mean_set_size": 75.78318135764944,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1618,
+            "coverage": 0.9746600741656366,
+            "mean_set_size": 88.17985166872683,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2157,
+            "coverage": 0.9847009735744089,
+            "mean_set_size": 94.43300880853036,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9702,
+        "worst_bin_coverage": 0.9240121580547113,
+        "mean_set_size": 88.993,
+        "full_set_rate": 0.0476,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 238,
+            "coverage": 1.0,
+            "mean_set_size": 100.0,
+            "full_set_rate": 1.0
+          },
+          {
+            "bin": 1,
+            "n": 987,
+            "coverage": 0.9240121580547113,
+            "mean_set_size": 75.78318135764944,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1618,
+            "coverage": 0.9746600741656366,
+            "mean_set_size": 88.17985166872683,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2157,
+            "coverage": 0.9847009735744089,
+            "mean_set_size": 94.43300880853036,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9852,
+        "worst_bin_coverage": 0.7436974789915967,
+        "mean_set_size": 94.3066,
+        "full_set_rate": 0.9096,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 238,
+            "coverage": 0.7436974789915967,
+            "mean_set_size": 65.47899159663865
+          },
+          {
+            "bin": 1,
+            "n": 987,
+            "coverage": 0.993920972644377,
+            "mean_set_size": 89.76595744680851
+          },
+          {
+            "bin": 2,
+            "n": 1618,
+            "coverage": 0.9975278121137207,
+            "mean_set_size": 96.2478368355995
+          },
+          {
+            "bin": 3,
+            "n": 2157,
+            "coverage": 0.9986091794158554,
+            "mean_set_size": 98.10894761242466
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 1.3190055997062544,
+      "evaluation_weight_median": 3809.631903524999,
+      "evaluation_weight_q95": 272227.2767248151,
+      "evaluation_weight_q99": 999998.9999712444,
+      "evaluation_weight_max": 999998.9999712444,
+      "infinite_threshold_rate": 0.9096
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "3a99a089f48c8921d30114d891fbea20bc42e9b65d6b722554c06165c9121556"
+  },
+  {
+    "condition": "zoom_blur_s1",
+    "family": "zoom_blur",
+    "severity": 1,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.015930585297586466,
+        0.13991948633400605,
+        0.41727798439052566,
+        0.9056079569497475
+      ],
+      "thresholds": [
+        0.9997851447733868,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9997851447733868,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.08599788424318282,
+      "bin_distances": [
+        0.0005974316691632316,
+        0.0028840340919360115,
+        0.006048418837637591,
+        0.029905312036018046
+      ],
+      "source_bin_counts": [
+        800,
+        621,
+        608,
+        471
+      ],
+      "adaptation_bin_counts": [
+        450,
+        629,
+        642,
+        779
+      ],
+      "retained_bins": 4,
+      "fallback": false,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.96,
+        "worst_bin_coverage": 0.7827547592385219,
+        "mean_set_size": 64.256,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 893,
+            "coverage": 0.7827547592385219,
+            "mean_set_size": 13.087346024636059,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1207,
+            "coverage": 0.9966859983429992,
+            "mean_set_size": 55.12510356255178,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1365,
+            "coverage": 0.9992673992673993,
+            "mean_set_size": 75.91794871794872,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1535,
+            "coverage": 0.9993485342019544,
+            "mean_set_size": 90.83322475570033,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9842,
+        "worst_bin_coverage": 0.9182530795072789,
+        "mean_set_size": 67.5258,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 893,
+            "coverage": 0.9182530795072789,
+            "mean_set_size": 31.395296752519595,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1207,
+            "coverage": 0.9966859983429992,
+            "mean_set_size": 55.12510356255178,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1365,
+            "coverage": 0.9992673992673993,
+            "mean_set_size": 75.91794871794872,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1535,
+            "coverage": 0.9993485342019544,
+            "mean_set_size": 90.83322475570033,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9648,
+        "worst_bin_coverage": 0.8085106382978723,
+        "mean_set_size": 66.3686,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 893,
+            "coverage": 0.8085106382978723,
+            "mean_set_size": 15.083986562150056
+          },
+          {
+            "bin": 1,
+            "n": 1207,
+            "coverage": 0.9966859983429992,
+            "mean_set_size": 58.22949461474731
+          },
+          {
+            "bin": 2,
+            "n": 1365,
+            "coverage": 0.9992673992673993,
+            "mean_set_size": 78.16190476190476
+          },
+          {
+            "bin": 3,
+            "n": 1535,
+            "coverage": 1.0,
+            "mean_set_size": 92.11661237785016
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 238.66190093028123,
+      "evaluation_weight_median": 2.683107511214388,
+      "evaluation_weight_q95": 30.365371640283712,
+      "evaluation_weight_q99": 80.87707519502125,
+      "evaluation_weight_max": 248.16703500907118,
+      "infinite_threshold_rate": 0.0
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "50913f244fc9fe60f0f53fd5924278aa95d9756a92d396dfce77f46dd40473ab"
+  },
+  {
+    "condition": "zoom_blur_s3",
+    "family": "zoom_blur",
+    "severity": 3,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.021628215588968186,
+        0.17845724530965845,
+        0.4593480922373347,
+        0.9211794518976432
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996857544926653,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.13872779257724874,
+      "bin_distances": [
+        0.0017265773596887805,
+        0.0070546187047486105,
+        0.012106589060259696,
+        0.040983046634300996
+      ],
+      "source_bin_counts": [
+        869,
+        649,
+        590,
+        392
+      ],
+      "adaptation_bin_counts": [
+        381,
+        601,
+        660,
+        858
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9758,
+        "worst_bin_coverage": 0.8397260273972603,
+        "mean_set_size": 72.4278,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 730,
+            "coverage": 0.8397260273972603,
+            "mean_set_size": 19.663013698630138,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1121,
+            "coverage": 0.9973238180196253,
+            "mean_set_size": 63.41123996431757,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1388,
+            "coverage": 0.9992795389048992,
+            "mean_set_size": 81.38400576368876,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1761,
+            "coverage": 1.0,
+            "mean_set_size": 92.98126064735945,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9758,
+        "worst_bin_coverage": 0.8397260273972603,
+        "mean_set_size": 72.4278,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 730,
+            "coverage": 0.8397260273972603,
+            "mean_set_size": 19.663013698630138,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1121,
+            "coverage": 0.9973238180196253,
+            "mean_set_size": 63.41123996431757,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1388,
+            "coverage": 0.9992795389048992,
+            "mean_set_size": 81.38400576368876,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 1761,
+            "coverage": 1.0,
+            "mean_set_size": 92.98126064735945,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9826,
+        "worst_bin_coverage": 0.8849315068493151,
+        "mean_set_size": 77.3132,
+        "full_set_rate": 0.0424,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 730,
+            "coverage": 0.8849315068493151,
+            "mean_set_size": 25.956164383561642
+          },
+          {
+            "bin": 1,
+            "n": 1121,
+            "coverage": 0.9982158786797503,
+            "mean_set_size": 70.83764495985727
+          },
+          {
+            "bin": 2,
+            "n": 1388,
+            "coverage": 0.9992795389048992,
+            "mean_set_size": 86.24495677233429
+          },
+          {
+            "bin": 3,
+            "n": 1761,
+            "coverage": 1.0,
+            "mean_set_size": 95.68483816013628
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 111.2923437146193,
+      "evaluation_weight_median": 7.992619584527461,
+      "evaluation_weight_q95": 210.00987235454792,
+      "evaluation_weight_q99": 712.7502321453075,
+      "evaluation_weight_max": 6312.505049648566,
+      "infinite_threshold_rate": 0.0424
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "42c44319119d6099dd5aaded635e439456b9a443dfbcb69a36ddc3d9f9c71694"
+  },
+  {
+    "condition": "zoom_blur_s5",
+    "family": "zoom_blur",
+    "severity": 5,
+    "policy": {
+      "global_q": 0.9992405242559511,
+      "edges": [
+        1.5056157809925173e-06,
+        0.03244519874824235,
+        0.23837760412401238,
+        0.5300150237007295,
+        0.9279524694793975
+      ],
+      "thresholds": [
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "local_thresholds": [
+        0.9996007137057951,
+        0.9992405242559511,
+        0.9992405242559511,
+        0.9992405242559511
+      ],
+      "global_distance": 0.21768543386451888,
+      "bin_distances": [
+        0.0036655513667157437,
+        0.004212832618594079,
+        0.02206088969783826,
+        0.03769340572911937
+      ],
+      "source_bin_counts": [
+        976,
+        696,
+        550,
+        278
+      ],
+      "adaptation_bin_counts": [
+        274,
+        554,
+        700,
+        972
+      ],
+      "retained_bins": 4,
+      "fallback": true,
+      "q1_bins": 0,
+      "min_count": 50,
+      "guard": 0.125,
+      "distance": "wasserstein",
+      "proxy": "combined"
+    },
+    "metrics": {
+      "global_aps": {
+        "coverage": 0.9898,
+        "worst_bin_coverage": 0.9168207024029574,
+        "mean_set_size": 81.0546,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 541,
+            "coverage": 0.9168207024029574,
+            "mean_set_size": 30.604436229205177,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1071,
+            "coverage": 0.9971988795518207,
+            "mean_set_size": 73.15032679738562,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1359,
+            "coverage": 0.9985283296541575,
+            "mean_set_size": 86.94922737306844,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2029,
+            "coverage": 0.9995071463775259,
+            "mean_set_size": 94.73040906850666,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "safety": {
+        "coverage": 0.9898,
+        "worst_bin_coverage": 0.9168207024029574,
+        "mean_set_size": 81.0546,
+        "full_set_rate": 0.0,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 541,
+            "coverage": 0.9168207024029574,
+            "mean_set_size": 30.604436229205177,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "n": 1071,
+            "coverage": 0.9971988795518207,
+            "mean_set_size": 73.15032679738562,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "n": 1359,
+            "coverage": 0.9985283296541575,
+            "mean_set_size": 86.94922737306844,
+            "full_set_rate": 0.0
+          },
+          {
+            "bin": 3,
+            "n": 2029,
+            "coverage": 0.9995071463775259,
+            "mean_set_size": 94.73040906850666,
+            "full_set_rate": 0.0
+          }
+        ]
+      },
+      "weighted_aps": {
+        "coverage": 0.9766,
+        "worst_bin_coverage": 0.8059149722735675,
+        "mean_set_size": 78.8894,
+        "full_set_rate": 0.3,
+        "evaluable_bins": 4,
+        "risk_bin_metrics": [
+          {
+            "bin": 0,
+            "n": 541,
+            "coverage": 0.8059149722735675,
+            "mean_set_size": 21.65988909426987
+          },
+          {
+            "bin": 1,
+            "n": 1071,
+            "coverage": 0.9953314659197012,
+            "mean_set_size": 67.1671335200747
+          },
+          {
+            "bin": 2,
+            "n": 1359,
+            "coverage": 0.9955849889624724,
+            "mean_set_size": 85.72553348050037
+          },
+          {
+            "bin": 3,
+            "n": 2029,
+            "coverage": 0.9995071463775259,
+            "mean_set_size": 95.75751601774273
+          }
+        ]
+      }
+    },
+    "density_ratio_diagnostics": {
+      "calibration_weight_ess": 44.81939809987234,
+      "evaluation_weight_median": 42.08333838384735,
+      "evaluation_weight_q95": 2419.829365066129,
+      "evaluation_weight_q99": 9827.316014678405,
+      "evaluation_weight_max": 243394.68884244692,
+      "infinite_threshold_rate": 0.3
+    },
+    "domain_classifier": "StandardScaler + LogisticRegression(C=1, max_iter=1000)",
+    "input_sha256": "cb036d1c7202764f66290497dc4f03100874f1ee3755fa5c126b3f77a6963e69"
+  }
+]

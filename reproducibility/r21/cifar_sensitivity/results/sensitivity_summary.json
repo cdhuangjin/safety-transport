@@ -1,0 +1,2837 @@
+[
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "reference_guard_0.125",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7631304451025629,
+      "safety_family_mean": 0.9124740627172894,
+      "safety_minus_global": 0.14934361761472648,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.10995106450312846,
+        0.189761305288382
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 75.04223333333333,
+      "safety_minus_global": 3.653016666666664,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.989774999999991,
+        4.204999999999995
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 12
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "guard_0.05",
+      "guard": 0.05,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7631304451025629,
+      "safety_family_mean": 0.8740120988742265,
+      "safety_minus_global": 0.1108816537716636,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.07863445004883023,
+        0.1432226155542159
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 75.822475,
+      "safety_minus_global": 4.433258333333333,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.4248416666666657,
+        5.414491666666667
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 20,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 25
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "guard_0.10",
+      "guard": 0.1,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7631304451025629,
+      "safety_family_mean": 0.9047066415011331,
+      "safety_minus_global": 0.14157619639857022,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.10777668918693518,
+        0.17660253901005826
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 74.9223,
+      "safety_minus_global": 3.5330833333333302,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.9061166666666676,
+        4.092608333333327
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 16,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 12
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "guard_0.15",
+      "guard": 0.15,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7631304451025629,
+      "safety_family_mean": 0.9309612555488526,
+      "safety_minus_global": 0.16783081044628967,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.12626783197174402,
+        0.2044591931137452
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 75.29383333333334,
+      "safety_minus_global": 3.9046166666666675,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.2245500000000042,
+        4.5333000000000006
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 12,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 11
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "guard_0.20",
+      "guard": 0.2,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7631304451025629,
+      "safety_family_mean": 0.9310377580763355,
+      "safety_minus_global": 0.1679073129737726,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.1286797469036221,
+        0.20216366223896007
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 75.05026666666666,
+      "safety_minus_global": 3.6610500000000012,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.066300000000002,
+        4.2210166666666655
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 10,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "bins_2",
+      "guard": 0.125,
+      "bins": 2,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.9009462447005334,
+      "safety_family_mean": 0.9244209767577001,
+      "safety_minus_global": 0.02347473205716677,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.0101674183216231,
+        0.03839981180854733
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 76.12095,
+      "safety_minus_global": 4.731733333333329,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.213449999999993,
+        5.8105020833333265
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 2.0,
+    "q1_bin_uses": 12
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "bins_6",
+      "guard": 0.125,
+      "bins": 6,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.632451968603472,
+      "safety_family_mean": 0.9468933555262228,
+      "safety_minus_global": 0.31444138692275075,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.24405012941615972,
+        0.37365094820736633
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 76.15601666666666,
+      "safety_minus_global": 4.7668,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.9045000000000005,
+        5.799841666666662
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 5.791666666666667,
+    "q1_bin_uses": 22
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "bins_8",
+      "guard": 0.125,
+      "bins": 8,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.5243858612145998,
+      "safety_family_mean": 0.9499352697034252,
+      "safety_minus_global": 0.4255494084888254,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.3343121087807426,
+        0.5047029980349194
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 78.32566666666666,
+      "safety_minus_global": 6.93645,
+      "paired_95pct_cluster_bootstrap_ci": [
+        4.706808333333334,
+        9.314741666666668
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 7.583333333333333,
+    "q1_bin_uses": 42
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "min_count_25",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 25,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.755784255938192,
+      "safety_family_mean": 0.9124740627172894,
+      "safety_minus_global": 0.15668980677909744,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.12434688761008587,
+        0.1922706055956651
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 75.04223333333333,
+      "safety_minus_global": 3.653016666666664,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.989774999999991,
+        4.204999999999995
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.9583333333333335,
+    "q1_bin_uses": 13
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "min_count_100",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 100,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7773313783142148,
+      "safety_family_mean": 0.9099586878889403,
+      "safety_minus_global": 0.13262730957472546,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.07870048626255632,
+        0.18359135185565936
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 74.81956666666667,
+      "safety_minus_global": 3.430349999999999,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.330775000000001,
+        4.204999999999995
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.8333333333333335,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "adapt_0.10",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.1,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7658836399836082,
+      "safety_family_mean": 0.9133742045993298,
+      "safety_minus_global": 0.1474905646157214,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.10962580137295223,
+        0.18608005998083274
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 74.79748333333333,
+      "safety_minus_global": 3.408266666666667,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.721866666666674,
+        4.075849999999997
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.625,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "adapt_0.50",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.5,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7929527892261258,
+      "safety_family_mean": 0.9065014177630799,
+      "safety_minus_global": 0.1135486285369541,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.06956465240812247,
+        0.1604437034623116
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 74.48749166666667,
+      "safety_minus_global": 3.098275,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.162675000000002,
+        4.05865
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.9583333333333335,
+    "q1_bin_uses": 8
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "proxy_confidence",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "confidence",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7653544011533318,
+      "safety_family_mean": 0.9133042757446203,
+      "safety_minus_global": 0.14794987459128844,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.10784287637137525,
+        0.1883273537530133
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 75.0184,
+      "safety_minus_global": 3.629183333333332,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.937841666666662,
+        4.217650000000001
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 11
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "proxy_entropy",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "entropy",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.760472184736098,
+      "safety_family_mean": 0.9108914291149841,
+      "safety_minus_global": 0.15041924437888615,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.11141114430735753,
+        0.18999520388852098
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 74.99618333333333,
+      "safety_minus_global": 3.6069666666666667,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.9674583333333313,
+        4.134858333333334
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 15,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 12
+  },
+  {
+    "dataset": "cifar100c_family_screen",
+    "config": {
+      "config_id": "distance_ks",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "ks"
+    },
+    "worst_bin": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 0.7631304451025629,
+      "safety_family_mean": 0.9501816313902292,
+      "safety_minus_global": 0.1870511862876662,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.1406257076461757,
+        0.2334333139559031
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "brightness",
+        "contrast",
+        "defocus_blur",
+        "impulse_noise",
+        "jpeg_compression",
+        "motion_blur",
+        "shot_noise",
+        "snow"
+      ],
+      "global_family_mean": 71.38921666666667,
+      "safety_family_mean": 83.00944166666667,
+      "safety_minus_global": 11.620225000000001,
+      "paired_95pct_cluster_bootstrap_ci": [
+        8.895608333333337,
+        14.735149999999997
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 3.9166666666666665,
+    "q1_bin_uses": 51
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "reference_guard_0.125",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.8894960044797762,
+      "safety_minus_global": 0.1427663417709272,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.11185978065680752,
+        0.1819659516908645
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.43468888888889,
+      "safety_minus_global": 3.112362962962965,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.396918518518523,
+        3.9235407407407368
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "guard_0.05",
+      "guard": 0.05,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.8553158096714597,
+      "safety_minus_global": 0.10858614696261065,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.07197169317069392,
+        0.1568670779189487
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 74.14965925925927,
+      "safety_minus_global": 3.8273333333333333,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.952214814814817,
+        4.78505925925926
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 23,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 21
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "guard_0.10",
+      "guard": 0.1,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.8845091719589044,
+      "safety_minus_global": 0.13777950925005536,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.10902278773159181,
+        0.17685191259616054
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.36645185185185,
+      "safety_minus_global": 3.0441259259259272,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.3609038888888874,
+        3.8525333333333327
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 19,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "guard_0.15",
+      "guard": 0.15,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.9127939908687741,
+      "safety_minus_global": 0.16606432815992506,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.1414826896102449,
+        0.19783760568782613
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.79309629629628,
+      "safety_minus_global": 3.4707703703703725,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.9211185185185227,
+        4.1376827777777825
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 13,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "guard_0.20",
+      "guard": 0.2,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.9261190755443552,
+      "safety_minus_global": 0.1793894128355063,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.15712624951871154,
+        0.20752356073127298
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 74.00628148148148,
+      "safety_minus_global": 3.683955555555558,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.1807481481481528,
+        4.29791111111111
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 10,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "bins_2",
+      "guard": 0.125,
+      "bins": 2,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.8990335982829776,
+      "safety_family_mean": 0.9171562503816042,
+      "safety_minus_global": 0.01812265209862655,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.010201851915951342,
+        0.025952432296216403
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 74.07743703703704,
+      "safety_minus_global": 3.7551111111111135,
+      "paired_95pct_cluster_bootstrap_ci": [
+        3.028481481481481,
+        4.529467222222231
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 2.0,
+    "q1_bin_uses": 8
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "bins_6",
+      "guard": 0.125,
+      "bins": 6,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.6126535763831719,
+      "safety_family_mean": 0.9544485804082922,
+      "safety_minus_global": 0.3417950040251203,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.3113450702296713,
+        0.37356751752494494
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 75.83839259259258,
+      "safety_minus_global": 5.516066666666666,
+      "paired_95pct_cluster_bootstrap_ci": [
+        4.813874074074077,
+        6.37330962962963
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 5.888888888888889,
+    "q1_bin_uses": 25
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "bins_8",
+      "guard": 0.125,
+      "bins": 8,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.4836787382203178,
+      "safety_family_mean": 0.9563424443133152,
+      "safety_minus_global": 0.47266370609299724,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.42355411531124554,
+        0.5177250966685837
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 78.64627407407407,
+      "safety_minus_global": 8.32394814814815,
+      "paired_95pct_cluster_bootstrap_ci": [
+        6.678880925925928,
+        9.832727407407415
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 7.814814814814815,
+    "q1_bin_uses": 51
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "min_count_25",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 25,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.8894960044797762,
+      "safety_minus_global": 0.1427663417709272,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.11185978065680752,
+        0.1819659516908645
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.43468888888889,
+      "safety_minus_global": 3.112362962962965,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.396918518518523,
+        3.9235407407407368
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "min_count_100",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 100,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7528623468841931,
+      "safety_family_mean": 0.8883007287034723,
+      "safety_minus_global": 0.1354383818192791,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.09828930298645996,
+        0.17857429193100705
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.35843703703704,
+      "safety_minus_global": 3.036111111111113,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.2562666666666678,
+        3.899014814814813
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 3.962962962962963,
+    "q1_bin_uses": 9
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "adapt_0.10",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.1,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7464001217346842,
+      "safety_family_mean": 0.8914635668412318,
+      "safety_minus_global": 0.14506344510654756,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.100519320602166,
+        0.18286059578361555
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.50923703703704,
+      "safety_minus_global": 3.1869111111111112,
+      "paired_95pct_cluster_bootstrap_ci": [
+        1.9834146296296293,
+        4.384948148148146
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 19,
+    "mean_retained_bins": 3.7777777777777777,
+    "q1_bin_uses": 8
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "adapt_0.50",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.5,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7862321286447097,
+      "safety_family_mean": 0.8962802326901481,
+      "safety_minus_global": 0.1100481040454382,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.08065884353683511,
+        0.14294846203525174
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.40524444444443,
+      "safety_minus_global": 3.082918518518516,
+      "paired_95pct_cluster_bootstrap_ci": [
+        1.9978518518518469,
+        4.417712407407405
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 8
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "proxy_confidence",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "confidence",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7486328173268716,
+      "safety_family_mean": 0.8901471538481365,
+      "safety_minus_global": 0.14151433652126494,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.11087287792076266,
+        0.18050828900336294
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.43220000000001,
+      "safety_minus_global": 3.109874074074079,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.404088888888893,
+        3.914835740740745
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "proxy_entropy",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "entropy",
+      "distance": "wasserstein"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7437201132246001,
+      "safety_family_mean": 0.8876137865408743,
+      "safety_minus_global": 0.14389367331627417,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.11250034852919016,
+        0.18357071157316118
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 73.41088888888889,
+      "safety_minus_global": 3.0885629629629645,
+      "paired_95pct_cluster_bootstrap_ci": [
+        2.37474074074074,
+        3.9011851851851826
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 18,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 10
+  },
+  {
+    "dataset": "cifar100c_heldout_family",
+    "config": {
+      "config_id": "distance_ks",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "ks"
+    },
+    "worst_bin": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 0.7467296627088489,
+      "safety_family_mean": 0.9584990584801331,
+      "safety_minus_global": 0.21176939577128412,
+      "paired_95pct_cluster_bootstrap_ci": [
+        0.18253512334570018,
+        0.24552436516012566
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "size": {
+      "families": [
+        "elastic_transform",
+        "frost",
+        "gaussian_blur",
+        "glass_blur",
+        "pixelate",
+        "saturate",
+        "spatter",
+        "speckle_noise",
+        "zoom_blur"
+      ],
+      "global_family_mean": 70.32232592592591,
+      "safety_family_mean": 84.93065925925926,
+      "safety_minus_global": 14.608333333333336,
+      "paired_95pct_cluster_bootstrap_ci": [
+        11.115488888888889,
+        17.990481481481485
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 20260926,
+      "unit": "corruption family; severity cells averaged within family"
+    },
+    "fallback_cells": 22,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 65
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "reference_guard_0.125",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 342.78133333333335,
+          "min": 338.7595333333333,
+          "max": 429.3544
+        },
+        "coverage": {
+          "median": 0.8236,
+          "min": 0.8234,
+          "max": 0.8464666666666667
+        },
+        "full_set_rate": {
+          "median": 0.07093333333333333,
+          "min": 0.06986666666666666,
+          "max": 0.17453333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 7,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "guard_0.05",
+      "guard": 0.05,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 772.4579333333334,
+          "min": 765.2514666666667,
+          "max": 855.2178
+        },
+        "coverage": {
+          "median": 0.9404,
+          "min": 0.9362,
+          "max": 0.9602
+        },
+        "full_set_rate": {
+          "median": 0.7148666666666667,
+          "min": 0.7066666666666667,
+          "max": 0.8121333333333334
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 12,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "guard_0.10",
+      "guard": 0.1,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 772.4579333333334,
+          "min": 765.2514666666667,
+          "max": 855.2178
+        },
+        "coverage": {
+          "median": 0.9404,
+          "min": 0.9362,
+          "max": 0.9602
+        },
+        "full_set_rate": {
+          "median": 0.7148666666666667,
+          "min": 0.7066666666666667,
+          "max": 0.8121333333333334
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 12,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "guard_0.15",
+      "guard": 0.15,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 342.78133333333335,
+          "min": 338.7595333333333,
+          "max": 429.3544
+        },
+        "coverage": {
+          "median": 0.8236,
+          "min": 0.8234,
+          "max": 0.8464666666666667
+        },
+        "full_set_rate": {
+          "median": 0.07093333333333333,
+          "min": 0.06986666666666666,
+          "max": 0.17453333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 7,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "guard_0.20",
+      "guard": 0.2,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 342.78133333333335,
+          "min": 338.7595333333333,
+          "max": 429.3544
+        },
+        "coverage": {
+          "median": 0.8236,
+          "min": 0.8234,
+          "max": 0.8464666666666667
+        },
+        "full_set_rate": {
+          "median": 0.07093333333333333,
+          "min": 0.06986666666666666,
+          "max": 0.17453333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 7,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "bins_2",
+      "guard": 0.125,
+      "bins": 2,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.6382734912146677,
+          "min": 0.6359393232205367,
+          "max": 0.6448129579637486
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.6382734912146677,
+          "min": 0.6359393232205367,
+          "max": 0.6448129579637486
+        },
+        "mean_set_size": {
+          "median": 844.5237333333333,
+          "min": 842.5808666666667,
+          "max": 848.1745333333333
+        },
+        "coverage": {
+          "median": 0.9376666666666666,
+          "min": 0.9368666666666666,
+          "max": 0.9401333333333334
+        },
+        "full_set_rate": {
+          "median": 0.828,
+          "min": 0.8254666666666667,
+          "max": 0.8317333333333333
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 2.0,
+    "q1_bin_uses": 5,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "bins_6",
+      "guard": 0.125,
+      "bins": 6,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.30758226037195996,
+          "min": 0.2850877192982456,
+          "max": 0.3236151603498542
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7821128451380552,
+          "min": 0.7764778325123153,
+          "max": 0.7905792488860598
+        },
+        "mean_set_size": {
+          "median": 426.461,
+          "min": 424.3904,
+          "max": 429.3544
+        },
+        "coverage": {
+          "median": 0.8456666666666667,
+          "min": 0.8443333333333334,
+          "max": 0.8464666666666667
+        },
+        "full_set_rate": {
+          "median": 0.172,
+          "min": 0.16826666666666668,
+          "max": 0.17453333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 6.0,
+    "q1_bin_uses": 15,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "bins_8",
+      "guard": 0.125,
+      "bins": 8,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.1926977687626775,
+          "min": 0.17391304347826086,
+          "max": 0.21814671814671815
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.786174575278266,
+          "min": 0.7822769953051644,
+          "max": 0.7996464348850914
+        },
+        "mean_set_size": {
+          "median": 485.2836,
+          "min": 479.3782,
+          "max": 489.4576666666667
+        },
+        "coverage": {
+          "median": 0.8628,
+          "min": 0.8590666666666666,
+          "max": 0.8630666666666666
+        },
+        "full_set_rate": {
+          "median": 0.24673333333333333,
+          "min": 0.2386,
+          "max": 0.25133333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 8.0,
+    "q1_bin_uses": 25,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "min_count_25",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 25,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 342.78133333333335,
+          "min": 338.7595333333333,
+          "max": 429.3544
+        },
+        "coverage": {
+          "median": 0.8236,
+          "min": 0.8234,
+          "max": 0.8464666666666667
+        },
+        "full_set_rate": {
+          "median": 0.07093333333333333,
+          "min": 0.06986666666666666,
+          "max": 0.17453333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 7,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "min_count_100",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 100,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7861747851002865,
+          "min": 0.780812324929972,
+          "max": 0.7881476224272533
+        },
+        "mean_set_size": {
+          "median": 342.78133333333335,
+          "min": 338.7595333333333,
+          "max": 429.3544
+        },
+        "coverage": {
+          "median": 0.8236,
+          "min": 0.8234,
+          "max": 0.8464666666666667
+        },
+        "full_set_rate": {
+          "median": 0.07093333333333333,
+          "min": 0.06986666666666666,
+          "max": 0.17453333333333335
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 7,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "adapt_0.10",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.1,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.4173469387755102,
+          "min": 0.4,
+          "max": 0.42913776015857286
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7897012578616353,
+          "min": 0.7870813397129187,
+          "max": 0.7956262425447316
+        },
+        "mean_set_size": {
+          "median": 417.6125333333333,
+          "min": 413.43106666666665,
+          "max": 867.9006
+        },
+        "coverage": {
+          "median": 0.8432,
+          "min": 0.8421333333333333,
+          "max": 0.9644
+        },
+        "full_set_rate": {
+          "median": 0.159,
+          "min": 0.15466666666666667,
+          "max": 0.8304
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 12,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "adapt_0.50",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.5,
+      "proxy": "combined",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.46672504378283713,
+          "min": 0.45008605851979344,
+          "max": 0.47319148936170213
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7867240319606638,
+          "min": 0.7763157894736842,
+          "max": 0.7903513996426444
+        },
+        "mean_set_size": {
+          "median": 346.93013333333334,
+          "min": 344.3953333333333,
+          "max": 348.68766666666664
+        },
+        "coverage": {
+          "median": 0.8249333333333333,
+          "min": 0.8246,
+          "max": 0.8257333333333333
+        },
+        "full_set_rate": {
+          "median": 0.07746666666666667,
+          "min": 0.07613333333333333,
+          "max": 0.07833333333333334
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 5,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "proxy_confidence",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "confidence",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.4444444444444444,
+          "min": 0.4280078895463511,
+          "max": 0.4623552123552124
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.7943615257048093,
+          "min": 0.7912621359223301,
+          "max": 0.7947263017356475
+        },
+        "mean_set_size": {
+          "median": 419.9636,
+          "min": 337.71246666666667,
+          "max": 423.7044
+        },
+        "coverage": {
+          "median": 0.842,
+          "min": 0.8210666666666666,
+          "max": 0.8432666666666667
+        },
+        "full_set_rate": {
+          "median": 0.16706666666666667,
+          "min": 0.06706666666666666,
+          "max": 0.1698
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 9,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "proxy_entropy",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "entropy",
+      "distance": "wasserstein"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.41901408450704225,
+          "min": 0.4088541666666667,
+          "max": 0.4230769230769231
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.738801261829653,
+          "min": 0.7357575757575757,
+          "max": 0.7543632837750485
+        },
+        "mean_set_size": {
+          "median": 347.5646,
+          "min": 345.15906666666666,
+          "max": 348.9694666666667
+        },
+        "coverage": {
+          "median": 0.8283333333333334,
+          "min": 0.8277333333333333,
+          "max": 0.8290666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0768,
+          "min": 0.07573333333333333,
+          "max": 0.07806666666666667
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 5,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  },
+  {
+    "dataset": "imagenet_r_convnext_tiny",
+    "config": {
+      "config_id": "distance_ks",
+      "guard": 0.125,
+      "bins": 4,
+      "min_count": 50,
+      "adapt_fraction": 0.25,
+      "proxy": "combined",
+      "distance": "ks"
+    },
+    "by_method_seed_sensitivity": {
+      "global_aps": {
+        "worst_bin_coverage": {
+          "median": 0.43755958055290756,
+          "min": 0.42105263157894735,
+          "max": 0.44911297852474324
+        },
+        "mean_set_size": {
+          "median": 271.9352666666667,
+          "min": 270.5047333333333,
+          "max": 273.47813333333335
+        },
+        "coverage": {
+          "median": 0.7833333333333333,
+          "min": 0.7823333333333333,
+          "max": 0.7844666666666666
+        },
+        "full_set_rate": {
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "safety": {
+        "worst_bin_coverage": {
+          "median": 0.787657597876576,
+          "min": 0.7856217616580311,
+          "max": 1.0
+        },
+        "mean_set_size": {
+          "median": 916.3259333333333,
+          "min": 912.6207333333333,
+          "max": 1000.0
+        },
+        "coverage": {
+          "median": 0.9790666666666666,
+          "min": 0.9779333333333333,
+          "max": 1.0
+        },
+        "full_set_rate": {
+          "median": 0.9016,
+          "min": 0.8970666666666667,
+          "max": 1.0
+        }
+      }
+    },
+    "split_seeds": [
+      5,
+      17,
+      29,
+      41,
+      53
+    ],
+    "fallback_splits": 5,
+    "mean_retained_bins": 4.0,
+    "q1_bin_uses": 17,
+    "interpretation": "same ImageNet-R images reused across split seeds; no independent-replication CI"
+  }
+]

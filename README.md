@@ -50,6 +50,10 @@ No raw observations, image assets, labels, pretrained checkpoints, or private cr
 - `results/figure_source_data/` — CSV files underlying the manuscript figures.
 - `DATA_AVAILABILITY.md` — data access, restrictions, and an exact statement of what is not redistributed.
 
+## R21 reproduction materials
+
+The selected R21 analysis code, protocols, hash manifests, and frozen aggregate records are in [`reproducibility/r21/`](reproducibility/r21/README.md). This package excludes manuscript files, figures, caches, and per-example arrays. Cache-based reruns require separately restored inputs; see its README and `DATA_AVAILABILITY.md` for the scope and limitations.
+
 ## Citation
 
 Please cite the accompanying manuscript and the `v1.0.0` software release. Repository citation metadata is in `CITATION.cff`.

@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "0af9d2071653a3ea3b114692af42f76338231f88948d93ba00f602c9fc298744",
+  "code_sha256": "a10a9b370d9144213f8388fb949713e2f4cfb9c942faa555af83b7e1f83cd4c2",
+  "records_sha256": "d77ee0043c72f07ce189ec7a4c988fa4d3f9fb59fffd4c54b1e8b6e3bb5cf017",
+  "traces_sha256": "25b4d57e325d9bd8c96732f9984519ac736d6d1c25f9d129bf2604940b38828a",
+  "source_cache_sha256": "1008db82198d7b176cc2c60f8006ec684078e23259c0d89b1ae8c96d665ad5b7",
+  "conditions": 27,
+  "calibration_labels": 2500,
+  "domain_source_examples": 2500,
+  "target_adaptation_examples": 2500,
+  "evaluation_examples_per_condition": 5000
+}
